@@ -1,0 +1,12 @@
+{
+  "name": "github-legends",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "update-leaderboard": "node scripts/update-leaderboard.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
