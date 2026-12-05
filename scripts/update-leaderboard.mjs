@@ -245,6 +245,12 @@ function dateRange(start, end) {
   return dates;
 }
 
+function dateFiveYearsAgo(today) {
+  const date = new Date(`${today}T00:00:00.000Z`);
+  date.setUTCFullYear(date.getUTCFullYear() - 5);
+  return utcDate(date);
+}
+
 async function mapWithConcurrency(items, limit, mapper) {
   const results = new Array(items.length);
   let nextIndex = 0;
@@ -298,12 +304,17 @@ export function calculateContributionMetrics(days, createdAt, today) {
   }
 
   const yearStart = `${today.slice(0, 4)}-01-01`;
+  const recentActivityStart = dateFiveYearsAgo(today);
+  const contributionsLastFiveYears = expectedDates
+    .filter((date) => date >= recentActivityStart)
+    .reduce((sum, date) => sum + days.get(date), 0);
   const annualContributions = expectedDates
     .filter((date) => date >= yearStart)
     .reduce((sum, date) => sum + days.get(date), 0);
 
   return {
     annualContributions,
+    contributionsLastFiveYears,
     longestStreak,
     coverageFrom: start,
     year: Number(today.slice(0, 4)),
@@ -529,15 +540,22 @@ export function selectTop(users, metric, limit = 10) {
 }
 
 export function getLeaderboards(users, repositories) {
-  const starsByLogin = new Map(users.map(user => [user.login.toLowerCase(), 0]));
-  for (const repo of repositories) {
+  const activeUsers = users.filter(
+    user => user.contributions?.contributionsLastFiveYears > 0,
+  );
+  const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
+  const activeRepositories = repositories.filter(
+    repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
+  );
+  const starsByLogin = new Map(activeUsers.map(user => [user.login.toLowerCase(), 0]));
+  for (const repo of activeRepositories) {
     const login = repo.owner?.login?.toLowerCase();
     if (login && starsByLogin.has(login)) {
       starsByLogin.set(login, starsByLogin.get(login) + (repo.stargazers_count ?? 0));
     }
   }
 
-  const developersWithStars = users.map(user => ({
+  const developersWithStars = activeUsers.map(user => ({
     ...user,
     totalRepositoryStars: starsByLogin.get(user.login.toLowerCase()) ?? 0,
   }));
@@ -657,6 +675,13 @@ export function replaceMarkerRegion(readme, key, content) {
 
 function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
   const date = updatedAt.toISOString().replace('T', ' ').slice(0, 16);
+  const activeUsers = users.filter(
+    user => user.contributions.contributionsLastFiveYears > 0,
+  );
+  const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
+  const activeRepositories = repositories.filter(
+    repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
+  );
   let result = replaceMarkerRegion(
     readme,
     'status',
@@ -664,10 +689,11 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       '| Status | Value |',
       '|---|---|',
       `| Last successful update | ${date} UTC |`,
-      `| Indexed public repositories | ${formatNumber(repositories.length)} |`,
-      `| Indexed developers | ${formatNumber(users.length)} |`,
-      `| Developers with complete repository-star coverage | ${formatNumber(users.filter(user => user.repositoryStarsComplete).length)} |`,
+      `| Indexed active public repositories | ${formatNumber(activeRepositories.length)} |`,
+      `| Active developers | ${formatNumber(activeUsers.length)} |`,
+      `| Active developers with complete repository-star coverage | ${formatNumber(activeUsers.filter(user => user.repositoryStarsComplete).length)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
+      `| Activity requirement | At least one contribution since ${dateFiveYearsAgo(utcDate(updatedAt))} UTC |`,
       '| Ranking timezone | UTC |',
     ].join('\n'),
   );
@@ -696,9 +722,17 @@ export async function updateLeaderboard({ token = process.env.GITHUB_TOKEN, root
 
   await writeAtomically(readmePath, updatedReadme);
 
+  const activeUsers = users.filter(
+    user => user.contributions.contributionsLastFiveYears > 0,
+  );
+  const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
+  const activeRepositoryCount = repositories.filter(
+    repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
+  ).length;
+
   console.log(
-    `Updated ${users.length} indexed developers; ` +
-    `${repositories.length} indexed public repositories; ` +
+    `Updated ${activeUsers.length} active developers from ${users.length} candidates; ` +
+    `${activeRepositoryCount} active public repositories; ` +
     `${client.restRequests} REST and ${client.graphqlRequests} GraphQL requests.`,
   );
 }

@@ -35,6 +35,7 @@
 | Indexed developers | 20 |
 | Developers with complete repository-star coverage | 10 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
+| Active-user requirement | At least one contribution during the rolling five-year window |
 | Ranking timezone | UTC |
 <!-- GITHUB-LEADERBOARD:STATUS:END -->
 
@@ -161,7 +162,7 @@ Each category is ranked using its own metric:
 | 📅 Contribution Legend | Contributions in the current calendar year (UTC) |
 | 👥 Community Influencer | Public follower count |
 
-Each category is ranked independently; there is no composite score. The top 10 are selected from the indexed candidate set, not from every GitHub account.
+Only developers with at least one recorded contribution during the rolling five years ending on the update date are eligible for any category. Each category is ranked independently; there is no composite score. The top 10 are selected from the active indexed candidate set, not from every GitHub account.
 
 The stars category includes only candidates whose public repositories were all fetched and verified. Candidates with more than 1,000 public repositories, or whose fetched repository count does not match their public profile, are excluded from that category rather than ranked with an incomplete star total.
 
@@ -174,7 +175,7 @@ The stars category includes only candidates whose public repositories were all f
 3. Sum each candidate's public repository stars for the Repository Stars Champion category.
 4. Fetch contribution calendars using the GitHub GraphQL API and calculate the contribution streak and current-year total.
 5. Calculate and validate each statistic.
-6. Rank developers independently in the five categories.
+6. Exclude candidates with no contributions during the previous five years, then rank active developers independently in the five categories.
 7. Generate the Top 10 tables in this README.
 8. Run automatically through GitHub Actions.
 
@@ -185,6 +186,7 @@ The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A perso
 - This is an **indexed-dataset leaderboard**, not a claim to have enumerated every GitHub account. Candidates come from GitHub's top 10 follower and public-repository search results.
 - GitHub does not provide a complete global endpoint for discovering every developer.
 - Missing contribution dates must not be silently treated as zero.
+- A developer must have at least one contribution within the rolling five-year window ending on the last successful update to appear in any category.
 - Longest streaks should be described as **observed** unless the full claimed period has been verified.
 - Contribution-calendar totals are not the same as commit counts.
 - Repository stars and follower counts are snapshots and can change.
