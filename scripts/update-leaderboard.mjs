@@ -16,7 +16,7 @@ const MARKERS = {
   status: ['<!-- GITHUB-LEADERBOARD:STATUS:START -->', '<!-- GITHUB-LEADERBOARD:STATUS:END -->'],
   'all-time-streak': ['<!-- GITHUB-LEADERBOARD:all-time-streak:START -->', '<!-- GITHUB-LEADERBOARD:all-time-streak:END -->'],
   stars: ['<!-- GITHUB-LEADERBOARD:stars:START -->', '<!-- GITHUB-LEADERBOARD:stars:END -->'],
-  'annual-contributions': ['<!-- GITHUB-LEADERBOARD:annual-contributions:START -->', '<!-- GITHUB-LEADERBOARD:annual-contributions:END -->'],
+  'rolling-contributions': ['<!-- GITHUB-LEADERBOARD:rolling-contributions:START -->', '<!-- GITHUB-LEADERBOARD:rolling-contributions:END -->'],
   followers: ['<!-- GITHUB-LEADERBOARD:followers:START -->', '<!-- GITHUB-LEADERBOARD:followers:END -->'],
   'public-repositories': ['<!-- GITHUB-LEADERBOARD:public-repositories:START -->', '<!-- GITHUB-LEADERBOARD:public-repositories:END -->'],
 };
@@ -245,10 +245,8 @@ function dateRange(start, end) {
   return dates;
 }
 
-function dateOneYearAgo(today) {
-  const date = new Date(`${today}T00:00:00.000Z`);
-  date.setUTCFullYear(date.getUTCFullYear() - 1);
-  return utcDate(date);
+function date365DaysAgo(today) {
+  return addDays(today, -364);
 }
 
 async function mapWithConcurrency(items, limit, mapper) {
@@ -303,21 +301,15 @@ export function calculateContributionMetrics(days, createdAt, today) {
     }
   }
 
-  const yearStart = `${today.slice(0, 4)}-01-01`;
-  const recentActivityStart = dateOneYearAgo(today);
-  const contributionsLastYear = expectedDates
-    .filter((date) => date >= recentActivityStart)
-    .reduce((sum, date) => sum + days.get(date), 0);
-  const annualContributions = expectedDates
-    .filter((date) => date >= yearStart)
+  const rollingWindowStart = date365DaysAgo(today);
+  const contributionsLast365Days = expectedDates
+    .filter((date) => date >= rollingWindowStart)
     .reduce((sum, date) => sum + days.get(date), 0);
 
   return {
-    annualContributions,
-    contributionsLastYear,
+    contributionsLast365Days,
     longestStreak,
     coverageFrom: start,
-    year: Number(today.slice(0, 4)),
   };
 }
 
@@ -541,7 +533,7 @@ export function selectTop(users, metric, limit = 10) {
 
 export function getLeaderboards(users, repositories) {
   const activeUsers = users.filter(
-    user => user.contributions?.contributionsLastYear > 0,
+    user => user.contributions?.contributionsLast365Days > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositories = repositories.filter(
@@ -569,9 +561,9 @@ export function getLeaderboards(users, repositories) {
       developersWithStars.filter(user => user.repositoryStarsComplete),
       user => user.totalRepositoryStars
     ),
-    'annual-contributions': selectTop(
+    'rolling-contributions': selectTop(
       developersWithStars,
-      user => user.contributions?.annualContributions ?? Number.NaN
+      user => user.contributions?.contributionsLast365Days ?? Number.NaN
     ),
     followers: selectTop(developersWithStars, user => user.followers),
     'public-repositories': selectTop(developersWithStars, user => user.public_repos),
@@ -626,12 +618,11 @@ function renderCategoryTables(leaderboards) {
       ]),
       empty: 'No public profiles available',
     },
-    'annual-contributions': {
-      headers: ['Rank', 'Developer', 'Contributions this year', 'Year'],
-      rows: leaderboards['annual-contributions'].map((user) => [
+    'rolling-contributions': {
+      headers: ['Rank', 'Developer', 'Contributions in last 365 days'],
+      rows: leaderboards['rolling-contributions'].map((user) => [
         formatDeveloper(user),
-        formatNumber(user.contributions.annualContributions),
-        String(user.contributions.year),
+        formatNumber(user.contributions.contributionsLast365Days),
       ]),
       empty: 'No contribution calendars available',
     },
@@ -676,7 +667,7 @@ export function replaceMarkerRegion(readme, key, content) {
 function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
   const date = updatedAt.toISOString().replace('T', ' ').slice(0, 16);
   const activeUsers = users.filter(
-    user => user.contributions.contributionsLastYear > 0,
+    user => user.contributions.contributionsLast365Days > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositories = repositories.filter(
@@ -693,7 +684,8 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       `| Active developers | ${formatNumber(activeUsers.length)} |`,
       `| Active developers with complete repository-star coverage | ${formatNumber(activeUsers.filter(user => user.repositoryStarsComplete).length)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
-      `| Activity requirement | At least one contribution since ${dateOneYearAgo(utcDate(updatedAt))} UTC |`,
+      `| Contribution window | ${date365DaysAgo(utcDate(updatedAt))} through ${utcDate(updatedAt)} UTC (365 days) |`,
+      `| Activity requirement | At least one contribution in this window |`,
       '| Ranking timezone | UTC |',
     ].join('\n'),
   );
@@ -723,7 +715,7 @@ export async function updateLeaderboard({ token = process.env.GITHUB_TOKEN, root
   await writeAtomically(readmePath, updatedReadme);
 
   const activeUsers = users.filter(
-    user => user.contributions.contributionsLastYear > 0,
+    user => user.contributions.contributionsLast365Days > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositoryCount = repositories.filter(
