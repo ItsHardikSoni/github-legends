@@ -5,52 +5,115 @@ import os from 'node:os';
 import path from 'node:path';
 import {
   calculateContributionMetrics,
+  getCalendarYearRange,
   getLeaderboards,
   replaceMarkerRegion,
   selectTop,
   updateLeaderboard,
 } from './update-leaderboard.mjs';
 
-test('calculates rolling contributions and streaks across a year boundary', () => {
+test('calendar year starts January 1 and caps the effective end at the supplied UTC date', () => {
+  assert.deepEqual(getCalendarYearRange('2026-04-15'), {
+    year: 2026,
+    startDate: '2026-01-01',
+    endDate: '2026-12-31',
+    effectiveEndDate: '2026-04-15',
+  });
+});
+
+test('calendar range transitions automatically from 2026 to 2027 and includes leap year 2028', () => {
+  assert.deepEqual(getCalendarYearRange('2026-12-31'), {
+    year: 2026,
+    startDate: '2026-01-01',
+    endDate: '2026-12-31',
+    effectiveEndDate: '2026-12-31',
+  });
+  assert.deepEqual(getCalendarYearRange('2027-01-01'), {
+    year: 2027,
+    startDate: '2027-01-01',
+    endDate: '2027-12-31',
+    effectiveEndDate: '2027-01-01',
+  });
+  assert.deepEqual(getCalendarYearRange('2028-02-29'), {
+    year: 2028,
+    startDate: '2028-01-01',
+    endDate: '2028-12-31',
+    effectiveEndDate: '2028-02-29',
+  });
+});
+
+test('counts January 1 and the effective end date inclusively, without carrying a prior-year streak', () => {
   const days = new Map([
-    ['2024-12-30', 1],
-    ['2024-12-31', 2],
-    ['2025-01-01', 1],
-    ['2025-01-02', 3],
+    ['2025-12-30', 1],
+    ['2025-12-31', 1],
+    ['2026-01-01', 2],
+    ['2026-01-02', 1],
+    ['2026-01-03', 0],
+    ['2026-01-04', 3],
   ]);
 
-  const result = calculateContributionMetrics(days, '2024-12-30T00:00:00Z', '2025-01-02');
+  const result = calculateContributionMetrics(days, '2020-01-01T00:00:00Z', '2026-01-04');
 
-  assert.equal(result.longestStreak, 4);
-  assert.equal(result.contributionsLast365Days, 7);
+  assert.deepEqual(result, {
+    contributionsThisYear: 6,
+    longestStreak: 2,
+    coverageFrom: '2026-01-01',
+    dataThrough: '2026-01-04',
+    year: 2026,
+  });
 });
 
-test('rejects contribution calendars with missing dates', () => {
-  assert.throws(
-    () => calculateContributionMetrics(new Map(), '2025-01-01T00:00:00Z', '2025-01-02'),
-    /Contribution calendar is incomplete/,
-  );
-});
-
-test('counts exactly 365 days of activity, including the cutoff and today', () => {
+test('includes leap day in the current calendar year contribution total', () => {
   const days = new Map();
   for (
-    let date = '2024-12-31';
-    date <= '2026-01-01';
+    let date = '2028-01-01';
+    date <= '2028-03-01';
     date = new Date(new Date(`${date}T00:00:00Z`).getTime() + 86_400_000)
       .toISOString()
       .slice(0, 10)
   ) {
     days.set(date, 0);
   }
-  days.set('2024-12-31', 100);
-  days.set('2025-01-01', 200);
-  days.set('2025-01-02', 2);
-  days.set('2026-01-01', 3);
+  days.set('2028-01-01', 1);
+  days.set('2028-02-28', 2);
+  days.set('2028-02-29', 4);
+  days.set('2028-03-01', 3);
 
-  const result = calculateContributionMetrics(days, '2024-12-31T00:00:00Z', '2026-01-01');
+  const result = calculateContributionMetrics(
+    days,
+    '2028-01-01T00:00:00Z',
+    '2028-03-01',
+  );
 
-  assert.equal(result.contributionsLast365Days, 5);
+  assert.equal(result.contributionsThisYear, 10);
+  assert.equal(result.longestStreak, 3);
+});
+
+test('includes December 31 as the final date of a completed calendar year', () => {
+  const days = new Map();
+  for (
+    let date = '2026-01-01';
+    date <= '2026-12-31';
+    date = new Date(new Date(`${date}T00:00:00Z`).getTime() + 86_400_000)
+      .toISOString()
+      .slice(0, 10)
+  ) {
+    days.set(date, 0);
+  }
+  days.set('2026-01-01', 1);
+  days.set('2026-12-31', 2);
+
+  const result = calculateContributionMetrics(days, '2020-01-01T00:00:00Z', '2026-12-31');
+
+  assert.equal(result.contributionsThisYear, 3);
+  assert.equal(result.dataThrough, '2026-12-31');
+});
+
+test('rejects contribution calendars missing a current-year date', () => {
+  assert.throws(
+    () => calculateContributionMetrics(new Map([['2026-01-01', 1]]), '2020-01-01T00:00:00Z', '2026-01-02'),
+    /Contribution calendar is incomplete/,
+  );
 });
 
 test('selects no more than ten leaders and breaks ties by login', () => {
@@ -67,13 +130,13 @@ test('selects no more than ten leaders and breaks ties by login', () => {
 
 test('ranks developers independently and sums stars across their public repositories', () => {
   const users = [
-    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, contributionsLast365Days: 10 } },
-    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, contributionsLast365Days: 20 } },
-    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, contributionsLast365Days: 30 } },
-    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, contributionsLast365Days: 100_000 } },
-    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, contributionsLast365Days: 50 } },
-    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, contributionsLast365Days: 60 } },
-    { login: 'inactive-user', followers: 1_000_000, public_repos: 1_000_000, repositoryStarsComplete: true, contributions: { longestStreak: 1_000_000, contributionsLast365Days: 0 } },
+    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, contributionsThisYear: 10 } },
+    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, contributionsThisYear: 20 } },
+    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, contributionsThisYear: 30 } },
+    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, contributionsThisYear: 100_000 } },
+    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, contributionsThisYear: 50 } },
+    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, contributionsThisYear: 60 } },
+    { login: 'inactive-user', followers: 1_000_000, public_repos: 1_000_000, repositoryStarsComplete: true, contributions: { longestStreak: 1_000_000, contributionsThisYear: 0 } },
   ];
   const repositories = [
     { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
@@ -88,6 +151,13 @@ test('ranks developers independently and sums stars across their public reposito
 
   const leaderboards = getLeaderboards(users, repositories);
 
+  assert.deepEqual(Object.keys(leaderboards).sort(), [
+    'annual-contributions',
+    'contribution-streak',
+    'followers',
+    'public-repositories',
+    'stars',
+  ]);
   assert.equal(leaderboards.stars[0].login, 'star-champ');
   assert.equal(leaderboards.stars[0].totalRepositoryStars, 200_000);
   assert.equal(leaderboards.stars.some(user => user.login === 'incomplete-star-champ'), false);
@@ -95,8 +165,9 @@ test('ranks developers independently and sums stars across their public reposito
     assert.equal(board.some(user => user.login === 'inactive-user'), false);
   }
   assert.equal(leaderboards['public-repositories'][0].login, 'repo-king');
-  assert.equal(leaderboards['all-time-streak'][0].login, 'streak-champ');
-  assert.equal(leaderboards['rolling-contributions'][0].login, 'contribution-legend');
+  assert.equal(leaderboards['contribution-streak'][0].login, 'streak-champ');
+  assert.equal(leaderboards['annual-contributions'][0].login, 'contribution-legend');
+  assert.equal(leaderboards['annual-contributions'][0].contributions.contributionsThisYear, 100_000);
   assert.equal(leaderboards.followers[0].login, 'influencer');
 });
 
@@ -112,6 +183,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
   const originalFetch = globalThis.fetch;
   const now = new Date('2026-04-15T12:00:00.000Z');
   const requests = [];
+  const graphqlQueries = [];
 
   try {
     const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
@@ -175,6 +247,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
       if (url.pathname === '/graphql') {
         const { query } = JSON.parse(options.body);
+        graphqlQueries.push(query);
         const aliases = [...query.matchAll(/(\w+): user\(login: "([^"]+)"\)/g)];
         if (aliases.length > 1) {
           return new Response('temporary gateway timeout', {
@@ -226,8 +299,20 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
     assert.match(
       updatedReadme,
-      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 days \| 2025-01-01 to current \|/
+      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 days \| 2026-01-01 through 2026-04-15 \|/
     );
+    assert.match(updatedReadme, /\| Calendar year \| 2026 \|/);
+    assert.match(updatedReadme, /\| Calendar year range \| January 1, 2026 – December 31, 2026 \|/);
+    assert.match(updatedReadme, /\| Data updated through \| April 15, 2026 \(UTC\) \|/);
+    assert.match(updatedReadme, /At least one contribution from January 1 through the latest data date of the current UTC calendar year/);
+    assert.deepEqual(
+      [...updatedReadme.matchAll(/<!-- GITHUB-LEADERBOARD:([^:]+):START -->/g)]
+        .map(([, category]) => category)
+        .filter(category => category !== 'STATUS')
+        .sort(),
+      ['annual-contributions', 'contribution-streak', 'followers', 'public-repositories', 'stars'],
+    );
+    assert.doesNotMatch(updatedReadme, /rolling|365-day|all-time streak/i);
 
     const starsSection = updatedReadme.match(
       /<!-- GITHUB-LEADERBOARD:stars:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:stars:END -->/
@@ -243,12 +328,10 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
     assert.match(updatedReadme, /\| Indexed active public repositories \| 2 \|/);
     assert.match(updatedReadme, /\| Active developers \| 1 \|/);
     assert.match(updatedReadme, /\| Active developers with complete repository-star coverage \| 1 \|/);
-    assert.match(updatedReadme, /\| Contribution window \| 2025-04-16 through 2026-04-15 UTC \(365 days\) \|/);
-    assert.match(updatedReadme, /\| Activity requirement \| At least one contribution in this window \|/);
     const contributionsSection = updatedReadme.match(
-      /<!-- GITHUB-LEADERBOARD:rolling-contributions:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:rolling-contributions:END -->/
+      /<!-- GITHUB-LEADERBOARD:annual-contributions:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:annual-contributions:END -->/
     );
-    assert.match(contributionsSection[1], /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 5 \|/);
+    assert.match(contributionsSection[1], /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 3 \| 2026 \|/);
     assert.doesNotMatch(updatedReadme, /Large Developer/);
     assert.doesNotMatch(updatedReadme, /private-repo/);
     assert.doesNotMatch(updatedReadme, /GITHUB-LEADERBOARD:(?:current-streak|overall|rising):START/);
@@ -259,8 +342,12 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
     assert.equal(
       requests.filter(({ url }) => url.pathname === '/graphql').length,
-      12
+      6
     );
+    assert.ok(graphqlQueries.every(query =>
+      query.includes('from: "2026-01-01T00:00:00Z"') &&
+      query.includes('to: "2026-04-15T23:59:59Z"')
+    ));
   } finally {
     globalThis.fetch = originalFetch;
     await rm(root, { recursive: true, force: true });
