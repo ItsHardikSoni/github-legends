@@ -10,6 +10,8 @@ const API_CONCURRENCY = 2;
 const GRAPHQL_BATCH_SIZE = 5;
 const REST_REQUEST_BUDGET = 900;
 const MAX_REPOSITORIES_FOR_STAR_RANKING = 1000;
+const MAX_REPOSITORY_STAR_HISTORY_FETCHES = 300;
+const MAX_STAR_HISTORY_PAGES_PER_REPOSITORY = 100;
 
 const MARKERS = {
   status: ['<!-- GITHUB-LEADERBOARD:STATUS:START -->', '<!-- GITHUB-LEADERBOARD:STATUS:END -->'],
@@ -39,7 +41,7 @@ class GitHubClient {
     this.graphqlRequests = 0;
   }
 
-  async request(url, api, payload) {
+  async request(url, api, payload, extraHeaders = {}) {
     const maxAttempts = 4;
 
     for (let attempt = 1; attempt <= maxAttempts; attempt++) {
@@ -68,6 +70,7 @@ class GitHubClient {
             Authorization: `Bearer ${this.token}`,
             'X-GitHub-Api-Version': '2022-11-28',
             'User-Agent': 'github-legends-leaderboard',
+            ...extraHeaders,
             ...(payload
               ? { 'Content-Type': 'application/json' }
               : {}),
@@ -146,8 +149,8 @@ class GitHubClient {
   }
 
 
-  async rest(url) {
-    return this.request(url, 'rest');
+  async rest(url, extraHeaders) {
+    return this.request(url, 'rest', undefined, extraHeaders);
   }
 
   async graphql(query) {
@@ -255,6 +258,41 @@ export function getCalendarYearRange(today) {
     endDate,
     effectiveEndDate: today < endDate ? today : endDate,
   };
+}
+
+export function countRepositoriesCreatedInRange(repositories, ownerLogin, range) {
+  const login = ownerLogin.toLowerCase();
+  const uniqueRepositories = new Set();
+
+  for (const repository of repositories) {
+    if (
+      repository.private === false &&
+      repository.owner?.login?.toLowerCase() === login &&
+      repository.created_at?.slice(0, 10) >= range.startDate &&
+      repository.created_at.slice(0, 10) <= range.effectiveEndDate
+    ) {
+      uniqueRepositories.add(repository.full_name?.toLowerCase() ?? repository.html_url);
+    }
+  }
+
+  return uniqueRepositories.size;
+}
+
+export function calculateStarsGainedInRange(stargazers, range) {
+  if (!Array.isArray(stargazers)) return null;
+
+  let count = 0;
+  let complete = true;
+
+  for (const star of stargazers) {
+    const starredAt = star.starred_at?.slice(0, 10);
+    if (!starredAt) return null;
+
+    if (starredAt < range.startDate) break;
+    if (starredAt <= range.effectiveEndDate) count++;
+  }
+
+  return complete ? count : null;
 }
 
 async function mapWithConcurrency(items, limit, mapper) {
@@ -410,6 +448,130 @@ async function fetchContributionMetrics(client, profiles, today) {
   }));
 }
 
+async function fetchRepositoryStarHistory(client, repositories, activeLogins, today) {
+  const range = getCalendarYearRange(today);
+  const deduplicated = new Map();
+
+  for (const repository of repositories) {
+    const login = repository.owner?.login?.toLowerCase();
+    if (
+      repository.private === false &&
+      login &&
+      activeLogins.has(login)
+    ) {
+      deduplicated.set(
+        repository.full_name?.toLowerCase() ?? repository.html_url,
+        repository,
+      );
+    }
+  }
+
+  const candidates = [...deduplicated.values()]
+    .filter(repository => (repository.stargazers_count ?? 0) > 0)
+    .sort((left, right) =>
+      (right.stargazers_count ?? 0) - (left.stargazers_count ?? 0) ||
+      (left.full_name ?? '').localeCompare(right.full_name ?? '')
+    );
+
+  let fetched = 0;
+  const enriched = [];
+
+  for (const repository of candidates) {
+    if (fetched >= MAX_REPOSITORY_STAR_HISTORY_FETCHES) break;
+
+    let url = new URL(
+      `${API_URL}/repos/${encodeURIComponent(repository.owner.login)}/${encodeURIComponent(repository.name)}/stargazers`,
+    );
+    url.searchParams.set('per_page', '100');
+
+    let starsGainedThisYear = 0;
+    let complete = true;
+    let pageCount = 0;
+
+    while (url) {
+      pageCount++;
+      if (pageCount > MAX_STAR_HISTORY_PAGES_PER_REPOSITORY) {
+        complete = false;
+        break;
+      }
+
+      fetched++;
+      let body;
+      let link;
+      try {
+        const response = await client.rest(
+          url,
+          { Accept: 'application/vnd.github.star+json' },
+        );
+        body = response.body;
+        link = response.link;
+      } catch (error) {
+        if (
+          error instanceof GitHubApiError &&
+          [403, 404, 451].includes(error.status)
+        ) {
+          console.warn(
+            `Skipping star-history data for ${repository.full_name}: GitHub returned ${error.status}.`,
+          );
+          complete = false;
+          break;
+        }
+        throw error;
+      }
+
+      if (!Array.isArray(body)) {
+        complete = false;
+        break;
+      }
+
+      let reachedBeforeStart = false;
+      for (const star of body) {
+        const starredAt = star.starred_at?.slice(0, 10);
+        if (!starredAt) {
+          complete = false;
+          continue;
+        }
+
+        if (starredAt < range.startDate) {
+          reachedBeforeStart = true;
+          break;
+        }
+        if (starredAt <= range.effectiveEndDate) {
+          starsGainedThisYear++;
+        }
+      }
+
+      if (reachedBeforeStart) break;
+      url = getNextPage(link);
+
+      if (url && fetched >= MAX_REPOSITORY_STAR_HISTORY_FETCHES) {
+        complete = false;
+        break;
+      }
+    }
+
+    enriched.push({
+      ...repository,
+      starsGainedThisYear: complete ? starsGainedThisYear : null,
+    });
+  }
+
+  const enrichedByFullName = new Map(
+    enriched.map(repository => [
+      repository.full_name?.toLowerCase() ?? '',
+      repository,
+    ]),
+  );
+
+  return repositories.map((repository) => {
+    const key = repository.full_name?.toLowerCase() ?? '';
+    return enrichedByFullName.get(key) ?? {
+      ...repository,
+      starsGainedThisYear: null,
+    };
+  });
+}
+
 async function collectUsers(client) {
   const [byFollowers, byRepositories] = await Promise.all([
     client.searchUsers('followers'),
@@ -535,42 +697,62 @@ export function selectTop(users, metric, limit = 10) {
     .slice(0, limit);
 }
 
-export function getLeaderboards(users, repositories) {
+export function getLeaderboards(users, repositories, today = new Date().toISOString().slice(0, 10)) {
   const activeUsers = users.filter(
     user => user.contributions?.contributionsThisYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
-  const activeRepositories = repositories.filter(
-    repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
-  );
-  const starsByLogin = new Map(activeUsers.map(user => [user.login.toLowerCase(), 0]));
-  for (const repo of activeRepositories) {
-    const login = repo.owner?.login?.toLowerCase();
-    if (login && starsByLogin.has(login)) {
-      starsByLogin.set(login, starsByLogin.get(login) + (repo.stargazers_count ?? 0));
+  const range = getCalendarYearRange(today);
+  const activeRepositories = new Map();
+
+  for (const repository of repositories) {
+    const login = repository.owner?.login?.toLowerCase();
+    if (
+      repository.private === false &&
+      login &&
+      activeLogins.has(login)
+    ) {
+      const key = repository.full_name?.toLowerCase() ?? repository.html_url;
+      if (key) activeRepositories.set(key, repository);
     }
   }
 
-  const developersWithStars = activeUsers.map(user => ({
+  const repositoryStars = selectTop(
+    [...activeRepositories.values()].filter(
+      repository =>
+        Number.isFinite(repository.starsGainedThisYear) &&
+        repository.starsGainedThisYear > 0
+    ),
+    repository => repository.starsGainedThisYear,
+  ).map(repository => ({
+    ...repository,
+    fullName: repository.full_name,
+  }));
+
+  const developersWithYearlyRepositories = activeUsers.map(user => ({
     ...user,
-    totalRepositoryStars: starsByLogin.get(user.login.toLowerCase()) ?? 0,
+    repositoriesCreatedThisYear: countRepositoriesCreatedInRange(
+      [...activeRepositories.values()],
+      user.login,
+      range,
+    ),
   }));
 
   return {
     'contribution-streak': selectTop(
-      developersWithStars,
+      activeUsers,
       user => user.contributions?.longestStreak ?? Number.NaN
     ),
-    stars: selectTop(
-      developersWithStars.filter(user => user.repositoryStarsComplete),
-      user => user.totalRepositoryStars
-    ),
+    stars: repositoryStars,
     'annual-contributions': selectTop(
-      developersWithStars,
+      activeUsers,
       user => user.contributions?.contributionsThisYear ?? Number.NaN
     ),
-    followers: selectTop(developersWithStars, user => user.followers),
-    'public-repositories': selectTop(developersWithStars, user => user.public_repos),
+    followers: selectTop(activeUsers, user => user.followers),
+    'public-repositories': selectTop(
+      developersWithYearlyRepositories,
+      user => user.repositoriesCreatedThisYear,
+    ),
   };
 }
 
@@ -594,6 +776,12 @@ function formatDeveloper(user) {
   return `[${safeLabel}](https://github.com/${encodeURIComponent(user.login)})`;
 }
 
+function formatRepository(repository) {
+  const label = repository.full_name ?? repository.name ?? 'Repository';
+  const safeLabel = String(label).replaceAll('|', '\\|');
+  return `[${safeLabel}](${repository.html_url})`;
+}
+
 function makeTable(headers, rows, emptyMessage) {
   const header = `| ${headers.join(' | ')} |\n| ${headers.map((_, index) => index === 0 ? '---:' : '---').join(' | ')} |`;
   const body = rows.length
@@ -614,13 +802,17 @@ function renderCategoryTables(leaderboards) {
       empty: 'No contribution calendars available',
     },
     stars: {
-      headers: ['Rank', 'Developer', 'Stars across public repositories', 'Profile'],
-      rows: leaderboards.stars.map(user => [
-        formatDeveloper(user),
-        formatNumber(user.totalRepositoryStars),
-        'Public profile',
+      headers: ['Rank', 'Repository', 'Owner', 'Stars gained this year', 'Repository'],
+      rows: leaderboards.stars.map(repository => [
+        formatRepository(repository),
+        formatDeveloper({
+          login: repository.owner?.login,
+          name: repository.owner?.login,
+        }),
+        formatNumber(repository.starsGainedThisYear),
+        `[View Repository](${repository.html_url})`,
       ]),
-      empty: 'No public profiles available',
+      empty: 'No verified yearly repository-star gains available',
     },
     'annual-contributions': {
       headers: ['Rank', 'Developer', 'Contributions this year', 'Year'],
@@ -641,10 +833,10 @@ function renderCategoryTables(leaderboards) {
       empty: 'No public profiles available',
     },
     'public-repositories': {
-      headers: ['Rank', 'Developer', 'Public repositories', 'Profile'],
+      headers: ['Rank', 'Developer', 'Repositories created this year', 'Profile'],
       rows: leaderboards['public-repositories'].map((user) => [
         formatDeveloper(user),
-        formatNumber(user.public_repos),
+        formatNumber(user.repositoriesCreatedThisYear),
         'Public profile',
       ]),
       empty: 'No public profiles available',
@@ -686,6 +878,13 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
   const activeRepositories = repositories.filter(
     repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
   );
+  const activeDevelopersWithVerifiedStarHistory = activeUsers.filter((user) =>
+    activeRepositories.some(
+      repo =>
+        repo.owner?.login?.toLowerCase() === user.login.toLowerCase() &&
+        Number.isFinite(repo.starsGainedThisYear),
+    )
+  ).length;
   let result = replaceMarkerRegion(
     readme,
     'status',
@@ -698,7 +897,7 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       `| Last successful update | ${date} UTC |`,
       `| Indexed active public repositories | ${formatNumber(activeRepositories.length)} |`,
       `| Active developers | ${formatNumber(activeUsers.length)} |`,
-      `| Active developers with complete repository-star coverage | ${formatNumber(activeUsers.filter(user => user.repositoryStarsComplete).length)} |`,
+      `| Active developers with verified star-history coverage | ${formatNumber(activeDevelopersWithVerifiedStarHistory)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
       '| Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |',
       '| Ranking timezone | UTC |',
@@ -722,17 +921,23 @@ export async function updateLeaderboard({ token = process.env.GITHUB_TOKEN, root
   const today = utcDate(now);
   const { profiles, repositories } = await collectUsers(client);
   const users = await fetchContributionMetrics(client, profiles, today);
-  const readmePath = path.join(root, 'README.md');
-  const leaderboards = getLeaderboards(users, repositories);
-  const readme = await readFile(readmePath, 'utf8');
-  const updatedReadme = renderReadme(readme, users, repositories, leaderboards, now);
-
-  await writeAtomically(readmePath, updatedReadme);
-
   const activeUsers = users.filter(
     user => user.contributions.contributionsThisYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
+  const repositoriesWithStarHistory = await fetchRepositoryStarHistory(
+    client,
+    repositories,
+    activeLogins,
+    today,
+  );
+  const readmePath = path.join(root, 'README.md');
+  const leaderboards = getLeaderboards(users, repositoriesWithStarHistory, today);
+  const readme = await readFile(readmePath, 'utf8');
+  const updatedReadme = renderReadme(readme, users, repositoriesWithStarHistory, leaderboards, now);
+
+  await writeAtomically(readmePath, updatedReadme);
+
   const activeRepositoryCount = repositories.filter(
     repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
   ).length;
