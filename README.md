@@ -33,10 +33,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 14:55 UTC |
-| Indexed active public repositories | 159 |
+| Last successful update | 2026-12-05 17:06 UTC |
+| Indexed active public repositories | 201 |
 | Active developers | 5 |
-| Active developers with complete repository-star coverage | 3 |
+| Active developers with verified star-history coverage | 0 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -59,23 +59,21 @@ Ranks developers by their longest consecutive-day contribution streak from Janua
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Developer | Longest streak this year | Data coverage |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 2026-01-01 through 2026-12-05 |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 2026-05-21 through 2026-12-05 |
-| 3 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 2026-01-01 through 2026-12-05 |
-| 4 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1 days | 2026-01-01 through 2026-12-05 |
-| 5 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 1 days | 2026-01-01 through 2026-12-05 |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2026-01-01 through 2026-12-05 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 2026-01-01 through 2026-12-05 |
+| 3 | [砖家 (@brickspert)](https://github.com/brickspert) | 1 days | 2026-01-01 through 2026-12-05 |
+| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 days | 2026-01-01 through 2026-12-05 |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 days | 2026-01-01 through 2026-12-05 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
 
-Ranks developers by the total stars on all of their public repositories. A developer's score is the sum of each owned public repository's current star count.
+Ranks public repositories by stars gained during the current calendar year. Historical star timestamps are used; current totals are not substituted for yearly gains. The repository owner must be in the eligible Global Rank pool.
 
 <!-- GITHUB-LEADERBOARD:stars:START -->
-| Rank | Developer | Stars across public repositories | Profile |
-| ---: | --- | --- | --- |
-| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 14,164 | Public profile |
-| 2 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1,072 | Public profile |
-| 3 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 239 | Public profile |
+| Rank | Repository | Owner | Stars gained this year | Repository |
+| ---: | --- | --- | --- | --- |
+| — | No verified yearly repository-star gains available | — | — | — |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 Contribution Legend
@@ -85,11 +83,11 @@ Ranks developers by their total GitHub contributions from January 1 through the 
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Developer | Contributions this year | Year |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 2026 |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 2026 |
-| 3 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 2026 |
-| 4 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 6 | 2026 |
-| 5 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 5 | 2026 |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 2026 |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,774 | 2026 |
+| 3 | [砖家 (@brickspert)](https://github.com/brickspert) | 11 | 2026 |
+| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | 2026 |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 2026 |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -99,25 +97,25 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
-| 2 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 951 | Public profile |
-| 3 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 880 | Public profile |
-| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [砖家 (@brickspert)](https://github.com/brickspert) | 1,887 | Public profile |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
+| 3 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
+| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 763 | Public profile |
+| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
 
-Ranks developers by the number of public repositories they own.
+Ranks developers by the number of public repositories they created during the current calendar year. Repository creation counts use actual public repository creation dates.
 
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
-| Rank | Developer | Public repositories | Profile |
+| Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 8,832 | Public profile |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8,110 | Public profile |
-| 3 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 69 | Public profile |
-| 4 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 52 | Public profile |
-| 5 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 38 | Public profile |
+| 1 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | Public profile |
+| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 3 | [砖家 (@brickspert)](https://github.com/brickspert) | 0 | Public profile |
+| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
@@ -132,27 +130,28 @@ Each category is ranked using its own metric:
 
 | Category | Ranking metric |
 |---|---|
-| ⭐ Repository Stars Champion | Sum of stars across a developer's public repositories |
-| 📦 Repository King | Public repository count |
+| ⭐ Repository Stars Champion | Public repositories ranked by stars gained during the current calendar year |
+| 📦 Repository King | Public repositories created during the current calendar year |
 | 🔥 Contribution Streak Champion | Longest consecutive contribution streak within the current calendar year |
 | 📅 Contribution Legend | Contributions from January 1 through the latest data date of the current UTC calendar year |
 | 👥 Community Influencer | Public follower count |
 
-Only developers with at least one recorded contribution from January 1 through the latest successful data date of the current UTC calendar year are eligible for any category. This same eligibility filter applies to all five categories. Contribution totals and streaks are limited to that date range; streaks never carry over from a previous year. Each category is ranked independently; there is no composite score. The top 10 are selected from the active indexed candidate set, not from every GitHub account.
+Only developers in the existing Global Rank indexed pool with at least one recorded contribution from January 1 through the latest successful data date of the current UTC calendar year are eligible for any category. This shared eligibility filter applies to all five categories. Contribution totals and streaks are limited to that date range; streaks never carry over from a previous year. Each category is ranked independently; there is no composite score. Repeating developers across categories is allowed, but no developer or repository is duplicated within a category.
 
-The stars category includes only candidates whose public repositories were all fetched and verified. Candidates with more than 1,000 public repositories, or whose fetched repository count does not match their public profile, are excluded from that category rather than ranked with an incomplete star total.
+Repository star gains are calculated from GitHub's public star timestamps. Repository and owner data that cannot be verified completely is omitted rather than presented as an incomplete ranking.
 
 </details>
 
 ## ⚙️ How the Leaderboard Works
 
 1. Discover public GitHub accounts through GitHub user search (top 10 by followers and top 10 by public repository count).
-2. Fetch public profiles and all public repositories owned by each discovered developer using the GitHub REST API.
-3. Sum each candidate's public repository stars for the Repository Stars Champion category.
-4. Fetch the current calendar year's contribution calendars using the GitHub GraphQL API and calculate the year-to-date contribution total and within-year streak.
-5. Calculate and validate each statistic.
-6. Exclude candidates with no contributions during the current calendar year, then rank active developers independently in the five categories.
-7. Generate the Top 10 tables in this README.
+2. Fetch public profiles and all public repositories owned by each discovered Global Rank developer using the GitHub REST API.
+3. Fetch verified star timestamps for eligible public repositories to calculate stars gained during the current calendar year.
+4. Count eligible public repositories created during the current calendar year using actual repository creation dates.
+5. Fetch the current calendar year's contribution calendars using the GitHub GraphQL API and calculate the year-to-date contribution total and within-year streak.
+6. Calculate and validate each statistic.
+7. Exclude candidates with no contributions during the current calendar year, then rank active Global Rank developers independently in the five categories.
+8. Generate the Top 10 tables in this README.
 8. Run automatically through GitHub Actions.
 
 The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A personal access token is not required for the scheduled workflow.
@@ -165,7 +164,9 @@ The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A perso
 - A developer must have at least one contribution from January 1 through the last successful update date in the current UTC calendar year to appear in any category.
 - Contribution streaks are calculated only within the current calendar year and do not include prior-year days.
 - Contribution-calendar totals are not the same as commit counts.
-- Repository stars and follower counts are snapshots and can change.
+- Repository stars, public repository counts, and follower counts are snapshots and can change.
+- Repository Stars Champion uses public star timestamps to estimate stars gained during the current calendar year; GitHub API availability or pagination limits may leave a repository out of the ranking.
+- Community Influencer uses the latest public follower count, not an invented historical follower-growth total.
 - Candidates with more than 1,000 public repositories are omitted from the repository-stars category to keep scheduled indexing bounded.
 - Only public GitHub information is collected; private repositories are excluded.
 - Developers can request correction or removal through a repository issue.

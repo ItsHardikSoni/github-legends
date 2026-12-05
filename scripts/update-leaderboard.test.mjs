@@ -5,6 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 import {
   calculateContributionMetrics,
+  calculateStarsGainedInRange,
+  countRepositoriesCreatedInRange,
   getCalendarYearRange,
   getLeaderboards,
   replaceMarkerRegion,
@@ -116,6 +118,36 @@ test('rejects contribution calendars missing a current-year date', () => {
   );
 });
 
+test('counts only public repositories created during the inclusive current-year range', () => {
+  const repositories = [
+    { full_name: 'developer/a', owner: { login: 'developer' }, private: false, created_at: '2025-12-31T23:59:59Z' },
+    { full_name: 'developer/b', owner: { login: 'developer' }, private: false, created_at: '2026-01-01T00:00:00Z' },
+    { full_name: 'developer/c', owner: { login: 'developer' }, private: false, created_at: '2026-12-05T12:00:00Z' },
+    { full_name: 'developer/d', owner: { login: 'developer' }, private: true, created_at: '2026-06-01T00:00:00Z' },
+  ];
+
+  assert.equal(
+    countRepositoriesCreatedInRange(
+      repositories,
+      'developer',
+      getCalendarYearRange('2026-12-05'),
+    ),
+    2,
+  );
+});
+
+test('counts stars gained only within the inclusive current-year range', () => {
+  const range = getCalendarYearRange('2026-04-15');
+  const stargazers = [
+    { starred_at: '2026-04-15T12:00:00Z' },
+    { starred_at: '2026-01-01T00:00:00Z' },
+    { starred_at: '2025-12-31T23:59:59Z' },
+  ];
+
+  assert.equal(calculateStarsGainedInRange(stargazers, range), 2);
+  assert.equal(calculateStarsGainedInRange([{ starred_at: null }], range), null);
+});
+
 test('selects no more than ten leaders and breaks ties by login', () => {
   const users = Array.from({ length: 12 }, (_, index) => ({
     login: `developer-${String(12 - index).padStart(2, '0')}`,
@@ -128,7 +160,7 @@ test('selects no more than ten leaders and breaks ties by login', () => {
   assert.deepEqual(result.slice(0, 2).map((user) => user.login), ['developer-11', 'developer-12']);
 });
 
-test('ranks developers independently and sums stars across their public repositories', () => {
+test('ranks the five achievement categories independently and excludes inactive or duplicate entries', () => {
   const users = [
     { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, contributionsThisYear: 10 } },
     { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, contributionsThisYear: 20 } },
@@ -139,17 +171,18 @@ test('ranks developers independently and sums stars across their public reposito
     { login: 'inactive-user', followers: 1_000_000, public_repos: 1_000_000, repositoryStarsComplete: true, contributions: { longestStreak: 1_000_000, contributionsThisYear: 0 } },
   ];
   const repositories = [
-    { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
-    { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
-    { owner: { login: 'repo-king' }, stargazers_count: 10_000 },
-    { owner: { login: 'streak-champ' }, stargazers_count: 1 },
-    { owner: { login: 'contribution-legend' }, stargazers_count: 2 },
-    { owner: { login: 'influencer' }, stargazers_count: 3 },
-    { owner: { login: 'incomplete-star-champ' }, stargazers_count: 300_000 },
-    { owner: { login: 'inactive-user' }, stargazers_count: 1_000_000 },
+    { full_name: 'star-champ/project-a', name: 'project-a', html_url: 'https://github.com/star-champ/project-a', owner: { login: 'star-champ' }, private: false, created_at: '2026-02-01T00:00:00Z', starsGainedThisYear: 100_000 },
+    { full_name: 'star-champ/project-b', name: 'project-b', html_url: 'https://github.com/star-champ/project-b', owner: { login: 'star-champ' }, private: false, created_at: '2026-02-02T00:00:00Z', starsGainedThisYear: 100_000 },
+    { full_name: 'repo-king/project-c', name: 'project-c', html_url: 'https://github.com/repo-king/project-c', owner: { login: 'repo-king' }, private: false, created_at: '2026-03-01T00:00:00Z', starsGainedThisYear: 10_000 },
+    { full_name: 'repo-king/project-d', name: 'project-d', html_url: 'https://github.com/repo-king/project-d', owner: { login: 'repo-king' }, private: false, created_at: '2026-04-01T00:00:00Z', starsGainedThisYear: 10 },
+    { full_name: 'repo-king/project-e', name: 'project-e', html_url: 'https://github.com/repo-king/project-e', owner: { login: 'repo-king' }, private: false, created_at: '2026-05-01T00:00:00Z', starsGainedThisYear: 10 },
+    { full_name: 'streak-champ/project', name: 'project', html_url: 'https://github.com/streak-champ/project', owner: { login: 'streak-champ' }, private: false, created_at: '2025-01-01T00:00:00Z', starsGainedThisYear: 1 },
+    { full_name: 'influencer/project', name: 'project', html_url: 'https://github.com/influencer/project', owner: { login: 'influencer' }, private: false, created_at: '2025-01-01T00:00:00Z', starsGainedThisYear: 3 },
+    { full_name: 'inactive-user/project', name: 'project', html_url: 'https://github.com/inactive-user/project', owner: { login: 'inactive-user' }, private: false, created_at: '2026-01-01T00:00:00Z', starsGainedThisYear: 1_000_000 },
+    { full_name: 'outsider/project', name: 'project', html_url: 'https://github.com/outsider/project', owner: { login: 'outsider' }, private: false, created_at: '2026-01-01T00:00:00Z', starsGainedThisYear: 500_000 },
   ];
 
-  const leaderboards = getLeaderboards(users, repositories);
+  const leaderboards = getLeaderboards(users, repositories, '2026-12-05');
 
   assert.deepEqual(Object.keys(leaderboards).sort(), [
     'annual-contributions',
@@ -158,17 +191,27 @@ test('ranks developers independently and sums stars across their public reposito
     'public-repositories',
     'stars',
   ]);
-  assert.equal(leaderboards.stars[0].login, 'star-champ');
-  assert.equal(leaderboards.stars[0].totalRepositoryStars, 200_000);
-  assert.equal(leaderboards.stars.some(user => user.login === 'incomplete-star-champ'), false);
+  assert.equal(leaderboards.stars[0].full_name, 'star-champ/project-a');
+  assert.equal(leaderboards.stars[0].starsGainedThisYear, 100_000);
+  assert.equal(leaderboards.stars.some(repository => repository.owner.login === 'inactive-user'), false);
+  assert.equal(leaderboards.stars.some(repository => repository.owner.login === 'outsider'), false);
   for (const board of Object.values(leaderboards)) {
-    assert.equal(board.some(user => user.login === 'inactive-user'), false);
+    assert.equal(board.some(entry => entry.owner?.login === 'inactive-user' || entry.login === 'inactive-user'), false);
   }
   assert.equal(leaderboards['public-repositories'][0].login, 'repo-king');
   assert.equal(leaderboards['contribution-streak'][0].login, 'streak-champ');
   assert.equal(leaderboards['annual-contributions'][0].login, 'contribution-legend');
   assert.equal(leaderboards['annual-contributions'][0].contributions.contributionsThisYear, 100_000);
   assert.equal(leaderboards.followers[0].login, 'influencer');
+});
+
+test('workflow supports scheduled and manual refreshes and commits only README data', async () => {
+  const workflow = await readFile(new URL('../.github/workflows/update-leaderboard.yml', import.meta.url), 'utf8');
+
+  assert.match(workflow, /workflow_dispatch:/);
+  assert.match(workflow, /schedule:/);
+  assert.match(workflow, /git diff --cached --quiet/);
+  assert.match(workflow, /git add README\.md/);
 });
 
 test('replaces only the requested README marker region', () => {
@@ -221,6 +264,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
             name: 'sample-repo',
             full_name: 'sample-dev/sample-repo',
             html_url: 'https://github.com/sample-dev/sample-repo',
+            created_at: '2026-02-01T00:00:00Z',
             stargazers_count: 42,
             forks_count: 3,
             language: 'JavaScript',
@@ -231,6 +275,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
             name: 'top-repo',
             full_name: 'sample-dev/top-repo',
             html_url: 'https://github.com/sample-dev/top-repo',
+            created_at: '2026-03-01T00:00:00Z',
             stargazers_count: 97,
             forks_count: 10,
             language: 'TypeScript',
@@ -243,6 +288,25 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
             private: true,
           },
         ]);
+      }
+
+      if (
+        url.pathname === '/repos/sample-dev/sample-repo/stargazers' ||
+        url.pathname === '/repos/sample-dev/top-repo/stargazers'
+      ) {
+        const topRepo = url.pathname.endsWith('/top-repo/stargazers');
+        return Response.json(
+          topRepo
+            ? [
+                { starred_at: '2026-04-15T12:00:00Z' },
+                { starred_at: '2026-04-14T12:00:00Z' },
+                { starred_at: '2025-12-31T12:00:00Z' },
+              ]
+            : [
+                { starred_at: '2026-04-14T12:00:00Z' },
+                { starred_at: '2025-12-31T12:00:00Z' },
+              ],
+        );
       }
 
       if (url.pathname === '/graphql') {
@@ -322,12 +386,12 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
     assert.match(
       starsSection[1],
-      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 139 \| Public profile \|/
+      /\| 1 \| \[sample-dev\/top-repo\]\(https:\/\/github.com\/sample-dev\/top-repo\) \| \[sample-dev \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 \| \[View Repository\]\(https:\/\/github.com\/sample-dev\/top-repo\) \|/
     );
 
     assert.match(updatedReadme, /\| Indexed active public repositories \| 2 \|/);
     assert.match(updatedReadme, /\| Active developers \| 1 \|/);
-    assert.match(updatedReadme, /\| Active developers with complete repository-star coverage \| 1 \|/);
+    assert.match(updatedReadme, /\| Active developers with verified star-history coverage \| 1 \|/);
     const contributionsSection = updatedReadme.match(
       /<!-- GITHUB-LEADERBOARD:annual-contributions:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:annual-contributions:END -->/
     );
