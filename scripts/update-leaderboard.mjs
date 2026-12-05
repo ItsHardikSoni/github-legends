@@ -7,7 +7,7 @@ const API_URL = 'https://api.github.com';
 const GRAPHQL_URL = `${API_URL}/graphql`;
 const PER_SEARCH = 10;
 const API_CONCURRENCY = 2;
-const GRAPHQL_BATCH_SIZE = 10;
+const GRAPHQL_BATCH_SIZE = 5;
 const REST_REQUEST_BUDGET = 900;
 const MAX_REPOSITORIES_FOR_STAR_RANKING = 1000;
 const FIRST_CONTRIBUTION_YEAR = 2008;
@@ -341,6 +341,27 @@ async function fetchContributionMetrics(client, profiles, today) {
   const daysByLogin = new Map(profiles.map((profile) => [profile.login, new Map()]));
   const currentYear = Number(today.slice(0, 4));
 
+  async function fetchCalendarBatch(batch, year) {
+    try {
+      const data = await client.graphql(contributionQuery(batch, year, today));
+      if (!data) throw new Error(`GitHub GraphQL returned no data for contribution year ${year}.`);
+      return new Map(batch.map((profile, index) => [profile.login, data[`u${index}`]]));
+    } catch (error) {
+      if (!(error instanceof GitHubApiError) || error.status !== 502 || batch.length < 2) {
+        throw error;
+      }
+
+      const middle = Math.ceil(batch.length / 2);
+      console.warn(
+        `GraphQL returned 502 for ${batch.length} contribution calendars in ${year}; ` +
+        'retrying as smaller batches.',
+      );
+      const firstHalf = await fetchCalendarBatch(batch.slice(0, middle), year);
+      const secondHalf = await fetchCalendarBatch(batch.slice(middle), year);
+      return new Map([...firstHalf, ...secondHalf]);
+    }
+  }
+
   for (let year = earliestYear; year <= currentYear; year += 1) {
     console.log(
       `Fetching contribution calendars for ${year}...`
@@ -348,12 +369,10 @@ async function fetchContributionMetrics(client, profiles, today) {
     const eligible = profiles.filter((profile) => Number(profile.created_at.slice(0, 4)) <= year);
     for (let index = 0; index < eligible.length; index += GRAPHQL_BATCH_SIZE) {
       const batch = eligible.slice(index, index + GRAPHQL_BATCH_SIZE);
-      const query = contributionQuery(batch, year, today);
-      const data = await client.graphql(query);
-      if (!data) throw new Error(`GitHub GraphQL returned no data for contribution year ${year}.`);
+      const calendars = await fetchCalendarBatch(batch, year);
 
-      batch.forEach((profile, batchIndex) => {
-        const result = data[`u${batchIndex}`];
+      batch.forEach((profile) => {
+        const result = calendars.get(profile.login);
         const calendar = result?.contributionsCollection?.contributionCalendar;
         if (!calendar) throw new Error(`Missing ${year} contribution calendar for @${profile.login}.`);
 

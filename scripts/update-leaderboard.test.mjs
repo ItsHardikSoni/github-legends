@@ -149,10 +149,18 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
       if (url.pathname === '/graphql') {
         const { query } = JSON.parse(options.body);
+        const aliases = [...query.matchAll(/(\w+): user\(login: "([^"]+)"\)/g)];
+        if (aliases.length > 1) {
+          return new Response('temporary gateway error', {
+            status: 502,
+            headers: { 'retry-after': '0' },
+          });
+        }
+
         const [, from] = query.match(/from: "(\d{4}-\d{2}-\d{2})T/);
         const [, to] = query.match(/to: "(\d{4}-\d{2}-\d{2})T/);
         const data = Object.fromEntries(
-          [...query.matchAll(/(\w+): user\(login: "([^"]+)"\)/g)].map(([, alias, login]) => {
+          aliases.map(([, alias, login]) => {
             const contributionDays = [];
             for (let date = from; date <= to; date = new Date(new Date(`${date}T00:00:00Z`).getTime() + 86_400_000).toISOString().slice(0, 10)) {
               const contributionCount = {
@@ -214,7 +222,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
     assert.equal(
       requests.filter(({ url }) => url.pathname === '/graphql').length,
-      2
+      12
     );
   } finally {
     globalThis.fetch = originalFetch;
