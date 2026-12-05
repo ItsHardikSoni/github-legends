@@ -28,11 +28,12 @@
 **Top 10 per category** · Each ranking uses its own metric.
 
 <!-- GITHUB-LEADERBOARD:STATUS:START -->
-| Leaderboard status | Current value |
+| Status | Value |
 |---|---|
-| Last successful update | Pending first data sync |
-| Indexed developers | 0 |
-| Indexed public repositories | 0 |
+| Last successful update | 2026-12-05 11:16 UTC |
+| Indexed public repositories | 631 |
+| Indexed developers | 20 |
+| Developers with complete repository-star coverage | 10 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Ranking timezone | UTC |
 <!-- GITHUB-LEADERBOARD:STATUS:END -->
@@ -53,8 +54,17 @@ Ranks developers by their longest observed run of consecutive calendar days with
 
 <!-- GITHUB-LEADERBOARD:all-time-streak:START -->
 | Rank | Developer | Longest streak | Data coverage |
-|---:|---|---:|---|
-| — | Awaiting first successful sync | — | — |
+| ---: | --- | --- | --- |
+| 1 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 661 days | 2014-04-24 to current |
+| 2 | [Crowdbotics DEV (@crowdbotics-dev)](https://github.com/crowdbotics-dev) | 377 days | 2021-08-03 to current |
+| 3 | [Francisco Zanfranceschi (@zanfranceschi)](https://github.com/zanfranceschi) | 40 days | 2012-06-18 to current |
+| 4 | [@autotester-one](https://github.com/autotester-one) | 30 days | 2017-06-26 to current |
+| 5 | [Calistus Igwilo (@calistus-igwilo)](https://github.com/calistus-igwilo) | 15 days | 2019-07-26 to current |
+| 6 | [Kevin Hatfield (@Cloudxtreme)](https://github.com/Cloudxtreme) | 12 days | 2012-05-12 to current |
+| 7 | [十三 (@ZHENFENG13)](https://github.com/ZHENFENG13) | 10 days | 2015-02-10 to current |
+| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 2026-05-18 to current |
+| 9 | [叶小钗 (@yexiaochai)](https://github.com/yexiaochai) | 8 days | 2013-08-22 to current |
+| 10 | [Brian (@briancodex)](https://github.com/briancodex) | 7 days | 2020-03-13 to current |
 <!-- GITHUB-LEADERBOARD:all-time-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -63,8 +73,17 @@ Ranks developers by the total stars on all of their public repositories. A devel
 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Developer | Stars across public repositories | Profile |
-|---:|---|---:|---|
-| — | Awaiting first successful sync | — | — |
+| ---: | --- | --- | --- |
+| 1 | [yangyangwithgnu (@yangyangwithgnu)](https://github.com/yangyangwithgnu) | 22,120 | Public profile |
+| 2 | [杨充 (@yangchong211)](https://github.com/yangchong211) | 21,137 | Public profile |
+| 3 | [十三 (@ZHENFENG13)](https://github.com/ZHENFENG13) | 13,612 | Public profile |
+| 4 | [Christophe Coenraets (@ccoenraets)](https://github.com/ccoenraets) | 13,409 | Public profile |
+| 5 | [马天宇 (@litesuits)](https://github.com/litesuits) | 7,735 | Public profile |
+| 6 | [@huaxz1986](https://github.com/huaxz1986) | 6,699 | Public profile |
+| 7 | [Francisco Zanfranceschi (@zanfranceschi)](https://github.com/zanfranceschi) | 6,135 | Public profile |
+| 8 | [Calistus Igwilo (@calistus-igwilo)](https://github.com/calistus-igwilo) | 3,865 | Public profile |
+| 9 | [Brian (@briancodex)](https://github.com/briancodex) | 3,017 | Public profile |
+| 10 | [叶小钗 (@yexiaochai)](https://github.com/yexiaochai) | 2,403 | Public profile |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 Contribution Legend
@@ -73,8 +92,17 @@ Ranks developers by their total GitHub contributions in the current calendar yea
 
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Developer | Contributions this year | Year |
-|---:|---|---:|---:|
-| — | Awaiting first successful sync | — | — |
+| ---: | --- | --- | --- |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 2026 |
+| 2 | [Francisco Zanfranceschi (@zanfranceschi)](https://github.com/zanfranceschi) | 2,369 | 2026 |
+| 3 | [Brian (@briancodex)](https://github.com/briancodex) | 2 | 2026 |
+| 4 | [@huaxz1986](https://github.com/huaxz1986) | 2 | 2026 |
+| 5 | [马天宇 (@litesuits)](https://github.com/litesuits) | 2 | 2026 |
+| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 2026 |
+| 7 | [@autotester-one](https://github.com/autotester-one) | 0 | 2026 |
+| 8 | [@bridgecrew-perf4](https://github.com/bridgecrew-perf4) | 0 | 2026 |
+| 9 | [@bridgecrew-perf7](https://github.com/bridgecrew-perf7) | 0 | 2026 |
+| 10 | [Calistus Igwilo (@calistus-igwilo)](https://github.com/calistus-igwilo) | 0 | 2026 |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -83,8 +111,17 @@ Ranks developers by their public GitHub follower count at the last successful pr
 
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
-|---:|---|---:|---|
-| — | Awaiting first successful sync | — | — |
+| ---: | --- | --- | --- |
+| 1 | [yangyangwithgnu (@yangyangwithgnu)](https://github.com/yangyangwithgnu) | 3,900 | Public profile |
+| 2 | [Brian (@briancodex)](https://github.com/briancodex) | 3,378 | Public profile |
+| 3 | [Calistus Igwilo (@calistus-igwilo)](https://github.com/calistus-igwilo) | 3,031 | Public profile |
+| 4 | [Christophe Coenraets (@ccoenraets)](https://github.com/ccoenraets) | 2,960 | Public profile |
+| 5 | [马天宇 (@litesuits)](https://github.com/litesuits) | 2,861 | Public profile |
+| 6 | [十三 (@ZHENFENG13)](https://github.com/ZHENFENG13) | 2,541 | Public profile |
+| 7 | [叶小钗 (@yexiaochai)](https://github.com/yexiaochai) | 2,493 | Public profile |
+| 8 | [杨充 (@yangchong211)](https://github.com/yangchong211) | 2,390 | Public profile |
+| 9 | [Francisco Zanfranceschi (@zanfranceschi)](https://github.com/zanfranceschi) | 2,371 | Public profile |
+| 10 | [@huaxz1986](https://github.com/huaxz1986) | 2,299 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -93,8 +130,17 @@ Ranks developers by the number of public repositories they own.
 
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Public repositories | Profile |
-|---:|---|---:|---|
-| — | Awaiting first successful sync | — | — |
+| ---: | --- | --- | --- |
+| 1 | [@heroku-production-services-machine-user](https://github.com/heroku-production-services-machine-user) | 36,868 | Public profile |
+| 2 | [Crowdbotics DEV (@crowdbotics-dev)](https://github.com/crowdbotics-dev) | 25,365 | Public profile |
+| 3 | [Kevin Hatfield (@Cloudxtreme)](https://github.com/Cloudxtreme) | 22,631 | Public profile |
+| 4 | [airbender (@digideskio)](https://github.com/digideskio) | 19,087 | Public profile |
+| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 18,955 | Public profile |
+| 6 | [@ecogit-stage](https://github.com/ecogit-stage) | 18,915 | Public profile |
+| 7 | [@bridgecrew-perf7](https://github.com/bridgecrew-perf7) | 15,795 | Public profile |
+| 8 | [@autotester-one](https://github.com/autotester-one) | 15,526 | Public profile |
+| 9 | [@bridgecrew-perf4](https://github.com/bridgecrew-perf4) | 12,829 | Public profile |
+| 10 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 12,482 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
