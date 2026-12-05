@@ -33,10 +33,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 18:02 UTC |
-| Indexed active public repositories | 1,032 |
-| Active developers | 11 |
-| Active developers with star-history data | 7 |
+| Last successful update | 2026-12-05 18:07 UTC |
+| Indexed active public repositories | 324 |
+| Active developers | 7 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -59,16 +59,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [morluto (@morluto)](https://github.com/morluto) | 328 days | 59,042 |
-| 2 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 233 days | 4,243 |
-| 3 | [John Resig (@jeresig)](https://github.com/jeresig) | 81 days | 10,286 |
-| 4 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 49 days | 2,521 |
-| 5 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 25 days | 976 |
-| 6 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 12 days | 1,205 |
-| 7 | [@fengjixuchui](https://github.com/fengjixuchui) | 6 days | 101 |
-| 8 | [@tmcquind](https://github.com/tmcquind) | 5 days | 10,069 |
-| 9 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 4 days | 101 |
-| 10 | [Easy (@easychen)](https://github.com/easychen) | 4 days | 401 |
+| 1 | [Max Lv (@madeye)](https://github.com/madeye) | 220 days | 5,558 |
+| 2 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 62 days | 3,192 |
+| 3 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 43 days | 3,451 |
+| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 5 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 3 days | 13 |
+| 6 | [brightmart (@brightmart)](https://github.com/brightmart) | 1 day | 6 |
+| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [morluto/rea](https://github.com/morluto/rea) | [morluto (@morluto)](https://github.com/morluto) | 490,299 | [View Repository](https://github.com/morluto/rea) |
-| 2 | [antirez/ds4](https://github.com/antirez/ds4) | [antirez (@antirez)](https://github.com/antirez) | 24,522 | [View Repository](https://github.com/antirez/ds4) |
-| 3 | [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | [topjohnwu (@topjohnwu)](https://github.com/topjohnwu) | 7,952 | [View Repository](https://github.com/topjohnwu/Magisk) |
-| 4 | [easychen/opc-methodology](https://github.com/easychen/opc-methodology) | [easychen (@easychen)](https://github.com/easychen) | 4,919 | [View Repository](https://github.com/easychen/opc-methodology) |
-| 5 | [antirez/h3.c](https://github.com/antirez/h3.c) | [antirez (@antirez)](https://github.com/antirez) | 3,111 | [View Repository](https://github.com/antirez/h3.c) |
-| 6 | [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) | [morluto (@morluto)](https://github.com/morluto) | 2,469 | [View Repository](https://github.com/morluto/awesome-reverse-engineering) |
-| 7 | [antirez/iris.c](https://github.com/antirez/iris.c) | [antirez (@antirez)](https://github.com/antirez) | 2,085 | [View Repository](https://github.com/antirez/iris.c) |
-| 8 | [antirez/voxtral.c](https://github.com/antirez/voxtral.c) | [antirez (@antirez)](https://github.com/antirez) | 1,755 | [View Repository](https://github.com/antirez/voxtral.c) |
-| 9 | [stormzhang/ai-coding-guide](https://github.com/stormzhang/ai-coding-guide) | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 1,214 | [View Repository](https://github.com/stormzhang/ai-coding-guide) |
-| 10 | [easychen/lean-side-bussiness](https://github.com/easychen/lean-side-bussiness) | [easychen (@easychen)](https://github.com/easychen) | 848 | [View Repository](https://github.com/easychen/lean-side-bussiness) |
+| 1 | [madeye/BaoLianDeng](https://github.com/madeye/BaoLianDeng) | [madeye (@madeye)](https://github.com/madeye) | 524 | [View Repository](https://github.com/madeye/BaoLianDeng) |
+| 2 | [krzysztofzablocki/Inject](https://github.com/krzysztofzablocki/Inject) | [krzysztofzablocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 345 | [View Repository](https://github.com/krzysztofzablocki/Inject) |
+| 3 | [madeye/ServerBox](https://github.com/madeye/ServerBox) | [madeye (@madeye)](https://github.com/madeye) | 319 | [View Repository](https://github.com/madeye/ServerBox) |
+| 4 | [hzlzh/Best-App](https://github.com/hzlzh/Best-App) | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 309 | [View Repository](https://github.com/hzlzh/Best-App) |
+| 5 | [madeye/Legend-of-Sword-and-Fairy](https://github.com/madeye/Legend-of-Sword-and-Fairy) | [madeye (@madeye)](https://github.com/madeye) | 200 | [View Repository](https://github.com/madeye/Legend-of-Sword-and-Fairy) |
+| 6 | [brightmart/nlp_chinese_corpus](https://github.com/brightmart/nlp_chinese_corpus) | [brightmart (@brightmart)](https://github.com/brightmart) | 199 | [View Repository](https://github.com/brightmart/nlp_chinese_corpus) |
+| 7 | [madeye/proxydroid](https://github.com/madeye/proxydroid) | [madeye (@madeye)](https://github.com/madeye) | 180 | [View Repository](https://github.com/madeye/proxydroid) |
+| 8 | [madeye/ad-skipper](https://github.com/madeye/ad-skipper) | [madeye (@madeye)](https://github.com/madeye) | 140 | [View Repository](https://github.com/madeye/ad-skipper) |
+| 9 | [krzysztofzablocki/Sourcery](https://github.com/krzysztofzablocki/Sourcery) | [krzysztofzablocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 119 | [View Repository](https://github.com/krzysztofzablocki/Sourcery) |
+| 10 | [madeye/mcp-cli](https://github.com/madeye/mcp-cli) | [madeye (@madeye)](https://github.com/madeye) | 117 | [View Repository](https://github.com/madeye/mcp-cli) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -97,16 +94,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [morluto (@morluto)](https://github.com/morluto) | 59,042 | 328 days |
-| 2 | [John Resig (@jeresig)](https://github.com/jeresig) | 10,286 | 81 days |
-| 3 | [@tmcquind](https://github.com/tmcquind) | 10,069 | 5 days |
-| 4 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 4,243 | 233 days |
-| 5 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 2,521 | 49 days |
-| 6 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 1,205 | 12 days |
-| 7 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 976 | 25 days |
-| 8 | [Easy (@easychen)](https://github.com/easychen) | 401 | 4 days |
-| 9 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 101 | 4 days |
-| 10 | [@fengjixuchui](https://github.com/fengjixuchui) | 101 | 6 days |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [Max Lv (@madeye)](https://github.com/madeye) | 5,558 | 220 days |
+| 3 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 3,451 | 43 days |
+| 4 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 3,192 | 62 days |
+| 5 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 13 | 3 days |
+| 6 | [brightmart (@brightmart)](https://github.com/brightmart) | 6 | 1 day |
+| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -116,16 +110,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 32,896 | Public profile |
-| 2 | [John Resig (@jeresig)](https://github.com/jeresig) | 19,298 | Public profile |
-| 3 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 16,293 | Public profile |
-| 4 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 15,370 | Public profile |
-| 5 | [morluto (@morluto)](https://github.com/morluto) | 15,182 | Public profile |
-| 6 | [TomNomNom (@tomnomnom)](https://github.com/tomnomnom) | 14,064 | Public profile |
-| 7 | [Easy (@easychen)](https://github.com/easychen) | 12,516 | Public profile |
-| 8 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 12,391 | Public profile |
-| 9 | [@fengjixuchui](https://github.com/fengjixuchui) | 941 | Public profile |
-| 10 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 131 | Public profile |
+| 1 | [Max Lv (@madeye)](https://github.com/madeye) | 5,234 | Public profile |
+| 2 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 4,885 | Public profile |
+| 3 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 3,679 | Public profile |
+| 4 | [brightmart (@brightmart)](https://github.com/brightmart) | 3,538 | Public profile |
+| 5 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 3,501 | Public profile |
+| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
+| 7 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -135,16 +126,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [morluto (@morluto)](https://github.com/morluto) | 294 | Public profile |
-| 2 | [Easy (@easychen)](https://github.com/easychen) | 69 | Public profile |
-| 3 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 20 | Public profile |
-| 4 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 5 | Public profile |
-| 5 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 3 | Public profile |
-| 6 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 3 | Public profile |
-| 7 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 0 | Public profile |
-| 8 | [@fengjixuchui](https://github.com/fengjixuchui) | 0 | Public profile |
-| 9 | [John Resig (@jeresig)](https://github.com/jeresig) | 0 | Public profile |
-| 10 | [@tmcquind](https://github.com/tmcquind) | 0 | Public profile |
+| 1 | [Max Lv (@madeye)](https://github.com/madeye) | 83 | Public profile |
+| 2 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 1 | Public profile |
+| 3 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 1 | Public profile |
+| 4 | [brightmart (@brightmart)](https://github.com/brightmart) | 0 | Public profile |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
+| 6 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 7 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
