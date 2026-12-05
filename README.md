@@ -33,10 +33,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 17:57 UTC |
-| Indexed active public repositories | 160 |
-| Active developers | 5 |
-| Active developers with verified star-history coverage | 0 |
+| Last successful update | 2026-12-05 18:02 UTC |
+| Indexed active public repositories | 1,032 |
+| Active developers | 11 |
+| Active developers with star-history data | 7 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -59,21 +59,35 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,110 |
-| 2 | [张涛 (@kymjs)](https://github.com/kymjs) | 15 days | 368 |
-| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 9 days | 296 |
-| 4 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 2 days | 66 |
-| 5 | [砖家 (@brickspert)](https://github.com/brickspert) | 1 day | 11 |
+| 1 | [morluto (@morluto)](https://github.com/morluto) | 328 days | 59,042 |
+| 2 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 233 days | 4,243 |
+| 3 | [John Resig (@jeresig)](https://github.com/jeresig) | 81 days | 10,286 |
+| 4 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 49 days | 2,521 |
+| 5 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 25 days | 976 |
+| 6 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 12 days | 1,205 |
+| 7 | [@fengjixuchui](https://github.com/fengjixuchui) | 6 days | 101 |
+| 8 | [@tmcquind](https://github.com/tmcquind) | 5 days | 10,069 |
+| 9 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 4 days | 101 |
+| 10 | [Easy (@easychen)](https://github.com/easychen) | 4 days | 401 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
 
-Ranks public repositories by stars gained during the current calendar year. Historical star timestamps are used; current totals are not substituted for yearly gains. The repository owner must be in the eligible Global Rank pool.
+Ranks public repositories by estimated stars gained during the current calendar year, based on GitHub's weekly aggregated star-history data. Current total stars are not substituted for yearly gains. GitHub notes that the week and day boundaries in this endpoint may not align with UTC, so the calendar-year count is an estimate. The repository owner must be in the eligible indexed developer pool.
 
 <!-- GITHUB-LEADERBOARD:stars:START -->
-| Rank | Repository | Owner | Stars gained this year | Repository |
+| Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| — | No verified yearly repository-star gains available | — | — | — |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | [morluto (@morluto)](https://github.com/morluto) | 490,299 | [View Repository](https://github.com/morluto/rea) |
+| 2 | [antirez/ds4](https://github.com/antirez/ds4) | [antirez (@antirez)](https://github.com/antirez) | 24,522 | [View Repository](https://github.com/antirez/ds4) |
+| 3 | [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | [topjohnwu (@topjohnwu)](https://github.com/topjohnwu) | 7,952 | [View Repository](https://github.com/topjohnwu/Magisk) |
+| 4 | [easychen/opc-methodology](https://github.com/easychen/opc-methodology) | [easychen (@easychen)](https://github.com/easychen) | 4,919 | [View Repository](https://github.com/easychen/opc-methodology) |
+| 5 | [antirez/h3.c](https://github.com/antirez/h3.c) | [antirez (@antirez)](https://github.com/antirez) | 3,111 | [View Repository](https://github.com/antirez/h3.c) |
+| 6 | [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) | [morluto (@morluto)](https://github.com/morluto) | 2,469 | [View Repository](https://github.com/morluto/awesome-reverse-engineering) |
+| 7 | [antirez/iris.c](https://github.com/antirez/iris.c) | [antirez (@antirez)](https://github.com/antirez) | 2,085 | [View Repository](https://github.com/antirez/iris.c) |
+| 8 | [antirez/voxtral.c](https://github.com/antirez/voxtral.c) | [antirez (@antirez)](https://github.com/antirez) | 1,755 | [View Repository](https://github.com/antirez/voxtral.c) |
+| 9 | [stormzhang/ai-coding-guide](https://github.com/stormzhang/ai-coding-guide) | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 1,214 | [View Repository](https://github.com/stormzhang/ai-coding-guide) |
+| 10 | [easychen/lean-side-bussiness](https://github.com/easychen/lean-side-bussiness) | [easychen (@easychen)](https://github.com/easychen) | 848 | [View Repository](https://github.com/easychen/lean-side-bussiness) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -83,11 +97,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,110 | 40 days |
-| 2 | [张涛 (@kymjs)](https://github.com/kymjs) | 368 | 15 days |
-| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 296 | 9 days |
-| 4 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 66 | 2 days |
-| 5 | [砖家 (@brickspert)](https://github.com/brickspert) | 11 | 1 day |
+| 1 | [morluto (@morluto)](https://github.com/morluto) | 59,042 | 328 days |
+| 2 | [John Resig (@jeresig)](https://github.com/jeresig) | 10,286 | 81 days |
+| 3 | [@tmcquind](https://github.com/tmcquind) | 10,069 | 5 days |
+| 4 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 4,243 | 233 days |
+| 5 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 2,521 | 49 days |
+| 6 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 1,205 | 12 days |
+| 7 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 976 | 25 days |
+| 8 | [Easy (@easychen)](https://github.com/easychen) | 401 | 4 days |
+| 9 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 101 | 4 days |
+| 10 | [@fengjixuchui](https://github.com/fengjixuchui) | 101 | 6 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -97,11 +116,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [张涛 (@kymjs)](https://github.com/kymjs) | 3,056 | Public profile |
-| 2 | [砖家 (@brickspert)](https://github.com/brickspert) | 1,887 | Public profile |
-| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 1,674 | Public profile |
-| 4 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 1,569 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 32,896 | Public profile |
+| 2 | [John Resig (@jeresig)](https://github.com/jeresig) | 19,298 | Public profile |
+| 3 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 16,293 | Public profile |
+| 4 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 15,370 | Public profile |
+| 5 | [morluto (@morluto)](https://github.com/morluto) | 15,182 | Public profile |
+| 6 | [TomNomNom (@tomnomnom)](https://github.com/tomnomnom) | 14,064 | Public profile |
+| 7 | [Easy (@easychen)](https://github.com/easychen) | 12,516 | Public profile |
+| 8 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 12,391 | Public profile |
+| 9 | [@fengjixuchui](https://github.com/fengjixuchui) | 941 | Public profile |
+| 10 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 131 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -111,11 +135,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [张涛 (@kymjs)](https://github.com/kymjs) | 8 | Public profile |
-| 2 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 6 | Public profile |
-| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 0 | Public profile |
-| 4 | [砖家 (@brickspert)](https://github.com/brickspert) | 0 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 1 | [morluto (@morluto)](https://github.com/morluto) | 294 | Public profile |
+| 2 | [Easy (@easychen)](https://github.com/easychen) | 69 | Public profile |
+| 3 | [Salvatore Sanfilippo (@antirez)](https://github.com/antirez) | 20 | Public profile |
+| 4 | [stormzhang (@stormzhang)](https://github.com/stormzhang) | 5 | Public profile |
+| 5 | [Charles Chrismann (@Charles-Chrismann)](https://github.com/Charles-Chrismann) | 3 | Public profile |
+| 6 | [John Wu (@topjohnwu)](https://github.com/topjohnwu) | 3 | Public profile |
+| 7 | [Sky Guy (@5ky9uy)](https://github.com/5ky9uy) | 0 | Public profile |
+| 8 | [@fengjixuchui](https://github.com/fengjixuchui) | 0 | Public profile |
+| 9 | [John Resig (@jeresig)](https://github.com/jeresig) | 0 | Public profile |
+| 10 | [@tmcquind](https://github.com/tmcquind) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
@@ -130,7 +159,7 @@ Each category is ranked using its own metric:
 
 | Category | Ranking metric |
 |---|---|
-| ⭐ Repository Stars Champion | Public repositories ranked by stars gained during the current calendar year |
+| ⭐ Repository Stars Champion | Public repositories ranked by estimated stars gained during the current calendar year |
 | 📦 Repository King | Public repositories created during the current calendar year |
 | 🔥 Streaks | Longest consecutive contribution streak within the current calendar year |
 | 📅 The most contributions | Contributions from January 1 through the latest data date of the current UTC calendar year |
@@ -138,7 +167,7 @@ Each category is ranked using its own metric:
 
 Only developers in the existing Global Rank indexed pool with at least one recorded contribution from January 1 through the latest successful data date of the current UTC calendar year are eligible for any category. This shared eligibility filter applies to all five categories. Contribution totals and streaks are limited to that date range; streaks never carry over from a previous year. Each category is ranked independently; there is no composite score. Repeating developers across categories is allowed, but no developer or repository is duplicated within a category.
 
-Repository star gains are calculated from GitHub's public star timestamps. Repository and owner data that cannot be verified completely is omitted rather than presented as an incomplete ranking.
+Repository star gains are estimated from GitHub's weekly aggregated star-history endpoint. Its week/day boundaries may not align with UTC, so yearly totals are estimates. Repositories with incomplete or unavailable history are omitted rather than presented as a complete ranking.
 
 </details>
 
@@ -146,7 +175,7 @@ Repository star gains are calculated from GitHub's public star timestamps. Repos
 
 1. Discover public GitHub accounts through GitHub user search (top 10 by followers and top 10 by public repository count).
 2. Fetch public profiles and all public repositories owned by each discovered Global Rank developer using the GitHub REST API.
-3. Fetch verified star timestamps for eligible public repositories to calculate stars gained during the current calendar year.
+3. Fetch weekly aggregated star-history data for eligible public repositories to estimate stars gained during the current calendar year.
 4. Count eligible public repositories created during the current calendar year using actual repository creation dates.
 5. Fetch the current calendar year's contribution calendars using the GitHub GraphQL API and calculate the year-to-date contribution total and within-year streak.
 6. Calculate and validate each statistic.
@@ -165,7 +194,7 @@ The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A perso
 - Contribution streaks are calculated only within the current calendar year and do not include prior-year days.
 - Contribution-calendar totals are not the same as commit counts.
 - Repository stars, public repository counts, and follower counts are snapshots and can change.
-- Repository Stars Champion uses public star timestamps to estimate stars gained during the current calendar year; GitHub API availability or pagination limits may leave a repository out of the ranking.
+- Repository Stars Champion uses GitHub's aggregated weekly star-history endpoint to estimate current-calendar-year gains; its week/day boundaries may not align with UTC, and API availability or pagination limits may leave a repository out of the ranking.
 - Community Influencer uses the latest public follower count, not an invented historical follower-growth total.
 - Candidates with more than 1,000 public repositories are omitted from the repository-stars category to keep scheduled indexing bounded.
 - Only public GitHub information is collected; private repositories are excluded.
@@ -206,6 +235,7 @@ Please open an issue before proposing changes to the ranking methodology.
 - [GitHub REST API](https://docs.github.com/en/rest)
 - [GitHub GraphQL API](https://docs.github.com/en/graphql)
 - [GitHub Contribution Calendar](https://docs.github.com/en/graphql/reference/objects#contributioncalendar)
+- [GitHub Repository Star History](https://docs.github.com/en/rest/activity/starring#get-repository-star-history)
 - [GitHub Actions](https://docs.github.com/en/actions)
 
 ---

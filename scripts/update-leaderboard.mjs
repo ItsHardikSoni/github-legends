@@ -68,7 +68,7 @@ class GitHubClient {
           headers: {
             Accept: 'application/vnd.github+json',
             Authorization: `Bearer ${this.token}`,
-            'X-GitHub-Api-Version': '2022-11-28',
+            'X-GitHub-Api-Version': '2026-03-10',
             'User-Agent': 'github-legends-leaderboard',
             ...extraHeaders,
             ...(payload
@@ -278,21 +278,32 @@ export function countRepositoriesCreatedInRange(repositories, ownerLogin, range)
   return uniqueRepositories.size;
 }
 
-export function calculateStarsGainedInRange(stargazers, range) {
-  if (!Array.isArray(stargazers)) return null;
-
+export function calculateStarsGainedInRange(weeklyHistory, range) {
+  if (!Array.isArray(weeklyHistory)) return null;
   let count = 0;
-  let complete = true;
 
-  for (const star of stargazers) {
-    const starredAt = star.starred_at?.slice(0, 10);
-    if (!starredAt) return null;
+  for (const week of weeklyHistory) {
+    if (
+      !Number.isInteger(week.week) ||
+      !Array.isArray(week.days) ||
+      week.days.length !== 7 ||
+      !week.days.every(stars => Number.isInteger(stars) && stars >= 0)
+    ) {
+      return null;
+    }
 
-    if (starredAt < range.startDate) break;
-    if (starredAt <= range.effectiveEndDate) count++;
+    const weekStart = new Date(week.week * 1000);
+    if (!Number.isFinite(weekStart.getTime())) return null;
+
+    week.days.forEach((stars, index) => {
+      const date = addDays(utcDate(weekStart), index);
+      if (date >= range.startDate && date <= range.effectiveEndDate) {
+        count += stars;
+      }
+    });
   }
 
-  return complete ? count : null;
+  return count;
 }
 
 async function mapWithConcurrency(items, limit, mapper) {
@@ -480,9 +491,9 @@ async function fetchRepositoryStarHistory(client, repositories, activeLogins, to
     if (fetched >= MAX_REPOSITORY_STAR_HISTORY_FETCHES) break;
 
     let url = new URL(
-      `${API_URL}/repos/${encodeURIComponent(repository.owner.login)}/${encodeURIComponent(repository.name)}/stargazers`,
+      `${API_URL}/repos/${encodeURIComponent(repository.owner.login)}/${encodeURIComponent(repository.name)}/stargazers/history`,
     );
-    url.searchParams.set('per_page', '100');
+    url.searchParams.set('per_page', '30');
 
     let starsGainedThisYear = 0;
     let complete = true;
@@ -499,10 +510,7 @@ async function fetchRepositoryStarHistory(client, repositories, activeLogins, to
       let body;
       let link;
       try {
-        const response = await client.rest(
-          url,
-          { Accept: 'application/vnd.github.star+json' },
-        );
+        const response = await client.rest(url);
         body = response.body;
         link = response.link;
       } catch (error) {
@@ -524,24 +532,23 @@ async function fetchRepositoryStarHistory(client, repositories, activeLogins, to
         break;
       }
 
-      let reachedBeforeStart = false;
-      for (const star of body) {
-        const starredAt = star.starred_at?.slice(0, 10);
-        if (!starredAt) {
-          complete = false;
-          continue;
-        }
+      if (!body.length) break;
 
-        if (starredAt < range.startDate) {
-          reachedBeforeStart = true;
-          break;
-        }
-        if (starredAt <= range.effectiveEndDate) {
-          starsGainedThisYear++;
-        }
+      const pageStars = calculateStarsGainedInRange(body, range);
+      if (pageStars === null) {
+        complete = false;
+        break;
       }
+      starsGainedThisYear += pageStars;
 
-      if (reachedBeforeStart) break;
+      const oldestWeek = body.at(-1);
+      const oldestWeekStart = new Date(oldestWeek.week * 1000);
+      if (!Number.isFinite(oldestWeekStart.getTime())) {
+        complete = false;
+        break;
+      }
+      if (addDays(utcDate(oldestWeekStart), 6) < range.startDate) break;
+
       url = getNextPage(link);
 
       if (url && fetched >= MAX_REPOSITORY_STAR_HISTORY_FETCHES) {
@@ -806,7 +813,7 @@ function renderCategoryTables(leaderboards) {
       empty: 'No contribution calendars available',
     },
     stars: {
-      headers: ['Rank', 'Repository', 'Owner', 'Stars gained this year', 'Repository'],
+      headers: ['Rank', 'Repository', 'Owner', 'Estimated stars gained this year', 'Repository'],
       rows: leaderboards.stars.map(repository => [
         formatRepository(repository),
         formatDeveloper({
@@ -816,7 +823,7 @@ function renderCategoryTables(leaderboards) {
         formatNumber(repository.starsGainedThisYear),
         `[View Repository](${repository.html_url})`,
       ]),
-      empty: 'No verified yearly repository-star gains available',
+      empty: 'No repository star-history data available',
     },
     'annual-contributions': {
       headers: ['Rank', 'Who', 'Contributions', 'Longest streak'],
@@ -882,7 +889,7 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
   const activeRepositories = repositories.filter(
     repo => activeLogins.has(repo.owner?.login?.toLowerCase()),
   );
-  const activeDevelopersWithVerifiedStarHistory = activeUsers.filter((user) =>
+  const activeDevelopersWithStarHistory = activeUsers.filter((user) =>
     activeRepositories.some(
       repo =>
         repo.owner?.login?.toLowerCase() === user.login.toLowerCase() &&
@@ -901,7 +908,7 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       `| Last successful update | ${date} UTC |`,
       `| Indexed active public repositories | ${formatNumber(activeRepositories.length)} |`,
       `| Active developers | ${formatNumber(activeUsers.length)} |`,
-      `| Active developers with verified star-history coverage | ${formatNumber(activeDevelopersWithVerifiedStarHistory)} |`,
+      `| Active developers with star-history data | ${formatNumber(activeDevelopersWithStarHistory)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
       '| Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |',
       '| Ranking timezone | UTC |',
