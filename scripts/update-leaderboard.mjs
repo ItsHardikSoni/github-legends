@@ -10,13 +10,12 @@ const API_CONCURRENCY = 2;
 const GRAPHQL_BATCH_SIZE = 5;
 const REST_REQUEST_BUDGET = 900;
 const MAX_REPOSITORIES_FOR_STAR_RANKING = 1000;
-const FIRST_CONTRIBUTION_YEAR = 2008;
 
 const MARKERS = {
   status: ['<!-- GITHUB-LEADERBOARD:STATUS:START -->', '<!-- GITHUB-LEADERBOARD:STATUS:END -->'],
-  'all-time-streak': ['<!-- GITHUB-LEADERBOARD:all-time-streak:START -->', '<!-- GITHUB-LEADERBOARD:all-time-streak:END -->'],
+  'contribution-streak': ['<!-- GITHUB-LEADERBOARD:contribution-streak:START -->', '<!-- GITHUB-LEADERBOARD:contribution-streak:END -->'],
   stars: ['<!-- GITHUB-LEADERBOARD:stars:START -->', '<!-- GITHUB-LEADERBOARD:stars:END -->'],
-  'rolling-contributions': ['<!-- GITHUB-LEADERBOARD:rolling-contributions:START -->', '<!-- GITHUB-LEADERBOARD:rolling-contributions:END -->'],
+  'annual-contributions': ['<!-- GITHUB-LEADERBOARD:annual-contributions:START -->', '<!-- GITHUB-LEADERBOARD:annual-contributions:END -->'],
   followers: ['<!-- GITHUB-LEADERBOARD:followers:START -->', '<!-- GITHUB-LEADERBOARD:followers:END -->'],
   'public-repositories': ['<!-- GITHUB-LEADERBOARD:public-repositories:START -->', '<!-- GITHUB-LEADERBOARD:public-repositories:END -->'],
 };
@@ -245,8 +244,17 @@ function dateRange(start, end) {
   return dates;
 }
 
-function date365DaysAgo(today) {
-  return addDays(today, -364);
+export function getCalendarYearRange(today) {
+  const year = Number(today.slice(0, 4));
+  const startDate = `${year}-01-01`;
+  const endDate = `${year}-12-31`;
+
+  return {
+    year,
+    startDate,
+    endDate,
+    effectiveEndDate: today < endDate ? today : endDate,
+  };
 }
 
 async function mapWithConcurrency(items, limit, mapper) {
@@ -276,13 +284,14 @@ async function mapWithConcurrency(items, limit, mapper) {
 
 export function calculateContributionMetrics(days, createdAt, today) {
   const accountStart = createdAt.slice(0, 10);
-  const start = accountStart < `${FIRST_CONTRIBUTION_YEAR}-01-01`
-    ? `${FIRST_CONTRIBUTION_YEAR}-01-01`
-    : accountStart;
+  const { year, startDate: yearStart, effectiveEndDate } = getCalendarYearRange(today);
+  const start = accountStart > yearStart ? accountStart : yearStart;
 
-  if (start > today) throw new Error(`Account creation date ${start} is after today ${today}.`);
+  if (start > effectiveEndDate) {
+    throw new Error(`Account creation date ${start} is after the effective end date ${effectiveEndDate}.`);
+  }
 
-  const expectedDates = dateRange(start, today);
+  const expectedDates = dateRange(start, effectiveEndDate);
   const missingDates = expectedDates.filter((date) => !days.has(date));
   if (missingDates.length) {
     throw new Error(`Contribution calendar is incomplete; missing ${missingDates.length} day(s), starting ${missingDates[0]}.`);
@@ -290,32 +299,31 @@ export function calculateContributionMetrics(days, createdAt, today) {
 
   let longestStreak = 0;
   let currentRun = 0;
-  let lastContributionDate = null;
   for (const date of expectedDates) {
     if (days.get(date) > 0) {
       currentRun += 1;
       longestStreak = Math.max(longestStreak, currentRun);
-      lastContributionDate = date;
     } else {
       currentRun = 0;
     }
   }
 
-  const rollingWindowStart = date365DaysAgo(today);
-  const contributionsLast365Days = expectedDates
-    .filter((date) => date >= rollingWindowStart)
-    .reduce((sum, date) => sum + days.get(date), 0);
+  const contributionsThisYear = expectedDates.reduce(
+    (sum, date) => sum + days.get(date),
+    0,
+  );
 
   return {
-    contributionsLast365Days,
+    contributionsThisYear,
     longestStreak,
     coverageFrom: start,
+    dataThrough: effectiveEndDate,
+    year,
   };
 }
 
-function contributionQuery(accounts, year, today) {
+function contributionQuery(accounts, year, effectiveEndDate) {
   const startOfYear = `${year}-01-01`;
-  const endOfYear = year === Number(today.slice(0, 4)) ? today : `${year}-12-31`;
   const users = accounts.map((account, index) => {
     const createdDate = account.created_at.slice(0, 10);
     const from = createdDate > startOfYear
@@ -323,7 +331,7 @@ function contributionQuery(accounts, year, today) {
       : startOfYear;
     return `u${index}: user(login: "${account.login}") {
       login
-      contributionsCollection(from: "${from}T00:00:00Z", to: "${endOfYear}T23:59:59Z") {
+      contributionsCollection(from: "${from}T00:00:00Z", to: "${effectiveEndDate}T23:59:59Z") {
         contributionCalendar {
           weeks {
             contributionDays { date contributionCount }
@@ -337,16 +345,12 @@ function contributionQuery(accounts, year, today) {
 }
 
 async function fetchContributionMetrics(client, profiles, today) {
-  const earliestYear = Math.max(
-    FIRST_CONTRIBUTION_YEAR,
-    Math.min(...profiles.map((profile) => Number(profile.created_at.slice(0, 4)))),
-  );
   const daysByLogin = new Map(profiles.map((profile) => [profile.login, new Map()]));
-  const currentYear = Number(today.slice(0, 4));
+  const { year, startDate: yearStart, effectiveEndDate } = getCalendarYearRange(today);
 
   async function fetchCalendarBatch(batch, year) {
     try {
-      const data = await client.graphql(contributionQuery(batch, year, today));
+      const data = await client.graphql(contributionQuery(batch, year, effectiveEndDate));
       if (!data) throw new Error(`GitHub GraphQL returned no data for contribution year ${year}.`);
       return new Map(batch.map((profile, index) => [profile.login, data[`u${index}`]]));
     } catch (error) {
@@ -369,35 +373,31 @@ async function fetchContributionMetrics(client, profiles, today) {
     }
   }
 
-  for (let year = earliestYear; year <= currentYear; year += 1) {
-    console.log(
-      `Fetching contribution calendars for ${year}...`
-    );
-    const eligible = profiles.filter((profile) => Number(profile.created_at.slice(0, 4)) <= year);
-    for (let index = 0; index < eligible.length; index += GRAPHQL_BATCH_SIZE) {
-      const batch = eligible.slice(index, index + GRAPHQL_BATCH_SIZE);
-      const calendars = await fetchCalendarBatch(batch, year);
+  console.log(`Fetching contribution calendars for ${year}...`);
+  const eligible = profiles.filter(
+    profile => profile.created_at.slice(0, 10) <= effectiveEndDate,
+  );
+  for (let index = 0; index < eligible.length; index += GRAPHQL_BATCH_SIZE) {
+    const batch = eligible.slice(index, index + GRAPHQL_BATCH_SIZE);
+    const calendars = await fetchCalendarBatch(batch, year);
 
-      batch.forEach((profile) => {
-        const result = calendars.get(profile.login);
-        const calendar = result?.contributionsCollection?.contributionCalendar;
-        if (!calendar) throw new Error(`Missing ${year} contribution calendar for @${profile.login}.`);
+    batch.forEach((profile) => {
+      const result = calendars.get(profile.login);
+      const calendar = result?.contributionsCollection?.contributionCalendar;
+      if (!calendar) throw new Error(`Missing ${year} contribution calendar for @${profile.login}.`);
 
-        const accountStart = profile.created_at.slice(0, 10);
-        const yearStart = `${year}-01-01`;
-        const expectedStart = accountStart > yearStart ? accountStart : yearStart;
-        const expectedEnd = year === currentYear ? today : `${year}-12-31`;
-        const userDays = daysByLogin.get(profile.login);
+      const accountStart = profile.created_at.slice(0, 10);
+      const expectedStart = accountStart > yearStart ? accountStart : yearStart;
+      const userDays = daysByLogin.get(profile.login);
 
-        for (const week of calendar.weeks) {
-          for (const day of week.contributionDays) {
-            if (day.date >= expectedStart && day.date <= expectedEnd) {
-              userDays.set(day.date, day.contributionCount);
-            }
+      for (const week of calendar.weeks) {
+        for (const day of week.contributionDays) {
+          if (day.date >= expectedStart && day.date <= effectiveEndDate) {
+            userDays.set(day.date, day.contributionCount);
           }
         }
-      });
-    }
+      }
+    });
   }
 
   return profiles.map((profile) => ({
@@ -537,7 +537,7 @@ export function selectTop(users, metric, limit = 10) {
 
 export function getLeaderboards(users, repositories) {
   const activeUsers = users.filter(
-    user => user.contributions?.contributionsLast365Days > 0,
+    user => user.contributions?.contributionsThisYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositories = repositories.filter(
@@ -557,7 +557,7 @@ export function getLeaderboards(users, repositories) {
   }));
 
   return {
-    'all-time-streak': selectTop(
+    'contribution-streak': selectTop(
       developersWithStars,
       user => user.contributions?.longestStreak ?? Number.NaN
     ),
@@ -565,9 +565,9 @@ export function getLeaderboards(users, repositories) {
       developersWithStars.filter(user => user.repositoryStarsComplete),
       user => user.totalRepositoryStars
     ),
-    'rolling-contributions': selectTop(
+    'annual-contributions': selectTop(
       developersWithStars,
-      user => user.contributions?.contributionsLast365Days ?? Number.NaN
+      user => user.contributions?.contributionsThisYear ?? Number.NaN
     ),
     followers: selectTop(developersWithStars, user => user.followers),
     'public-repositories': selectTop(developersWithStars, user => user.public_repos),
@@ -604,12 +604,12 @@ function makeTable(headers, rows, emptyMessage) {
 
 function renderCategoryTables(leaderboards) {
   const configs = {
-    'all-time-streak': {
-      headers: ['Rank', 'Developer', 'Longest streak', 'Data coverage'],
-      rows: leaderboards['all-time-streak'].map((user) => [
+    'contribution-streak': {
+      headers: ['Rank', 'Developer', 'Longest streak this year', 'Data coverage'],
+      rows: leaderboards['contribution-streak'].map((user) => [
         formatDeveloper(user),
         `${formatNumber(user.contributions.longestStreak)} days`,
-        `${user.contributions.coverageFrom} to current`,
+        `${user.contributions.coverageFrom} through ${user.contributions.dataThrough}`,
       ]),
       empty: 'No contribution calendars available',
     },
@@ -622,11 +622,12 @@ function renderCategoryTables(leaderboards) {
       ]),
       empty: 'No public profiles available',
     },
-    'rolling-contributions': {
-      headers: ['Rank', 'Developer', 'Contributions in last 365 days'],
-      rows: leaderboards['rolling-contributions'].map((user) => [
+    'annual-contributions': {
+      headers: ['Rank', 'Developer', 'Contributions this year', 'Year'],
+      rows: leaderboards['annual-contributions'].map((user) => [
         formatDeveloper(user),
-        formatNumber(user.contributions.contributionsLast365Days),
+        formatNumber(user.contributions.contributionsThisYear),
+        String(user.contributions.year),
       ]),
       empty: 'No contribution calendars available',
     },
@@ -669,9 +670,17 @@ export function replaceMarkerRegion(readme, key, content) {
 }
 
 function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
+  const updatedDate = utcDate(updatedAt);
+  const { year, startDate, endDate, effectiveEndDate } = getCalendarYearRange(updatedDate);
   const date = updatedAt.toISOString().replace('T', ' ').slice(0, 16);
+  const formatDate = value => new Intl.DateTimeFormat('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(new Date(`${value}T00:00:00.000Z`));
   const activeUsers = users.filter(
-    user => user.contributions.contributionsLast365Days > 0,
+    user => user.contributions.contributionsThisYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositories = repositories.filter(
@@ -683,13 +692,15 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
     [
       '| Status | Value |',
       '|---|---|',
+      `| Calendar year | ${year} |`,
+      `| Calendar year range | ${formatDate(startDate)} – ${formatDate(endDate)} |`,
+      `| Data updated through | ${formatDate(effectiveEndDate)} (UTC) |`,
       `| Last successful update | ${date} UTC |`,
       `| Indexed active public repositories | ${formatNumber(activeRepositories.length)} |`,
       `| Active developers | ${formatNumber(activeUsers.length)} |`,
       `| Active developers with complete repository-star coverage | ${formatNumber(activeUsers.filter(user => user.repositoryStarsComplete).length)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
-      `| Contribution window | ${date365DaysAgo(utcDate(updatedAt))} through ${utcDate(updatedAt)} UTC (365 days) |`,
-      `| Activity requirement | At least one contribution in this window |`,
+      '| Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |',
       '| Ranking timezone | UTC |',
     ].join('\n'),
   );
@@ -719,7 +730,7 @@ export async function updateLeaderboard({ token = process.env.GITHUB_TOKEN, root
   await writeAtomically(readmePath, updatedReadme);
 
   const activeUsers = users.filter(
-    user => user.contributions.contributionsLast365Days > 0,
+    user => user.contributions.contributionsThisYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositoryCount = repositories.filter(
