@@ -31,6 +31,7 @@
 |---|---|
 | Last successful update | Pending first data sync |
 | Indexed developers | 0 |
+| Indexed repositories | 0 |
 | Candidate discovery | Top 50 by followers + top 50 by public repositories |
 | Ranking timezone | UTC |
 <!-- GITHUB-LEADERBOARD:STATUS:END -->
@@ -65,14 +66,14 @@ Consecutive contribution days ending today or yesterday (UTC), according to the 
 | — | Awaiting first successful sync | — | — |
 <!-- GITHUB-LEADERBOARD:current-streak:END -->
 
-## ⭐ Most Total Repository Stars
+## ⭐ Most Starred Repositories
 
-The sum of stars across a developer's public repositories, including forks.
+Ranks individual public repositories by their own star counts. Each repository is ranked separately; stars are **not** added together across a developer's repositories.
 
 <!-- GITHUB-LEADERBOARD:stars:START -->
-| Rank | Developer | Total stars | Public repositories |
-|---:|---|---:|---:|
-| — | Awaiting first successful sync | — | — |
+| Rank | Repository | Owner | Stars | Language | Forks |
+|---:|---|---:|---:|---|---:|
+| — | Awaiting first successful sync | — | — | — | — |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 Highest Contributions in a Year
@@ -117,12 +118,12 @@ A composite score across normalized category metrics. This score is separate fro
 
 ## 🚀 Rising Developers
 
-Developers with the strongest recent growth in stars and contribution activity. Growth is measured between comparable snapshots; new or incomplete records are excluded until enough history exists.
+Developers with the strongest recent increase in annual contribution counts, measured between comparable snapshots. New or incomplete records are excluded until enough history exists.
 
 <!-- GITHUB-LEADERBOARD:rising:START -->
-| Rank | Developer | Recent star growth | Contribution growth |
-|---:|---|---:|---:|
-| — | Awaiting first successful sync | — | — |
+| Rank | Developer | Contribution growth |
+|---:|---|---:|
+| — | Awaiting first successful sync | — |
 <!-- GITHUB-LEADERBOARD:rising:END -->
 
 ---
@@ -139,15 +140,16 @@ Each category is ranked using its own metric:
 |---|---|
 | 🔥 Longest streak | Longest consecutive contribution-day run |
 | ⚡ Current streak | Current consecutive contribution-day run |
-| ⭐ Repository stars | Sum of stars across public repositories |
+| ⭐ Most-starred repositories | Individual repository star count; no developer-level star aggregation |
 | 📅 Annual contributions | Contribution-calendar total for the current year |
 | 👥 Followers | Public GitHub follower count |
 | 📦 Public repositories | Public repository count |
 | 🏅 Overall legends | Weighted normalized score |
-| 🚀 Rising developers | Growth in stars and annual contributions |
+| 🚀 Rising developers | Increase in annual contributions between comparable snapshots |
 
-Three requested labels describe the same underlying metric and are intentionally consolidated:
-- **Most total repository stars** and **Most repository stars** use one stars leaderboard.
+The former developer-level **Most total repository stars** ranking is replaced by a repository-level **Most Starred Repositories** ranking. It lists individual repositories and never adds a developer's repository stars together.
+
+Two other labels describe duplicate metrics and are consolidated:
 - **Highest contributions in a year** and **Most annual contributions** use one annual contributions leaderboard.
 - **Most repositories** and **Most public repositories** use one public-repositories leaderboard.
 
@@ -157,26 +159,27 @@ The initial proposed weights are:
 
 | Signal | Weight |
 |---|---:|
-| Repository stars | 40% |
-| Annual contributions | 30% |
-| Longest streak | 20% |
-| Followers | 10% |
+| Annual contributions | 40% |
+| Longest streak | 30% |
+| Followers | 20% |
+| Public repositories | 10% |
 
 Each signal is normalized against the indexed dataset before weighting. This composite score is not used to decide individual category winners.
 
 ### Rising developers
 
-The rising ranking compares changes in repository stars and annual contributions against a comparable snapshot from approximately 30 days earlier. It is withheld until enough historical data exists.
+The rising ranking compares changes in annual contribution counts against a comparable snapshot from approximately 30 days earlier. It no longer uses repository stars. It is withheld until enough historical data exists.
 
 </details>
 
 ## ⚙️ How the Leaderboard Works
 
 1. Discover public GitHub accounts through GitHub user search.
-2. Fetch public profiles and owned repositories using the GitHub REST API.
-3. Fetch contribution calendars using the GitHub GraphQL API.
-4. Calculate and validate each statistic.
-5. Rank developers independently in each category.
+2. Fetch public profiles and all public repositories owned by each discovered developer using the GitHub REST API.
+3. Rank individual repositories by their own star counts; never sum repository stars by developer.
+4. Fetch contribution calendars using the GitHub GraphQL API.
+5. Calculate and validate each statistic.
+6. Rank developers independently in each developer category.
 6. Generate the Top 10 tables in this README.
 7. Run automatically through GitHub Actions.
 
