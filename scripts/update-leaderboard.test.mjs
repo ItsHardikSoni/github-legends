@@ -177,8 +177,8 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
         const { query } = JSON.parse(options.body);
         const aliases = [...query.matchAll(/(\w+): user\(login: "([^"]+)"\)/g)];
         if (aliases.length > 1) {
-          return new Response('temporary gateway error', {
-            status: 502,
+          return new Response('temporary gateway timeout', {
+            status: 504,
             headers: { 'retry-after': '0' },
           });
         }
