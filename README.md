@@ -8,13 +8,13 @@
 
 🌍 **Worldwide** &nbsp; · &nbsp; 👐 **Open source** &nbsp; · &nbsp; ⚙️ **Auto-updated**
 
-[![GitHub stars](https://img.shields.io/github/stars/ItsHardikSoni/github-legends?style=for-the-badge&logo=github&label=stars)](https://github.com/ItsHardikSoni/github-legends/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/ItsHardikSoni/github-legends?style=for-the-badge&logo=github&label=forks)](https://github.com/ItsHardikSoni/github-legends/network)
-[![GitHub last commit](https://img.shields.io/github/last-commit/ItsHardikSoni/github-legends?style=for-the-badge&logo=git&label=updated)](https://github.com/ItsHardikSoni/github-legends/commits/main)
-[![Leaderboard workflow](https://img.shields.io/github/actions/workflow/status/ItsHardikSoni/github-legends/update-leaderboard.yml?branch=main&style=for-the-badge&logo=githubactions&label=leaderboard)](https://github.com/ItsHardikSoni/github-legends/actions/workflows/update-leaderboard.yml)
-![GitHub-Developers-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Developers-181717?style=for-the-badge&logo=github)
-![Global-Leaderboard-blue?style=for-the-badge](https://img.shields.io/badge/Global-Leaderboard-blue?style=for-the-badge)
-![Open%20Source-Community-success?style=for-the-badge](https://img.shields.io/badge/Open%20Source-Community-success?style=for-the-badge)
+[![GitHub stars](https://img.shields.io/github/stars/ItsHardikSoni/github-legends?style=flat&logo=github&label=stars)](https://github.com/ItsHardikSoni/github-legends/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/ItsHardikSoni/github-legends?style=flat&logo=github&label=forks)](https://github.com/ItsHardikSoni/github-legends/network)
+[![GitHub last commit](https://img.shields.io/github/last-commit/ItsHardikSoni/github-legends?style=flat&logo=git&label=updated)](https://github.com/ItsHardikSoni/github-legends/commits/main)
+[![Leaderboard workflow](https://img.shields.io/github/actions/workflow/status/ItsHardikSoni/github-legends/update-leaderboard.yml?branch=main&style=flat&logo=githubactions&label=leaderboard)](https://github.com/ItsHardikSoni/github-legends/actions/workflows/update-leaderboard.yml)
+![GitHub-Developers-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Developers-181717?style=flat&logo=github)
+![Global-Leaderboard-blue?style=for-the-badge](https://img.shields.io/badge/Global-Leaderboard-blue?style=flat)
+![Open%20Source-Community-success?style=for-the-badge](https://img.shields.io/badge/Open%20Source-Community-success?style=flat)
 
 </div>
 
@@ -117,6 +117,8 @@ Each category is ranked using its own metric:
 
 Each category is ranked independently; there is no composite score. The top 10 are selected from the indexed candidate set, not from every GitHub account.
 
+The stars category includes only candidates whose public repositories were all fetched and verified. Candidates with more than 1,000 public repositories, or whose fetched repository count does not match their public profile, are excluded from that category rather than ranked with an incomplete star total.
+
 </details>
 
 ## ⚙️ How the Leaderboard Works
@@ -140,6 +142,7 @@ The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A perso
 - Longest streaks should be described as **observed** unless the full claimed period has been verified.
 - Contribution-calendar totals are not the same as commit counts.
 - Repository stars and follower counts are snapshots and can change.
+- Candidates with more than 1,000 public repositories are omitted from the repository-stars category to keep scheduled indexing bounded.
 - Only public GitHub information is collected; private repositories are excluded.
 - Developers can request correction or removal through a repository issue.
 
