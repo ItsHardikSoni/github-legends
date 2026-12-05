@@ -5,7 +5,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const API_URL = 'https://api.github.com';
 const GRAPHQL_URL = `${API_URL}/graphql`;
-const PER_SEARCH = 50;
+const PER_SEARCH = 10;
+const API_CONCURRENCY = 2;
 const GRAPHQL_BATCH_SIZE = 10;
 const REST_REQUEST_BUDGET = 900;
 const HISTORY_DAYS = 40;
@@ -47,36 +48,111 @@ class GitHubClient {
   }
 
   async request(url, api, payload) {
-    if (api === 'rest' && this.restRequests >= REST_REQUEST_BUDGET) {
-      throw new Error(`REST API request budget (${REST_REQUEST_BUDGET}) reached; refusing to publish incomplete rankings.`);
+    const maxAttempts = 4;
+
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      if (
+        api === 'rest' &&
+        this.restRequests >= REST_REQUEST_BUDGET
+      ) {
+        throw new Error(
+          `REST API request budget (${REST_REQUEST_BUDGET}) reached.`
+        );
+      }
+
+      if (api === 'rest') {
+        this.restRequests++;
+      } else {
+        this.graphqlRequests++;
+      }
+
+      let response;
+
+      try {
+        response = await fetch(url, {
+          method: payload ? 'POST' : 'GET',
+          headers: {
+            Accept: 'application/vnd.github+json',
+            Authorization: `Bearer ${this.token}`,
+            'X-GitHub-Api-Version': '2022-11-28',
+            'User-Agent': 'github-legends-leaderboard',
+            ...(payload
+              ? { 'Content-Type': 'application/json' }
+              : {}),
+          },
+          ...(payload ? { body: JSON.stringify(payload) } : {}),
+          signal: AbortSignal.timeout(30_000),
+        });
+      } catch (error) {
+        if (attempt === maxAttempts) throw error;
+
+        const delay = 1000 * 2 ** (attempt - 1);
+
+        console.warn(
+          `${api.toUpperCase()} network error. ` +
+          `Retry ${attempt}/${maxAttempts} in ${delay}ms.`
+        );
+
+        await new Promise(resolve => setTimeout(resolve, delay));
+        continue;
+      }
+
+      if (!response.ok) {
+        const status = response.status;
+        const body = (await response.text()).slice(0, 500);
+
+        const rateLimited =
+          status === 403 &&
+          (
+            response.headers.get('x-ratelimit-remaining') === '0' ||
+            /rate limit|secondary rate limit/i.test(body)
+          );
+
+        const retryable =
+          [408, 429, 500, 502, 503, 504].includes(status) ||
+          rateLimited;
+
+        if (retryable && attempt < maxAttempts) {
+          const retryAfter = response.headers.get('retry-after');
+          let delay = 1000 * 2 ** (attempt - 1);
+
+          if (retryAfter) {
+            const seconds = Number(retryAfter);
+
+            if (Number.isFinite(seconds) && seconds >= 0) {
+              delay = seconds * 1000;
+            } else {
+              const dateDelay = Date.parse(retryAfter) - Date.now();
+              if (Number.isFinite(dateDelay) && dateDelay > 0) {
+                delay = dateDelay;
+              }
+            }
+          }
+
+          console.warn(
+            `${api.toUpperCase()} request failed (${status}). ` +
+            `Retry ${attempt}/${maxAttempts} in ${delay}ms.`
+          );
+
+          await new Promise(resolve => setTimeout(resolve, delay));
+          continue;
+        }
+
+        throw new GitHubApiError(
+          `${api.toUpperCase()} request failed (${status}): ${body}`,
+          status
+        );
+      }
+
+      return {
+        body: await response.json(),
+        link: response.headers.get('link'),
+      };
     }
 
-    if (api === 'rest') this.restRequests += 1;
-    else this.graphqlRequests += 1;
-
-    const response = await fetch(url, {
-      method: payload ? 'POST' : 'GET',
-      headers: {
-        Accept: 'application/vnd.github+json',
-        Authorization: `Bearer ${this.token}`,
-        'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'github-legends-leaderboard',
-        ...(payload ? { 'Content-Type': 'application/json' } : {}),
-      },
-      ...(payload ? { body: JSON.stringify(payload) } : {}),
-      signal: AbortSignal.timeout(30_000),
-    });
-
-    if (!response.ok) {
-      const body = (await response.text()).slice(0, 500);
-      throw new GitHubApiError(`${api.toUpperCase()} request failed (${response.status}): ${body}`, response.status);
-    }
-
-    return {
-      body: await response.json(),
-      link: response.headers.get('link'),
-    };
+    throw new Error('GitHub API request failed after all retries.');
   }
+
 
   async rest(url) {
     return this.request(url, 'rest');
@@ -172,6 +248,31 @@ function dateRange(start, end) {
   return dates;
 }
 
+async function mapWithConcurrency(items, limit, mapper) {
+  const results = new Array(items.length);
+  let nextIndex = 0;
+
+  const workers = Array.from(
+    { length: Math.min(limit, items.length) },
+    async () => {
+      while (true) {
+        const index = nextIndex++;
+
+        if (index >= items.length) return;
+
+        results[index] = await mapper(
+          items[index],
+          index
+        );
+      }
+    }
+  );
+
+  await Promise.all(workers);
+
+  return results;
+}
+
 export function calculateContributionMetrics(days, createdAt, today) {
   const accountStart = createdAt.slice(0, 10);
   const start = accountStart < `${FIRST_CONTRIBUTION_YEAR}-01-01`
@@ -253,6 +354,9 @@ async function fetchContributionMetrics(client, profiles, today) {
   const currentYear = Number(today.slice(0, 4));
 
   for (let year = earliestYear; year <= currentYear; year += 1) {
+    console.log(
+      `Fetching contribution calendars for ${year}...`
+    );
     const eligible = profiles.filter((profile) => Number(profile.created_at.slice(0, 4)) <= year);
     for (let index = 0; index < eligible.length; index += GRAPHQL_BATCH_SIZE) {
       const batch = eligible.slice(index, index + GRAPHQL_BATCH_SIZE);
@@ -292,49 +396,81 @@ async function fetchContributionMetrics(client, profiles, today) {
   }));
 }
 
+
 async function collectUsers(client) {
   const [byFollowers, byRepositories] = await Promise.all([
     client.searchUsers('followers'),
     client.searchUsers('repositories'),
   ]);
+
   const candidates = new Map();
-  for (const user of [...byFollowers, ...byRepositories]) candidates.set(user.login.toLowerCase(), user.login);
 
-  const profiles = [];
-  for (const login of candidates.values()) {
-    try {
-      const profile = await client.getProfile(login);
-      profiles.push(profile);
-    } catch (error) {
-      if (error instanceof GitHubApiError && error.status === 404) {
-        console.warn(`Skipping unavailable account @${login} (404).`);
-        continue;
-      }
-      throw error;
-    }
+  for (const user of [...byFollowers, ...byRepositories]) {
+    candidates.set(user.login.toLowerCase(), user.login);
   }
 
-  if (!profiles.length) throw new Error('GitHub search returned no available user profiles.');
+  const logins = [...candidates.values()];
 
-  for (const profile of profiles) {
-    const repositories = await client.getAllRepositories(profile.login);
-    const ownedRepositories = repositories.filter(
-      (repository) => repository.owner?.login?.toLowerCase() === profile.login.toLowerCase(),
-    );
-    const starsComplete = ownedRepositories.length === profile.public_repos;
-    if (!starsComplete) {
-      console.warn(
-        `Star total for @${profile.login} is incomplete: API returned ${ownedRepositories.length} of ${profile.public_repos} public repositories.`,
+  console.log(`Discovered ${logins.length} candidate developers.`);
+
+  const profiles = await mapWithConcurrency(
+    logins,
+    API_CONCURRENCY,
+    async (login, index) => {
+      console.log(
+        `Fetching profile ${index + 1}/${logins.length}: @${login}`
       );
-    }
 
-    profile.totalStars = starsComplete
-      ? ownedRepositories.reduce((total, repository) => total + repository.stargazers_count, 0)
-      : null;
-    profile.starsComplete = starsComplete;
+      try {
+        return await client.getProfile(login);
+      } catch (error) {
+        if (error instanceof GitHubApiError && error.status === 404) {
+          console.warn(`Skipping unavailable account @${login}.`);
+          return null;
+        }
+
+        throw error;
+      }
+    }
+  );
+
+  const availableProfiles = profiles.filter(Boolean);
+
+  if (!availableProfiles.length) {
+    throw new Error('No available developer profiles found.');
   }
 
-  return profiles;
+  await mapWithConcurrency(
+    availableProfiles,
+    API_CONCURRENCY,
+    async (profile, index) => {
+      console.log(
+        `Fetching repositories ${index + 1}/${availableProfiles.length}: @${profile.login}`
+      );
+
+      const repositories = await client.getAllRepositories(
+        profile.login
+      );
+
+      const ownedRepositories = repositories.filter(
+        repo =>
+          repo.owner?.login?.toLowerCase() ===
+          profile.login.toLowerCase()
+      );
+
+      profile.starsComplete =
+        ownedRepositories.length === profile.public_repos;
+
+      profile.totalStars = profile.starsComplete
+        ? ownedRepositories.reduce(
+          (total, repo) => total + repo.stargazers_count,
+          0
+        )
+        : null;
+    }
+  );
+
+  return availableProfiles;
 }
 
 function compareByMetric(metric) {
