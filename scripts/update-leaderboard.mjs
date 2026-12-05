@@ -761,6 +761,10 @@ function formatNumber(value) {
   return new Intl.NumberFormat('en-US').format(value);
 }
 
+function formatDays(value) {
+  return `${formatNumber(value)} ${value === 1 ? 'day' : 'days'}`;
+}
+
 function escapeCell(value) {
   return String(value ?? '—').replaceAll('|', '\\|').replaceAll('\n', ' ');
 }
@@ -793,11 +797,11 @@ function makeTable(headers, rows, emptyMessage) {
 function renderCategoryTables(leaderboards) {
   const configs = {
     'contribution-streak': {
-      headers: ['Rank', 'Developer', 'Longest streak this year', 'Data coverage'],
+      headers: ['Rank', 'Who', 'Longest streak', 'Contributions'],
       rows: leaderboards['contribution-streak'].map((user) => [
         formatDeveloper(user),
-        `${formatNumber(user.contributions.longestStreak)} days`,
-        `${user.contributions.coverageFrom} through ${user.contributions.dataThrough}`,
+        formatDays(user.contributions.longestStreak),
+        formatNumber(user.contributions.contributionsThisYear),
       ]),
       empty: 'No contribution calendars available',
     },
@@ -815,11 +819,11 @@ function renderCategoryTables(leaderboards) {
       empty: 'No verified yearly repository-star gains available',
     },
     'annual-contributions': {
-      headers: ['Rank', 'Developer', 'Contributions this year', 'Year'],
+      headers: ['Rank', 'Who', 'Contributions', 'Longest streak'],
       rows: leaderboards['annual-contributions'].map((user) => [
         formatDeveloper(user),
         formatNumber(user.contributions.contributionsThisYear),
-        String(user.contributions.year),
+        formatDays(user.contributions.longestStreak),
       ]),
       empty: 'No contribution calendars available',
     },
