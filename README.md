@@ -35,10 +35,7 @@
 | Active developers | 17 |
 | Active developers with complete repository-star coverage | 10 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
-
-| Active-user requirement | At least one contribution during the rolling one-year window |
-| Activity requirement | At least one contribution since 2021-12-05 UTC |
-
+| Snapshot note | Refresh required to apply rolling 365-day eligibility and contribution totals |
 | Ranking timezone | UTC |
 <!-- GITHUB-LEADERBOARD:STATUS:END -->
 
@@ -92,22 +89,13 @@ Ranks developers by the total stars on all of their public repositories. A devel
 
 ## 📅 Contribution Legend
 
-Ranks developers by their total GitHub contributions in the current calendar year (UTC), through the last successful update.
+Ranks developers by their total GitHub contributions in the rolling 365-day window ending on the last successful update (UTC), including today and the previous 364 days.
 
-<!-- GITHUB-LEADERBOARD:annual-contributions:START -->
-| Rank | Developer | Contributions this year | Year |
-| ---: | --- | --- | --- |
-| 1 | [ulgbkv (@ulugbekovaslbek13)](https://github.com/ulugbekovaslbek13) | 30,893 | 2026 |
-| 2 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,497 | 2026 |
-| 3 | [Edward Kmett (@ekmett)](https://github.com/ekmett) | 8,453 | 2026 |
-| 4 | [Max Lv (@madeye)](https://github.com/madeye) | 5,558 | 2026 |
-| 5 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 3,451 | 2026 |
-| 6 | [xyfir (@MrXyfir)](https://github.com/MrXyfir) | 2,056 | 2026 |
-| 7 | [Aymeric Damien (@aymericdamien)](https://github.com/aymericdamien) | 1,528 | 2026 |
-| 8 | [代码家 (@daimajia)](https://github.com/daimajia) | 1,254 | 2026 |
-| 9 | [Josh Baker (@tidwall)](https://github.com/tidwall) | 280 | 2026 |
-| 10 | [ValdikSS (@ValdikSS)](https://github.com/ValdikSS) | 223 | 2026 |
-<!-- GITHUB-LEADERBOARD:annual-contributions:END -->
+<!-- GITHUB-LEADERBOARD:rolling-contributions:START -->
+| Rank | Developer | Contributions in last 365 days |
+| ---: | --- | ---: |
+| — | Awaiting rolling 365-day refresh | — |
+<!-- GITHUB-LEADERBOARD:rolling-contributions:END -->
 
 ## 👥 Community Influencer
 
@@ -162,10 +150,10 @@ Each category is ranked using its own metric:
 | ⭐ Repository Stars Champion | Sum of stars across a developer's public repositories |
 | 📦 Repository King | Public repository count |
 | 🔥 Contribution Streak Champion | Longest observed consecutive contribution streak in days |
-| 📅 Contribution Legend | Contributions in the current calendar year (UTC) |
+| 📅 Contribution Legend | Total contributions in the rolling 365 days ending on the update date (UTC) |
 | 👥 Community Influencer | Public follower count |
 
-Only developers with at least one recorded contribution during the rolling year ending on the update date are eligible for any category. Each category is ranked independently; there is no composite score. The top 10 are selected from the active indexed candidate set, not from every GitHub account.
+Only developers with at least one recorded contribution during the rolling 365-day window ending on the update date are eligible for any category. The window includes the update date and the previous 364 calendar days. Each category is ranked independently; there is no composite score. The top 10 are selected from the active indexed candidate set, not from every GitHub account.
 
 The stars category includes only candidates whose public repositories were all fetched and verified. Candidates with more than 1,000 public repositories, or whose fetched repository count does not match their public profile, are excluded from that category rather than ranked with an incomplete star total.
 
@@ -176,9 +164,9 @@ The stars category includes only candidates whose public repositories were all f
 1. Discover public GitHub accounts through GitHub user search (top 10 by followers and top 10 by public repository count).
 2. Fetch public profiles and all public repositories owned by each discovered developer using the GitHub REST API.
 3. Sum each candidate's public repository stars for the Repository Stars Champion category.
-4. Fetch contribution calendars using the GitHub GraphQL API and calculate the contribution streak and current-year total.
+4. Fetch contribution calendars using the GitHub GraphQL API and calculate the contribution streak and rolling 365-day total.
 5. Calculate and validate each statistic.
-6. Exclude candidates with no contributions during the previous year, then rank active developers independently in the five categories.
+6. Exclude candidates with no contributions during the rolling 365-day window, then rank active developers independently in the five categories.
 7. Generate the Top 10 tables in this README.
 8. Run automatically through GitHub Actions.
 
@@ -189,7 +177,7 @@ The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A perso
 - This is an **indexed-dataset leaderboard**, not a claim to have enumerated every GitHub account. Candidates come from GitHub's top 10 follower and public-repository search results.
 - GitHub does not provide a complete global endpoint for discovering every developer.
 - Missing contribution dates must not be silently treated as zero.
-- A developer must have at least one contribution within the rolling one-year window ending on the last successful update to appear in any category.
+- A developer must have at least one contribution within the rolling 365-day window ending on the last successful update to appear in any category.
 - Longest streaks should be described as **observed** unless the full claimed period has been verified.
 - Contribution-calendar totals are not the same as commit counts.
 - Repository stars and follower counts are snapshots and can change.

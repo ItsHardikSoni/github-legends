@@ -11,7 +11,7 @@ import {
   updateLeaderboard,
 } from './update-leaderboard.mjs';
 
-test('calculates annual contributions and streaks across a year boundary', () => {
+test('calculates rolling contributions and streaks across a year boundary', () => {
   const days = new Map([
     ['2024-12-30', 1],
     ['2024-12-31', 2],
@@ -22,7 +22,7 @@ test('calculates annual contributions and streaks across a year boundary', () =>
   const result = calculateContributionMetrics(days, '2024-12-30T00:00:00Z', '2025-01-02');
 
   assert.equal(result.longestStreak, 4);
-  assert.equal(result.annualContributions, 4);
+  assert.equal(result.contributionsLast365Days, 7);
 });
 
 test('rejects contribution calendars with missing dates', () => {
@@ -32,7 +32,7 @@ test('rejects contribution calendars with missing dates', () => {
   );
 });
 
-test('counts activity within the rolling one-year window, including its start date', () => {
+test('counts exactly 365 days of activity, including the cutoff and today', () => {
   const days = new Map();
   for (
     let date = '2024-12-31';
@@ -44,12 +44,13 @@ test('counts activity within the rolling one-year window, including its start da
     days.set(date, 0);
   }
   days.set('2024-12-31', 100);
-  days.set('2025-01-01', 2);
+  days.set('2025-01-01', 200);
+  days.set('2025-01-02', 2);
   days.set('2026-01-01', 3);
 
   const result = calculateContributionMetrics(days, '2024-12-31T00:00:00Z', '2026-01-01');
 
-  assert.equal(result.contributionsLastYear, 5);
+  assert.equal(result.contributionsLast365Days, 5);
 });
 
 test('selects no more than ten leaders and breaks ties by login', () => {
@@ -66,13 +67,13 @@ test('selects no more than ten leaders and breaks ties by login', () => {
 
 test('ranks developers independently and sums stars across their public repositories', () => {
   const users = [
-    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, annualContributions: 10, contributionsLastYear: 1 } },
-    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, annualContributions: 20, contributionsLastYear: 1 } },
-    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, annualContributions: 30, contributionsLastYear: 1 } },
-    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, annualContributions: 100_000, contributionsLastYear: 1 } },
-    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, annualContributions: 50, contributionsLastYear: 1 } },
-    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, annualContributions: 60, contributionsLastYear: 1 } },
-    { login: 'inactive-user', followers: 1_000_000, public_repos: 1_000_000, repositoryStarsComplete: true, contributions: { longestStreak: 1_000_000, annualContributions: 1_000_000, contributionsLastYear: 0 } },
+    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, contributionsLast365Days: 10 } },
+    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, contributionsLast365Days: 20 } },
+    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, contributionsLast365Days: 30 } },
+    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, contributionsLast365Days: 100_000 } },
+    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, contributionsLast365Days: 50 } },
+    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, contributionsLast365Days: 60 } },
+    { login: 'inactive-user', followers: 1_000_000, public_repos: 1_000_000, repositoryStarsComplete: true, contributions: { longestStreak: 1_000_000, contributionsLast365Days: 0 } },
   ];
   const repositories = [
     { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
@@ -95,7 +96,7 @@ test('ranks developers independently and sums stars across their public reposito
   }
   assert.equal(leaderboards['public-repositories'][0].login, 'repo-king');
   assert.equal(leaderboards['all-time-streak'][0].login, 'streak-champ');
-  assert.equal(leaderboards['annual-contributions'][0].login, 'contribution-legend');
+  assert.equal(leaderboards['rolling-contributions'][0].login, 'contribution-legend');
   assert.equal(leaderboards.followers[0].login, 'influencer');
 });
 
@@ -242,7 +243,12 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
     assert.match(updatedReadme, /\| Indexed active public repositories \| 2 \|/);
     assert.match(updatedReadme, /\| Active developers \| 1 \|/);
     assert.match(updatedReadme, /\| Active developers with complete repository-star coverage \| 1 \|/);
-    assert.match(updatedReadme, /\| Activity requirement \| At least one contribution since 2025-04-15 UTC \|/);
+    assert.match(updatedReadme, /\| Contribution window \| 2025-04-16 through 2026-04-15 UTC \(365 days\) \|/);
+    assert.match(updatedReadme, /\| Activity requirement \| At least one contribution in this window \|/);
+    const contributionsSection = updatedReadme.match(
+      /<!-- GITHUB-LEADERBOARD:rolling-contributions:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:rolling-contributions:END -->/
+    );
+    assert.match(contributionsSection[1], /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 5 \|/);
     assert.doesNotMatch(updatedReadme, /Large Developer/);
     assert.doesNotMatch(updatedReadme, /private-repo/);
     assert.doesNotMatch(updatedReadme, /GITHUB-LEADERBOARD:(?:current-streak|overall|rising):START/);
