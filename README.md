@@ -216,10 +216,11 @@ ranking is withheld until a comparable snapshot is available.
 
 ## 🗓️ Update Schedule
 
-GitHub Actions requests a refresh once per day. Scheduled workflows may be
-delayed, so the timestamp above reflects the last successful update rather
-than a guaranteed execution time. A manual run is also available from the
-repository's **Actions** tab.
+GitHub Actions refreshes the data after pushes to `main` and requests a
+scheduled refresh once per day. Scheduled workflows may be delayed, so the
+timestamp above reflects the last successful update rather than a guaranteed
+execution time. A manual run is also available from the repository's
+**Actions** tab.
 
 ## 🤝 Contributing
 

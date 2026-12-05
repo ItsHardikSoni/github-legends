@@ -91,18 +91,20 @@ class GitHubClient {
   }
 
   async searchUsers(sort) {
-    const url = new URL(`${API_URL}/search/users`);
-    url.searchParams.set('q', 'type:user');
-    url.searchParams.set('sort', sort);
-    url.searchParams.set('order', 'desc');
-    url.searchParams.set('per_page', String(PER_SEARCH));
 
     const { body } = await this.rest(url);
+
+    // GitHub Search may return incomplete results.
+    // Use available candidates instead of stopping the workflow.
     if (body.incomplete_results) {
-      throw new Error(`GitHub user search sorted by ${sort} returned incomplete results.`);
+      console.warn(
+        `GitHub user search sorted by ${sort} was marked incomplete; using returned candidates.`
+      );
     }
 
-    return body.items.filter((user) => user.type === 'User' && !user.login.endsWith('[bot]'));
+    return (body.items ?? []).filter(
+      (user) => user.type === 'User' && !user.login.endsWith('[bot]')
+    );
   }
 
   async getProfile(login) {
