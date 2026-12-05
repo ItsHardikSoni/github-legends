@@ -30,13 +30,13 @@
 <!-- GITHUB-LEADERBOARD:STATUS:START -->
 | Status | Value |
 |---|---|
-| Last successful update | 2026-12-05 14:14 UTC |
-| Indexed active public repositories | 446 |
+| Last successful update | 2026-12-05 14:31 UTC |
+| Indexed active public repositories | 324 |
 | Active developers | 9 |
 | Active developers with complete repository-star coverage | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
-| Snapshot note | Refresh required to apply rolling 365-day eligibility and contribution totals |
-| Activity requirement | At least one contribution since 2025-12-05 UTC |
+| Contribution window | 2025-12-06 through 2026-12-05 UTC (365 days) |
+| Activity requirement | At least one contribution in this window |
 | Ranking timezone | UTC |
 <!-- GITHUB-LEADERBOARD:STATUS:END -->
 
@@ -57,14 +57,14 @@ Ranks developers by their longest observed run of consecutive calendar days with
 <!-- GITHUB-LEADERBOARD:all-time-streak:START -->
 | Rank | Developer | Longest streak | Data coverage |
 | ---: | --- | --- | --- |
-| 1 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 51 days | 2012-07-28 to current |
-| 2 | [yck (@KieSun)](https://github.com/KieSun) | 41 days | 2015-04-06 to current |
-| 3 | [astaxie (@astaxie)](https://github.com/astaxie) | 31 days | 2010-03-31 to current |
-| 4 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 25 days | 2018-12-28 to current |
-| 5 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 21 days | 2014-08-05 to current |
-| 6 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 11 days | 2016-03-24 to current |
-| 7 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 8 days | 2013-08-02 to current |
-| 8 | [@tmcquind](https://github.com/tmcquind) | 5 days | 2026-03-26 to current |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 93 days | 2018-09-13 to current |
+| 2 | [Julien Az (@JustFS)](https://github.com/JustFS) | 35 days | 2019-08-21 to current |
+| 3 | [@avimf2005](https://github.com/avimf2005) | 33 days | 2026-01-10 to current |
+| 4 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 29 days | 2016-02-25 to current |
+| 5 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 19 days | 2022-05-07 to current |
+| 6 | [C.S. by G.B. (@CSbyGB)](https://github.com/CSbyGB) | 12 days | 2021-12-27 to current |
+| 7 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 12 days | 2012-04-10 to current |
+| 8 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 11 days | 2013-02-21 to current |
 | 9 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 4 days | 2020-03-21 to current |
 <!-- GITHUB-LEADERBOARD:all-time-streak:END -->
 
@@ -75,12 +75,12 @@ Ranks developers by the total stars on all of their public repositories. A devel
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Developer | Stars across public repositories | Profile |
 | ---: | --- | --- | --- |
-| 1 | [astaxie (@astaxie)](https://github.com/astaxie) | 56,969 | Public profile |
-| 2 | [yck (@KieSun)](https://github.com/KieSun) | 13,585 | Public profile |
-| 3 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 13,099 | Public profile |
-| 4 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 10,646 | Public profile |
-| 5 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 5,722 | Public profile |
-| 6 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 4,781 | Public profile |
+| 1 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 19,581 | Public profile |
+| 2 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 13,848 | Public profile |
+| 3 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 6,396 | Public profile |
+| 4 | [Julien Az (@JustFS)](https://github.com/JustFS) | 1,048 | Public profile |
+| 5 | [C.S. by G.B. (@CSbyGB)](https://github.com/CSbyGB) | 336 | Public profile |
+| 6 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 29 | Public profile |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 Contribution Legend
@@ -89,8 +89,16 @@ Ranks developers by their total GitHub contributions in the rolling 365-day wind
 
 <!-- GITHUB-LEADERBOARD:rolling-contributions:START -->
 | Rank | Developer | Contributions in last 365 days |
-| ---: | --- | ---: |
-| — | Awaiting rolling 365-day refresh | — |
+| ---: | --- | --- |
+| 1 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,503 |
+| 2 | [@avimf2005](https://github.com/avimf2005) | 5,105 |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 464 |
+| 4 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 70 |
+| 5 | [C.S. by G.B. (@CSbyGB)](https://github.com/CSbyGB) | 69 |
+| 6 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 68 |
+| 7 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 65 |
+| 8 | [Julien Az (@JustFS)](https://github.com/JustFS) | 47 |
+| 9 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 5 |
 <!-- GITHUB-LEADERBOARD:rolling-contributions:END -->
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Developer | Contributions this year | Year |
@@ -113,15 +121,15 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [astaxie (@astaxie)](https://github.com/astaxie) | 15,122 | Public profile |
-| 2 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 7,630 | Public profile |
-| 3 | [yck (@KieSun)](https://github.com/KieSun) | 4,399 | Public profile |
-| 4 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 3,548 | Public profile |
-| 5 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 3,538 | Public profile |
-| 6 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 3,502 | Public profile |
-| 7 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 252 | Public profile |
+| 1 | [C.S. by G.B. (@CSbyGB)](https://github.com/CSbyGB) | 1,919 | Public profile |
+| 2 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 1,869 | Public profile |
+| 3 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 1,510 | Public profile |
+| 4 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 1,356 | Public profile |
+| 5 | [Julien Az (@JustFS)](https://github.com/JustFS) | 1,349 | Public profile |
+| 6 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 1,320 | Public profile |
+| 7 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
 | 8 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 3 | Public profile |
-| 9 | [@tmcquind](https://github.com/tmcquind) | 1 | Public profile |
+| 9 | [@avimf2005](https://github.com/avimf2005) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -132,14 +140,14 @@ Ranks developers by the number of public repositories they own.
 | Rank | Developer | Public repositories | Profile |
 | ---: | --- | --- | --- |
 | 1 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 33,026 | Public profile |
-| 2 | [@tmcquind](https://github.com/tmcquind) | 11,524 | Public profile |
-| 3 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 10,561 | Public profile |
-| 4 | [yck (@KieSun)](https://github.com/KieSun) | 200 | Public profile |
-| 5 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 96 | Public profile |
-| 6 | [astaxie (@astaxie)](https://github.com/astaxie) | 84 | Public profile |
-| 7 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 35 | Public profile |
-| 8 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 21 | Public profile |
-| 9 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 10 | Public profile |
+| 2 | [@avimf2005](https://github.com/avimf2005) | 7,384 | Public profile |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7,068 | Public profile |
+| 4 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 135 | Public profile |
+| 5 | [Julien Az (@JustFS)](https://github.com/JustFS) | 131 | Public profile |
+| 6 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 28 | Public profile |
+| 7 | [C.S. by G.B. (@CSbyGB)](https://github.com/CSbyGB) | 16 | Public profile |
+| 8 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 12 | Public profile |
+| 9 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 2 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
