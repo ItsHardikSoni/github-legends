@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 18:07 UTC |
-| Indexed active public repositories | 324 |
-| Active developers | 7 |
-| Active developers with star-history data | 5 |
+| Last successful update | 2026-12-05 18:43 UTC |
+| Indexed active public repositories | 264 |
+| Active developers | 10 |
+| Active developers with star-history data | 7 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,13 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Max Lv (@madeye)](https://github.com/madeye) | 220 days | 5,558 |
-| 2 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 62 days | 3,192 |
-| 3 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 43 days | 3,451 |
-| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 5 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 3 days | 13 |
-| 6 | [brightmart (@brightmart)](https://github.com/brightmart) | 1 day | 6 |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 2 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 11 days | 316 |
+| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 4 | [村长 (@57code)](https://github.com/57code) | 4 days | 64 |
+| 5 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 4 days | 10,497 |
+| 6 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 4 days | 90 |
+| 7 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 2 days | 14 |
+| 8 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 1 day | 50 |
+| 9 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1 day | 1 |
+| 10 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 1 day | 3 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [madeye/BaoLianDeng](https://github.com/madeye/BaoLianDeng) | [madeye (@madeye)](https://github.com/madeye) | 524 | [View Repository](https://github.com/madeye/BaoLianDeng) |
-| 2 | [krzysztofzablocki/Inject](https://github.com/krzysztofzablocki/Inject) | [krzysztofzablocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 345 | [View Repository](https://github.com/krzysztofzablocki/Inject) |
-| 3 | [madeye/ServerBox](https://github.com/madeye/ServerBox) | [madeye (@madeye)](https://github.com/madeye) | 319 | [View Repository](https://github.com/madeye/ServerBox) |
-| 4 | [hzlzh/Best-App](https://github.com/hzlzh/Best-App) | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 309 | [View Repository](https://github.com/hzlzh/Best-App) |
-| 5 | [madeye/Legend-of-Sword-and-Fairy](https://github.com/madeye/Legend-of-Sword-and-Fairy) | [madeye (@madeye)](https://github.com/madeye) | 200 | [View Repository](https://github.com/madeye/Legend-of-Sword-and-Fairy) |
-| 6 | [brightmart/nlp_chinese_corpus](https://github.com/brightmart/nlp_chinese_corpus) | [brightmart (@brightmart)](https://github.com/brightmart) | 199 | [View Repository](https://github.com/brightmart/nlp_chinese_corpus) |
-| 7 | [madeye/proxydroid](https://github.com/madeye/proxydroid) | [madeye (@madeye)](https://github.com/madeye) | 180 | [View Repository](https://github.com/madeye/proxydroid) |
-| 8 | [madeye/ad-skipper](https://github.com/madeye/ad-skipper) | [madeye (@madeye)](https://github.com/madeye) | 140 | [View Repository](https://github.com/madeye/ad-skipper) |
-| 9 | [krzysztofzablocki/Sourcery](https://github.com/krzysztofzablocki/Sourcery) | [krzysztofzablocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 119 | [View Repository](https://github.com/krzysztofzablocki/Sourcery) |
-| 10 | [madeye/mcp-cli](https://github.com/madeye/mcp-cli) | [madeye (@madeye)](https://github.com/madeye) | 117 | [View Repository](https://github.com/madeye/mcp-cli) |
+| 1 | [zhisheng17/flink-learning](https://github.com/zhisheng17/flink-learning) | [zhisheng17 (@zhisheng17)](https://github.com/zhisheng17) | 258 | [View Repository](https://github.com/zhisheng17/flink-learning) |
+| 2 | [JeffSackmann/tennis_MatchChartingProject](https://github.com/JeffSackmann/tennis_MatchChartingProject) | [JeffSackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 163 | [View Repository](https://github.com/JeffSackmann/tennis_MatchChartingProject) |
+| 3 | [gzc/CLRS](https://github.com/gzc/CLRS) | [gzc (@gzc)](https://github.com/gzc) | 88 | [View Repository](https://github.com/gzc/CLRS) |
+| 4 | [crownpku/Awesome-Chinese-NLP](https://github.com/crownpku/Awesome-Chinese-NLP) | [crownpku (@crownpku)](https://github.com/crownpku) | 81 | [View Repository](https://github.com/crownpku/Awesome-Chinese-NLP) |
+| 5 | [57code/vue-interview](https://github.com/57code/vue-interview) | [57code (@57code)](https://github.com/57code) | 26 | [View Repository](https://github.com/57code/vue-interview) |
+| 6 | [coolnameismy/BabyBluetooth](https://github.com/coolnameismy/BabyBluetooth) | [coolnameismy (@coolnameismy)](https://github.com/coolnameismy) | 19 | [View Repository](https://github.com/coolnameismy/BabyBluetooth) |
+| 7 | [zahariev-webbersof/Common-Fundamentals-05-2026](https://github.com/zahariev-webbersof/Common-Fundamentals-05-2026) | [zahariev-webbersof (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 19 | [View Repository](https://github.com/zahariev-webbersof/Common-Fundamentals-05-2026) |
+| 8 | [zahariev-webbersof/python-mini-projects](https://github.com/zahariev-webbersof/python-mini-projects) | [zahariev-webbersof (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 18 | [View Repository](https://github.com/zahariev-webbersof/python-mini-projects) |
+| 9 | [zhisheng17/blog](https://github.com/zhisheng17/blog) | [zhisheng17 (@zhisheng17)](https://github.com/zhisheng17) | 16 | [View Repository](https://github.com/zhisheng17/blog) |
+| 10 | [crownpku/Information-Extraction-Chinese](https://github.com/crownpku/Information-Extraction-Chinese) | [crownpku (@crownpku)](https://github.com/crownpku) | 15 | [View Repository](https://github.com/crownpku/Information-Extraction-Chinese) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +99,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [Max Lv (@madeye)](https://github.com/madeye) | 5,558 | 220 days |
-| 3 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 3,451 | 43 days |
-| 4 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 3,192 | 62 days |
-| 5 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 13 | 3 days |
-| 6 | [brightmart (@brightmart)](https://github.com/brightmart) | 6 | 1 day |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,497 | 4 days |
+| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 4 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 316 | 11 days |
+| 5 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 90 | 4 days |
+| 6 | [村长 (@57code)](https://github.com/57code) | 64 | 4 days |
+| 7 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 50 | 1 day |
+| 8 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 14 | 2 days |
+| 9 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 3 | 1 day |
+| 10 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Max Lv (@madeye)](https://github.com/madeye) | 5,234 | Public profile |
-| 2 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 4,885 | Public profile |
-| 3 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 3,679 | Public profile |
-| 4 | [brightmart (@brightmart)](https://github.com/brightmart) | 3,538 | Public profile |
-| 5 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 3,501 | Public profile |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 7 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 1,472 | Public profile |
+| 2 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1,459 | Public profile |
+| 3 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 1,412 | Public profile |
+| 4 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 1,405 | Public profile |
+| 5 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 1,262 | Public profile |
+| 6 | [村长 (@57code)](https://github.com/57code) | 1,256 | Public profile |
+| 7 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 1,172 | Public profile |
+| 8 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 3 | Public profile |
+| 9 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 10 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Max Lv (@madeye)](https://github.com/madeye) | 83 | Public profile |
-| 2 | [hzlzh (@hzlzh)](https://github.com/hzlzh) | 1 | Public profile |
-| 3 | [Qiang Xue (@qiangxue)](https://github.com/qiangxue) | 1 | Public profile |
-| 4 | [brightmart (@brightmart)](https://github.com/brightmart) | 0 | Public profile |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 6 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
-| 7 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 0 | Public profile |
+| 1 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 5 | Public profile |
+| 2 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 3 | Public profile |
+| 3 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 1 | Public profile |
+| 4 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1 | Public profile |
+| 5 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 1 | Public profile |
+| 6 | [村长 (@57code)](https://github.com/57code) | 0 | Public profile |
+| 7 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 0 | Public profile |
+| 8 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 9 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 10 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
