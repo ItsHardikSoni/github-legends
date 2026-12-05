@@ -33,9 +33,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 17:09 UTC |
+| Last successful update | 2026-12-05 17:57 UTC |
 | Indexed active public repositories | 160 |
-| Active developers | 6 |
+| Active developers | 5 |
 | Active developers with verified star-history coverage | 0 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -59,12 +59,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,774 |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,110 |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 452 |
-| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 36 |
-| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1 day | 6 |
-| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 1 day | 5 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,110 |
+| 2 | [张涛 (@kymjs)](https://github.com/kymjs) | 15 days | 368 |
+| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 9 days | 296 |
+| 4 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 2 days | 66 |
+| 5 | [砖家 (@brickspert)](https://github.com/brickspert) | 1 day | 11 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -85,11 +84,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
 | 1 | [@kavia-common](https://github.com/kavia-common) | 8,110 | 40 days |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,774 | 49 days |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 452 | 16 days |
-| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 4 days |
-| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 6 | 1 day |
-| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 5 | 1 day |
+| 2 | [张涛 (@kymjs)](https://github.com/kymjs) | 368 | 15 days |
+| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 296 | 9 days |
+| 4 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 66 | 2 days |
+| 5 | [砖家 (@brickspert)](https://github.com/brickspert) | 11 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -99,12 +97,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
-| 2 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 951 | Public profile |
-| 3 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 880 | Public profile |
-| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [张涛 (@kymjs)](https://github.com/kymjs) | 3,056 | Public profile |
+| 2 | [砖家 (@brickspert)](https://github.com/brickspert) | 1,887 | Public profile |
+| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 1,674 | Public profile |
+| 4 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 1,569 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -114,12 +111,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 2 | Public profile |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1 | Public profile |
-| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
-| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 1 | [张涛 (@kymjs)](https://github.com/kymjs) | 8 | Public profile |
+| 2 | [SkyAo (@csvwolf)](https://github.com/csvwolf) | 6 | Public profile |
+| 3 | [Andy Zeng (@andyzeng)](https://github.com/andyzeng) | 0 | Public profile |
+| 4 | [砖家 (@brickspert)](https://github.com/brickspert) | 0 | Public profile |
 | 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 6 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
