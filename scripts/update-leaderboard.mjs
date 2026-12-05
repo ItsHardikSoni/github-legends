@@ -9,6 +9,7 @@ const PER_SEARCH = 10;
 const API_CONCURRENCY = 2;
 const GRAPHQL_BATCH_SIZE = 10;
 const REST_REQUEST_BUDGET = 900;
+const MAX_REPOSITORIES_FOR_STAR_RANKING = 1000;
 const FIRST_CONTRIBUTION_YEAR = 2008;
 
 const MARKERS = {
@@ -200,6 +201,10 @@ class GitHubClient {
 
     const repositories = [];
     while (url) {
+      if (repositories.length >= MAX_REPOSITORIES_FOR_STAR_RANKING) {
+        return null;
+      }
+
       const { body, link } = await this.rest(url);
       if (!Array.isArray(body)) {
         throw new Error(`Unexpected repository response for @${login}.`);
@@ -426,6 +431,15 @@ async function collectUsers(client) {
     availableProfiles,
     API_CONCURRENCY,
     async (profile, index) => {
+      if (profile.public_repos > MAX_REPOSITORIES_FOR_STAR_RANKING) {
+        console.warn(
+          `Skipping star total for @${profile.login}: ` +
+          `${formatNumber(profile.public_repos)} public repositories exceed the ` +
+          `${formatNumber(MAX_REPOSITORIES_FOR_STAR_RANKING)}-repository indexing limit.`,
+        );
+        return { complete: false, repositories: [] };
+      }
+
       console.log(
         `Fetching repositories ${index + 1}/${availableProfiles.length}: @${profile.login}`
       );
@@ -434,23 +448,45 @@ async function collectUsers(client) {
         profile.login
       );
 
-      return repositories.filter(
+      const ownedPublicRepositories = (repositories ?? []).filter(
         repo =>
           repo.private === false &&
           repo.owner?.login?.toLowerCase() ===
           profile.login.toLowerCase()
       );
+
+      const complete =
+        repositories !== null &&
+        ownedPublicRepositories.length === profile.public_repos;
+
+      if (!complete) {
+        console.warn(
+          `Skipping star total for @${profile.login}: fetched ` +
+          `${formatNumber(ownedPublicRepositories.length)} of ` +
+          `${formatNumber(profile.public_repos)} public repositories.`,
+        );
+      }
+
+      return {
+        complete,
+        repositories: complete ? ownedPublicRepositories : [],
+      };
     }
   );
 
-  const allRepositories = repositoryGroups.flat();
+  const profilesWithRepositoryCoverage = availableProfiles.map((profile, index) => ({
+    ...profile,
+    repositoryStarsComplete: repositoryGroups[index].complete,
+  }));
+  const allRepositories = repositoryGroups.flatMap(group => group.repositories);
 
   console.log(
-    `Collected ${allRepositories.length} public repositories from ${availableProfiles.length} developers.`
+    `Collected ${allRepositories.length} public repositories with complete star coverage ` +
+    `from ${repositoryGroups.filter(group => group.complete).length} developers.`
   );
 
   return {
-    profiles: availableProfiles,
+    profiles: profilesWithRepositoryCoverage,
     repositories: allRepositories,
   };
 }
@@ -492,7 +528,10 @@ export function getLeaderboards(users, repositories) {
       developersWithStars,
       user => user.contributions?.longestStreak ?? Number.NaN
     ),
-    stars: selectTop(developersWithStars, user => user.totalRepositoryStars),
+    stars: selectTop(
+      developersWithStars.filter(user => user.repositoryStarsComplete),
+      user => user.totalRepositoryStars
+    ),
     'annual-contributions': selectTop(
       developersWithStars,
       user => user.contributions?.annualContributions ?? Number.NaN
@@ -608,6 +647,7 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       `| Last successful update | ${date} UTC |`,
       `| Indexed public repositories | ${formatNumber(repositories.length)} |`,
       `| Indexed developers | ${formatNumber(users.length)} |`,
+      `| Developers with complete repository-star coverage | ${formatNumber(users.filter(user => user.repositoryStarsComplete).length)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
       '| Ranking timezone | UTC |',
     ].join('\n'),

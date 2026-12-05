@@ -46,11 +46,12 @@ test('selects no more than ten leaders and breaks ties by login', () => {
 
 test('ranks developers independently and sums stars across their public repositories', () => {
   const users = [
-    { login: 'star-champ', followers: 1, public_repos: 2, contributions: { longestStreak: 1, annualContributions: 10 } },
-    { login: 'repo-king', followers: 2, public_repos: 500, contributions: { longestStreak: 2, annualContributions: 20 } },
-    { login: 'streak-champ', followers: 3, public_repos: 3, contributions: { longestStreak: 100_000, annualContributions: 30 } },
-    { login: 'contribution-legend', followers: 4, public_repos: 4, contributions: { longestStreak: 4, annualContributions: 100_000 } },
-    { login: 'influencer', followers: 1_500, public_repos: 5, contributions: { longestStreak: 5, annualContributions: 50 } },
+    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, annualContributions: 10 } },
+    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, annualContributions: 20 } },
+    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, annualContributions: 30 } },
+    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, annualContributions: 100_000 } },
+    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, annualContributions: 50 } },
+    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, annualContributions: 60 } },
   ];
   const repositories = [
     { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
@@ -59,12 +60,14 @@ test('ranks developers independently and sums stars across their public reposito
     { owner: { login: 'streak-champ' }, stargazers_count: 1 },
     { owner: { login: 'contribution-legend' }, stargazers_count: 2 },
     { owner: { login: 'influencer' }, stargazers_count: 3 },
+    { owner: { login: 'incomplete-star-champ' }, stargazers_count: 300_000 },
   ];
 
   const leaderboards = getLeaderboards(users, repositories);
 
   assert.equal(leaderboards.stars[0].login, 'star-champ');
   assert.equal(leaderboards.stars[0].totalRepositoryStars, 200_000);
+  assert.equal(leaderboards.stars.some(user => user.login === 'incomplete-star-champ'), false);
   assert.equal(leaderboards['public-repositories'][0].login, 'repo-king');
   assert.equal(leaderboards['all-time-streak'][0].login, 'streak-champ');
   assert.equal(leaderboards['annual-contributions'][0].login, 'contribution-legend');
@@ -95,17 +98,21 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
       if (url.pathname === '/search/users') {
         return Response.json({
           incomplete_results: false,
-          items: [{ login: 'sample-dev', type: 'User' }],
+          items: [
+            { login: 'sample-dev', type: 'User' },
+            { login: 'zlarge-dev', type: 'User' },
+          ],
         });
       }
 
-      if (url.pathname === '/users/sample-dev') {
+      if (url.pathname === '/users/sample-dev' || url.pathname === '/users/zlarge-dev') {
+        const isLargeAccount = url.pathname.endsWith('/zlarge-dev');
         return Response.json({
-          login: 'sample-dev',
-          name: 'Sample Developer',
+          login: isLargeAccount ? 'zlarge-dev' : 'sample-dev',
+          name: isLargeAccount ? 'Large Developer' : 'Sample Developer',
           created_at: '2025-01-01T00:00:00Z',
           followers: 123,
-          public_repos: 2,
+          public_repos: isLargeAccount ? 1_001 : 2,
         });
       }
 
@@ -144,27 +151,28 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
         const { query } = JSON.parse(options.body);
         const [, from] = query.match(/from: "(\d{4}-\d{2}-\d{2})T/);
         const [, to] = query.match(/to: "(\d{4}-\d{2}-\d{2})T/);
-        const contributionDays = [];
-        for (let date = from; date <= to; date = new Date(new Date(`${date}T00:00:00Z`).getTime() + 86_400_000).toISOString().slice(0, 10)) {
-          const contributionCount = {
-            '2025-06-01': 1,
-            '2025-06-02': 1,
-            '2026-04-14': 1,
-            '2026-04-15': 2,
-          }[date] ?? 0;
-          contributionDays.push({ date, contributionCount });
-        }
-
-        return Response.json({
-          data: {
-            u0: {
-              login: 'sample-dev',
+        const data = Object.fromEntries(
+          [...query.matchAll(/(\w+): user\(login: "([^"]+)"\)/g)].map(([, alias, login]) => {
+            const contributionDays = [];
+            for (let date = from; date <= to; date = new Date(new Date(`${date}T00:00:00Z`).getTime() + 86_400_000).toISOString().slice(0, 10)) {
+              const contributionCount = {
+                '2025-06-01': 1,
+                '2025-06-02': 1,
+                '2026-04-14': 1,
+                '2026-04-15': 2,
+              }[date] ?? 0;
+              contributionDays.push({ date, contributionCount });
+            }
+            return [alias, {
+              login,
               contributionsCollection: {
                 contributionCalendar: { weeks: [{ contributionDays }] },
               },
-            },
-          },
-        });
+            }];
+          }),
+        );
+
+        return Response.json({ data });
       }
 
       throw new Error(`Unexpected mocked GitHub request: ${url}`);
@@ -196,8 +204,13 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
     );
 
     assert.match(updatedReadme, /\| Indexed public repositories \| 2 \|/);
+    assert.match(updatedReadme, /\| Developers with complete repository-star coverage \| 1 \|/);
     assert.doesNotMatch(updatedReadme, /private-repo/);
     assert.doesNotMatch(updatedReadme, /GITHUB-LEADERBOARD:(?:current-streak|overall|rising):START/);
+    assert.equal(
+      requests.some(({ url }) => url.pathname === '/users/zlarge-dev/repos'),
+      false,
+    );
 
     assert.equal(
       requests.filter(({ url }) => url.pathname === '/graphql').length,
