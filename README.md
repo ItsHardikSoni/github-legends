@@ -46,25 +46,25 @@
 
 | 🌍 Scope | 🏅 Per category | 🔄 Refresh |
 |:---:|:---:|:---:|
-| Worldwide | Top 10 | Daily automation |
+| Indexed public accounts | Top 10 | Hourly automation |
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak Champion
+## 🔥 Streaks
 
-Ranks developers by their longest consecutive-day contribution streak from January 1 of the current UTC calendar year through the latest successful data date. Streaks do not carry over from previous years.
+Ranks indexed developers by their longest consecutive-day contribution streak from January 1 of the current UTC calendar year through the latest successful data date. The table also shows their contributions over the same period. Streaks do not carry over from previous years.
 
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
-| Rank | Developer | Longest streak this year | Data coverage |
+| Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2026-01-01 through 2026-12-05 |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 2026-01-01 through 2026-12-05 |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 2026-01-01 through 2026-12-05 |
-| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 2026-01-01 through 2026-12-05 |
-| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1 days | 2026-01-01 through 2026-12-05 |
-| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 1 days | 2026-01-01 through 2026-12-05 |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,774 |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,110 |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 452 |
+| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 36 |
+| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1 day | 6 |
+| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 1 day | 5 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,19 +77,19 @@ Ranks public repositories by stars gained during the current calendar year. Hist
 | — | No verified yearly repository-star gains available | — | — | — |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
-## 📅 Contribution Legend
+## 📅 The most contributions
 
-Ranks developers by their total GitHub contributions from January 1 through the latest successful data date of the current UTC calendar year.
+Ranks indexed developers by total GitHub contributions from January 1 through the latest successful data date of the current UTC calendar year. The table also shows each developer's longest streak during that period.
 
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
-| Rank | Developer | Contributions this year | Year |
+| Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,110 | 2026 |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,774 | 2026 |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 452 | 2026 |
-| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 2026 |
-| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 6 | 2026 |
-| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 5 | 2026 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,110 | 40 days |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,774 | 49 days |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 452 | 16 days |
+| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 4 days |
+| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 6 | 1 day |
+| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 5 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -136,8 +136,8 @@ Each category is ranked using its own metric:
 |---|---|
 | ⭐ Repository Stars Champion | Public repositories ranked by stars gained during the current calendar year |
 | 📦 Repository King | Public repositories created during the current calendar year |
-| 🔥 Contribution Streak Champion | Longest consecutive contribution streak within the current calendar year |
-| 📅 Contribution Legend | Contributions from January 1 through the latest data date of the current UTC calendar year |
+| 🔥 Streaks | Longest consecutive contribution streak within the current calendar year |
+| 📅 The most contributions | Contributions from January 1 through the latest data date of the current UTC calendar year |
 | 👥 Community Influencer | Public follower count |
 
 Only developers in the existing Global Rank indexed pool with at least one recorded contribution from January 1 through the latest successful data date of the current UTC calendar year are eligible for any category. This shared eligibility filter applies to all five categories. Contribution totals and streaks are limited to that date range; streaks never carry over from a previous year. Each category is ranked independently; there is no composite score. Repeating developers across categories is allowed, but no developer or repository is duplicated within a category.
@@ -177,7 +177,7 @@ The workflow uses GitHub Actions' automatically provided `GITHUB_TOKEN`. A perso
 
 ## 🗓️ Automatic Updates
 
-The GitHub Actions workflow is configured for a daily refresh and manual runs. Scheduled workflow execution can be delayed, so the status above reflects the **last successful update**, not a guaranteed run time.
+The GitHub Actions workflow fetches fresh public GitHub data and regenerates the contribution, streak, follower, repository, and star tables hourly. It commits changed results to this README; GitHub displays the latest committed snapshot and cannot fetch data when someone opens the page. Scheduled workflow execution can be delayed, so the status above reflects the **last successful update**, not a guaranteed run time. You can also trigger a refresh manually.
 
 [View workflow runs →](https://github.com/ItsHardikSoni/github-legends/actions)
 

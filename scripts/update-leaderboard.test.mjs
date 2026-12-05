@@ -210,6 +210,7 @@ test('workflow supports scheduled and manual refreshes and commits only README d
 
   assert.match(workflow, /workflow_dispatch:/);
   assert.match(workflow, /schedule:/);
+  assert.match(workflow, /cron: "17 \* \* \* \*"/);
   assert.match(workflow, /git diff --cached --quiet/);
   assert.match(workflow, /git add README\.md/);
 });
@@ -363,7 +364,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
     assert.match(
       updatedReadme,
-      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 days \| 2026-01-01 through 2026-04-15 \|/
+      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 days \| 3 \|/
     );
     assert.match(updatedReadme, /\| Calendar year \| 2026 \|/);
     assert.match(updatedReadme, /\| Calendar year range \| January 1, 2026 – December 31, 2026 \|/);
@@ -395,7 +396,12 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
     const contributionsSection = updatedReadme.match(
       /<!-- GITHUB-LEADERBOARD:annual-contributions:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:annual-contributions:END -->/
     );
-    assert.match(contributionsSection[1], /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 3 \| 2026 \|/);
+    assert.match(contributionsSection[1], /\| Rank \| Who \| Contributions \| Longest streak \|/);
+    assert.match(contributionsSection[1], /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 3 \| 2 days \|/);
+    const streakSection = updatedReadme.match(
+      /<!-- GITHUB-LEADERBOARD:contribution-streak:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:contribution-streak:END -->/
+    );
+    assert.match(streakSection[1], /\| Rank \| Who \| Longest streak \| Contributions \|/);
     assert.doesNotMatch(updatedReadme, /Large Developer/);
     assert.doesNotMatch(updatedReadme, /private-repo/);
     assert.doesNotMatch(updatedReadme, /GITHUB-LEADERBOARD:(?:current-streak|overall|rising):START/);
