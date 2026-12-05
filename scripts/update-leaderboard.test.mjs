@@ -138,14 +138,22 @@ test('counts only public repositories created during the inclusive current-year 
 
 test('counts stars gained only within the inclusive current-year range', () => {
   const range = getCalendarYearRange('2026-04-15');
-  const stargazers = [
-    { starred_at: '2026-04-15T12:00:00Z' },
-    { starred_at: '2026-01-01T00:00:00Z' },
-    { starred_at: '2025-12-31T23:59:59Z' },
+  const history = [
+    {
+      week: Date.parse('2026-04-12T00:00:00Z') / 1000,
+      days: [0, 1, 2, 3, 0, 0, 0],
+    },
+    {
+      week: Date.parse('2025-12-28T00:00:00Z') / 1000,
+      days: [0, 0, 0, 5, 7, 0, 0],
+    },
   ];
 
-  assert.equal(calculateStarsGainedInRange(stargazers, range), 2);
-  assert.equal(calculateStarsGainedInRange([{ starred_at: null }], range), null);
+  assert.equal(calculateStarsGainedInRange(history, range), 13);
+  assert.equal(
+    calculateStarsGainedInRange([{ week: 1, days: [1] }], range),
+    null,
+  );
 });
 
 test('selects no more than ten leaders and breaks ties by login', () => {
@@ -292,20 +300,35 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
       }
 
       if (
-        url.pathname === '/repos/sample-dev/sample-repo/stargazers' ||
-        url.pathname === '/repos/sample-dev/top-repo/stargazers'
+        url.pathname === '/repos/sample-dev/sample-repo/stargazers/history' ||
+        url.pathname === '/repos/sample-dev/top-repo/stargazers/history'
       ) {
-        const topRepo = url.pathname.endsWith('/top-repo/stargazers');
+        const topRepo = url.pathname.endsWith('/top-repo/stargazers/history');
         return Response.json(
           topRepo
             ? [
-                { starred_at: '2026-04-15T12:00:00Z' },
-                { starred_at: '2026-04-14T12:00:00Z' },
-                { starred_at: '2025-12-31T12:00:00Z' },
+                {
+                  week: Date.parse('2026-04-12T00:00:00Z') / 1000,
+                  days: [0, 0, 1, 2, 0, 0, 0],
+                  total: 3,
+                },
+                {
+                  week: Date.parse('2025-12-28T00:00:00Z') / 1000,
+                  days: [0, 0, 0, 5, 1, 0, 0],
+                  total: 6,
+                },
               ]
             : [
-                { starred_at: '2026-04-14T12:00:00Z' },
-                { starred_at: '2025-12-31T12:00:00Z' },
+                {
+                  week: Date.parse('2026-04-12T00:00:00Z') / 1000,
+                  days: [0, 0, 1, 0, 0, 0, 0],
+                  total: 1,
+                },
+                {
+                  week: Date.parse('2025-12-28T00:00:00Z') / 1000,
+                  days: [0, 0, 0, 3, 0, 0, 0],
+                  total: 3,
+                },
               ],
         );
       }
@@ -387,12 +410,12 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
 
     assert.match(
       starsSection[1],
-      /\| 1 \| \[sample-dev\/top-repo\]\(https:\/\/github.com\/sample-dev\/top-repo\) \| \[sample-dev \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 \| \[View Repository\]\(https:\/\/github.com\/sample-dev\/top-repo\) \|/
+      /\| 1 \| \[sample-dev\/top-repo\]\(https:\/\/github.com\/sample-dev\/top-repo\) \| \[sample-dev \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 4 \| \[View Repository\]\(https:\/\/github.com\/sample-dev\/top-repo\) \|/
     );
 
     assert.match(updatedReadme, /\| Indexed active public repositories \| 2 \|/);
     assert.match(updatedReadme, /\| Active developers \| 1 \|/);
-    assert.match(updatedReadme, /\| Active developers with verified star-history coverage \| 1 \|/);
+    assert.match(updatedReadme, /\| Active developers with star-history data \| 1 \|/);
     const contributionsSection = updatedReadme.match(
       /<!-- GITHUB-LEADERBOARD:annual-contributions:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:annual-contributions:END -->/
     );
@@ -409,6 +432,15 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
       requests.some(({ url }) => url.pathname === '/users/zlarge-dev/repos'),
       false,
     );
+    const starHistoryRequests = requests.filter(
+      ({ url }) => url.pathname.endsWith('/stargazers/history'),
+    );
+    assert.equal(starHistoryRequests.length, 2);
+    assert.ok(starHistoryRequests.every(({ url, options }) =>
+      url.searchParams.get('per_page') === '30' &&
+      options.headers['X-GitHub-Api-Version'] === '2026-03-10' &&
+      options.headers.Accept === 'application/vnd.github+json'
+    ));
 
     assert.equal(
       requests.filter(({ url }) => url.pathname === '/graphql').length,
