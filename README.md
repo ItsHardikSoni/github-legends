@@ -12,8 +12,9 @@
 [![GitHub forks](https://img.shields.io/github/forks/ItsHardikSoni/github-legends?style=for-the-badge&logo=github&label=forks)](https://github.com/ItsHardikSoni/github-legends/network)
 [![GitHub last commit](https://img.shields.io/github/last-commit/ItsHardikSoni/github-legends?style=for-the-badge&logo=git&label=updated)](https://github.com/ItsHardikSoni/github-legends/commits/main)
 [![Leaderboard workflow](https://img.shields.io/github/actions/workflow/status/ItsHardikSoni/github-legends/update-leaderboard.yml?branch=main&style=for-the-badge&logo=githubactions&label=leaderboard)](https://github.com/ItsHardikSoni/github-legends/actions/workflows/update-leaderboard.yml)
-
-[🏆 Explore the rankings](#global-leaderboard) &nbsp; · &nbsp; [📊 Methodology](#ranking-methodology) &nbsp; · &nbsp; [🤝 Contribute](#contributing)
+![GitHub-Developers-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Developers-181717?style=for-the-badge&logo=github)
+![Global-Leaderboard-blue?style=for-the-badge](https://img.shields.io/badge/Global-Leaderboard-blue?style=for-the-badge)
+![Open%20Source-Community-success?style=for-the-badge](https://img.shields.io/badge/Open%20Source-Community-success?style=for-the-badge)
 
 </div>
 
