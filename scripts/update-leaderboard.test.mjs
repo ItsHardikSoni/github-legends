@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {
   calculateContributionMetrics,
+  getLeaderboards,
   replaceMarkerRegion,
   selectTop,
   updateLeaderboard,
@@ -21,23 +22,7 @@ test('calculates annual contributions and streaks across a year boundary', () =>
   const result = calculateContributionMetrics(days, '2024-12-30T00:00:00Z', '2025-01-02');
 
   assert.equal(result.longestStreak, 4);
-  assert.equal(result.currentStreak, 4);
   assert.equal(result.annualContributions, 4);
-  assert.equal(result.lastContributionDate, '2025-01-02');
-});
-
-test('current streak expires after two contribution-free days', () => {
-  const days = new Map([
-    ['2025-01-01', 1],
-    ['2025-01-02', 0],
-    ['2025-01-03', 0],
-  ]);
-
-  const result = calculateContributionMetrics(days, '2025-01-01T00:00:00Z', '2025-01-03');
-
-  assert.equal(result.longestStreak, 1);
-  assert.equal(result.currentStreak, 0);
-  assert.equal(result.lastContributionDate, '2025-01-01');
 });
 
 test('rejects contribution calendars with missing dates', () => {
@@ -59,6 +44,33 @@ test('selects no more than ten leaders and breaks ties by login', () => {
   assert.deepEqual(result.slice(0, 2).map((user) => user.login), ['developer-11', 'developer-12']);
 });
 
+test('ranks developers independently and sums stars across their public repositories', () => {
+  const users = [
+    { login: 'star-champ', followers: 1, public_repos: 2, contributions: { longestStreak: 1, annualContributions: 10 } },
+    { login: 'repo-king', followers: 2, public_repos: 500, contributions: { longestStreak: 2, annualContributions: 20 } },
+    { login: 'streak-champ', followers: 3, public_repos: 3, contributions: { longestStreak: 100_000, annualContributions: 30 } },
+    { login: 'contribution-legend', followers: 4, public_repos: 4, contributions: { longestStreak: 4, annualContributions: 100_000 } },
+    { login: 'influencer', followers: 1_500, public_repos: 5, contributions: { longestStreak: 5, annualContributions: 50 } },
+  ];
+  const repositories = [
+    { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
+    { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
+    { owner: { login: 'repo-king' }, stargazers_count: 10_000 },
+    { owner: { login: 'streak-champ' }, stargazers_count: 1 },
+    { owner: { login: 'contribution-legend' }, stargazers_count: 2 },
+    { owner: { login: 'influencer' }, stargazers_count: 3 },
+  ];
+
+  const leaderboards = getLeaderboards(users, repositories);
+
+  assert.equal(leaderboards.stars[0].login, 'star-champ');
+  assert.equal(leaderboards.stars[0].totalRepositoryStars, 200_000);
+  assert.equal(leaderboards['public-repositories'][0].login, 'repo-king');
+  assert.equal(leaderboards['all-time-streak'][0].login, 'streak-champ');
+  assert.equal(leaderboards['annual-contributions'][0].login, 'contribution-legend');
+  assert.equal(leaderboards.followers[0].login, 'influencer');
+});
+
 test('replaces only the requested README marker region', () => {
   const readme = 'before\n<!-- GITHUB-LEADERBOARD:STATUS:START -->old<!-- GITHUB-LEADERBOARD:STATUS:END -->\nafter';
   const updated = replaceMarkerRegion(readme, 'status', 'new data');
@@ -75,7 +87,6 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
   try {
     const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
     await writeFile(path.join(root, 'README.md'), readme);
-    await mkdir(path.join(root, 'data'));
 
     globalThis.fetch = async (input, options = {}) => {
       const url = new URL(input);
@@ -108,6 +119,7 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
             stargazers_count: 42,
             forks_count: 3,
             language: 'JavaScript',
+            private: false,
           },
           {
             owner: { login: 'sample-dev' },
@@ -117,6 +129,13 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
             stargazers_count: 97,
             forks_count: 10,
             language: 'TypeScript',
+            private: false,
+          },
+          {
+            owner: { login: 'sample-dev' },
+            name: 'private-repo',
+            stargazers_count: 100_000,
+            private: true,
           },
         ]);
       }
@@ -154,8 +173,6 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
     await updateLeaderboard({ token: 'test-token', root, now });
 
     const updatedReadme = await readFile(path.join(root, 'README.md'), 'utf8');
-    const history = JSON.parse(await readFile(path.join(root, 'data/leaderboard-history.json'), 'utf8'));
-
 
     assert.match(
       updatedReadme,
@@ -171,26 +188,16 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
       /<!-- GITHUB-LEADERBOARD:stars:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:stars:END -->/
     );
 
-    assert.ok(starsSection, 'Starred repositories section should exist');
+    assert.ok(starsSection, 'Repository Stars Champion section should exist');
 
     assert.match(
       starsSection[1],
-      /\| 1 \| \[sample-dev\/top-repo\]\(https:\/\/github.com\/sample-dev\/top-repo\) \| \[@sample-dev\]\(https:\/\/github.com\/sample-dev\) \| 97 \| TypeScript \| 10 \|/
+      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 139 \| Public profile \|/
     );
 
-    assert.match(
-      starsSection[1],
-      /\| 2 \| \[sample-dev\/sample-repo\]\(https:\/\/github.com\/sample-dev\/sample-repo\) \| \[@sample-dev\]\(https:\/\/github.com\/sample-dev\) \| 42 \| JavaScript \| 3 \|/
-    );
-
-    assert.doesNotMatch(updatedReadme, /Total stars/);
-
-    assert.equal(
-      'totalStars' in history.snapshots[0].users[0],
-      false
-    );
-
-    assert.equal(history.snapshots.length, 1);
+    assert.match(updatedReadme, /\| Indexed public repositories \| 2 \|/);
+    assert.doesNotMatch(updatedReadme, /private-repo/);
+    assert.doesNotMatch(updatedReadme, /GITHUB-LEADERBOARD:(?:current-streak|overall|rising):START/);
 
     assert.equal(
       requests.filter(({ url }) => url.pathname === '/graphql').length,
