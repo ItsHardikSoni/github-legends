@@ -33,9 +33,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 17:06 UTC |
-| Indexed active public repositories | 201 |
-| Active developers | 5 |
+| Last successful update | 2026-12-05 17:09 UTC |
+| Indexed active public repositories | 160 |
+| Active developers | 6 |
 | Active developers with verified star-history coverage | 0 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -60,10 +60,11 @@ Ranks developers by their longest consecutive-day contribution streak from Janua
 | Rank | Developer | Longest streak this year | Data coverage |
 | ---: | --- | --- | --- |
 | 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2026-01-01 through 2026-12-05 |
-| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 2026-01-01 through 2026-12-05 |
-| 3 | [砖家 (@brickspert)](https://github.com/brickspert) | 1 days | 2026-01-01 through 2026-12-05 |
-| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 days | 2026-01-01 through 2026-12-05 |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 days | 2026-01-01 through 2026-12-05 |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 2026-01-01 through 2026-12-05 |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 2026-01-01 through 2026-12-05 |
+| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 2026-01-01 through 2026-12-05 |
+| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1 days | 2026-01-01 through 2026-12-05 |
+| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 1 days | 2026-01-01 through 2026-12-05 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -83,11 +84,12 @@ Ranks developers by their total GitHub contributions from January 1 through the 
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Developer | Contributions this year | Year |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 2026 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,110 | 2026 |
 | 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,774 | 2026 |
-| 3 | [砖家 (@brickspert)](https://github.com/brickspert) | 11 | 2026 |
-| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | 2026 |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 2026 |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 452 | 2026 |
+| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 2026 |
+| 5 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 6 | 2026 |
+| 6 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 5 | 2026 |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -97,11 +99,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [砖家 (@brickspert)](https://github.com/brickspert) | 1,887 | Public profile |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 3 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
-| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 763 | Public profile |
-| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
+| 2 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 951 | Public profile |
+| 3 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 880 | Public profile |
+| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
+| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -111,11 +114,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 3 | [砖家 (@brickspert)](https://github.com/brickspert) | 0 | Public profile |
-| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
+| 1 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 2 | Public profile |
+| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1 | Public profile |
+| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
+| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 6 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
