@@ -350,13 +350,17 @@ async function fetchContributionMetrics(client, profiles, today) {
       if (!data) throw new Error(`GitHub GraphQL returned no data for contribution year ${year}.`);
       return new Map(batch.map((profile, index) => [profile.login, data[`u${index}`]]));
     } catch (error) {
-      if (!(error instanceof GitHubApiError) || error.status !== 502 || batch.length < 2) {
+      if (
+        !(error instanceof GitHubApiError) ||
+        ![502, 504].includes(error.status) ||
+        batch.length < 2
+      ) {
         throw error;
       }
 
       const middle = Math.ceil(batch.length / 2);
       console.warn(
-        `GraphQL returned 502 for ${batch.length} contribution calendars in ${year}; ` +
+        `GraphQL returned ${error.status} for ${batch.length} contribution calendars in ${year}; ` +
         'retrying as smaller batches.',
       );
       const firstHalf = await fetchCalendarBatch(batch.slice(0, middle), year);
