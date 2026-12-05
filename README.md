@@ -30,15 +30,12 @@
 <!-- GITHUB-LEADERBOARD:STATUS:START -->
 | Status | Value |
 |---|---|
-| Last successful update | 2026-12-05 14:08 UTC |
-| Indexed active public repositories | 970 |
-| Active developers | 17 |
-| Active developers with complete repository-star coverage | 10 |
+| Last successful update | 2026-12-05 14:14 UTC |
+| Indexed active public repositories | 446 |
+| Active developers | 9 |
+| Active developers with complete repository-star coverage | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
-
-| Active-user requirement | At least one contribution during the rolling one-year window |
-| Activity requirement | At least one contribution since 2021-12-05 UTC |
-
+| Activity requirement | At least one contribution since 2025-12-05 UTC |
 | Ranking timezone | UTC |
 <!-- GITHUB-LEADERBOARD:STATUS:END -->
 
@@ -59,16 +56,15 @@ Ranks developers by their longest observed run of consecutive calendar days with
 <!-- GITHUB-LEADERBOARD:all-time-streak:START -->
 | Rank | Developer | Longest streak | Data coverage |
 | ---: | --- | --- | --- |
-| 1 | [xyfir (@MrXyfir)](https://github.com/MrXyfir) | 259 days | 2015-05-08 to current |
-| 2 | [Max Lv (@madeye)](https://github.com/madeye) | 220 days | 2011-02-20 to current |
-| 3 | [Edward Kmett (@ekmett)](https://github.com/ekmett) | 159 days | 2010-06-14 to current |
-| 4 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 68 days | 2012-02-24 to current |
-| 5 | [Aymeric Damien (@aymericdamien)](https://github.com/aymericdamien) | 54 days | 2015-01-04 to current |
-| 6 | [代码家 (@daimajia)](https://github.com/daimajia) | 40 days | 2012-10-07 to current |
-| 7 | [Josh Baker (@tidwall)](https://github.com/tidwall) | 38 days | 2011-10-27 to current |
-| 8 | [July (@julycoding)](https://github.com/julycoding) | 33 days | 2013-12-14 to current |
-| 9 | [ulgbkv (@ulugbekovaslbek13)](https://github.com/ulugbekovaslbek13) | 25 days | 2025-10-08 to current |
-| 10 | [Ovilia (@Ovilia)](https://github.com/Ovilia) | 24 days | 2011-05-10 to current |
+| 1 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 51 days | 2012-07-28 to current |
+| 2 | [yck (@KieSun)](https://github.com/KieSun) | 41 days | 2015-04-06 to current |
+| 3 | [astaxie (@astaxie)](https://github.com/astaxie) | 31 days | 2010-03-31 to current |
+| 4 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 25 days | 2018-12-28 to current |
+| 5 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 21 days | 2014-08-05 to current |
+| 6 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 11 days | 2016-03-24 to current |
+| 7 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 8 days | 2013-08-02 to current |
+| 8 | [@tmcquind](https://github.com/tmcquind) | 5 days | 2026-03-26 to current |
+| 9 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 4 days | 2020-03-21 to current |
 <!-- GITHUB-LEADERBOARD:all-time-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +74,12 @@ Ranks developers by the total stars on all of their public repositories. A devel
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Developer | Stars across public repositories | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Josh Baker (@tidwall)](https://github.com/tidwall) | 65,871 | Public profile |
-| 2 | [Aymeric Damien (@aymericdamien)](https://github.com/aymericdamien) | 50,653 | Public profile |
-| 3 | [代码家 (@daimajia)](https://github.com/daimajia) | 46,872 | Public profile |
-| 4 | [ValdikSS (@ValdikSS)](https://github.com/ValdikSS) | 34,680 | Public profile |
-| 5 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 32,568 | Public profile |
-| 6 | [July (@julycoding)](https://github.com/julycoding) | 22,110 | Public profile |
-| 7 | [Edward Kmett (@ekmett)](https://github.com/ekmett) | 9,331 | Public profile |
-| 8 | [Ovilia (@Ovilia)](https://github.com/Ovilia) | 9,127 | Public profile |
-| 9 | [Max Lv (@madeye)](https://github.com/madeye) | 7,184 | Public profile |
-| 10 | [xyfir (@MrXyfir)](https://github.com/MrXyfir) | 202 | Public profile |
+| 1 | [astaxie (@astaxie)](https://github.com/astaxie) | 56,969 | Public profile |
+| 2 | [yck (@KieSun)](https://github.com/KieSun) | 13,585 | Public profile |
+| 3 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 13,099 | Public profile |
+| 4 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 10,646 | Public profile |
+| 5 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 5,722 | Public profile |
+| 6 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 4,781 | Public profile |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 Contribution Legend
@@ -97,16 +89,15 @@ Ranks developers by their total GitHub contributions in the current calendar yea
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Developer | Contributions this year | Year |
 | ---: | --- | --- | --- |
-| 1 | [ulgbkv (@ulugbekovaslbek13)](https://github.com/ulugbekovaslbek13) | 30,893 | 2026 |
-| 2 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,497 | 2026 |
-| 3 | [Edward Kmett (@ekmett)](https://github.com/ekmett) | 8,453 | 2026 |
-| 4 | [Max Lv (@madeye)](https://github.com/madeye) | 5,558 | 2026 |
-| 5 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 3,451 | 2026 |
-| 6 | [xyfir (@MrXyfir)](https://github.com/MrXyfir) | 2,056 | 2026 |
-| 7 | [Aymeric Damien (@aymericdamien)](https://github.com/aymericdamien) | 1,528 | 2026 |
-| 8 | [代码家 (@daimajia)](https://github.com/daimajia) | 1,254 | 2026 |
-| 9 | [Josh Baker (@tidwall)](https://github.com/tidwall) | 280 | 2026 |
-| 10 | [ValdikSS (@ValdikSS)](https://github.com/ValdikSS) | 223 | 2026 |
+| 1 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,497 | 2026 |
+| 2 | [@tmcquind](https://github.com/tmcquind) | 10,069 | 2026 |
+| 3 | [astaxie (@astaxie)](https://github.com/astaxie) | 1,559 | 2026 |
+| 4 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 1,463 | 2026 |
+| 5 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 1,335 | 2026 |
+| 6 | [yck (@KieSun)](https://github.com/KieSun) | 1,029 | 2026 |
+| 7 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 739 | 2026 |
+| 8 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 9 | 2026 |
+| 9 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 2 | 2026 |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -116,16 +107,15 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [代码家 (@daimajia)](https://github.com/daimajia) | 24,958 | Public profile |
-| 2 | [xyfir (@MrXyfir)](https://github.com/MrXyfir) | 20,047 | Public profile |
-| 3 | [Ovilia (@Ovilia)](https://github.com/Ovilia) | 16,101 | Public profile |
-| 4 | [Aymeric Damien (@aymericdamien)](https://github.com/aymericdamien) | 5,427 | Public profile |
-| 5 | [ValdikSS (@ValdikSS)](https://github.com/ValdikSS) | 5,328 | Public profile |
-| 6 | [Max Lv (@madeye)](https://github.com/madeye) | 5,234 | Public profile |
-| 7 | [July (@julycoding)](https://github.com/julycoding) | 5,146 | Public profile |
-| 8 | [Krzysztof Zabłocki (@krzysztofzablocki)](https://github.com/krzysztofzablocki) | 4,885 | Public profile |
-| 9 | [Josh Baker (@tidwall)](https://github.com/tidwall) | 4,712 | Public profile |
-| 10 | [Edward Kmett (@ekmett)](https://github.com/ekmett) | 4,252 | Public profile |
+| 1 | [astaxie (@astaxie)](https://github.com/astaxie) | 15,122 | Public profile |
+| 2 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 7,630 | Public profile |
+| 3 | [yck (@KieSun)](https://github.com/KieSun) | 4,399 | Public profile |
+| 4 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 3,548 | Public profile |
+| 5 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 3,538 | Public profile |
+| 6 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 3,502 | Public profile |
+| 7 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 252 | Public profile |
+| 8 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 3 | Public profile |
+| 9 | [@tmcquind](https://github.com/tmcquind) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -136,15 +126,14 @@ Ranks developers by the number of public repositories they own.
 | Rank | Developer | Public repositories | Profile |
 | ---: | --- | --- | --- |
 | 1 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 33,026 | Public profile |
-| 2 | [@ecogit-stage](https://github.com/ecogit-stage) | 18,915 | Public profile |
-| 3 | [@bridgecrew-perf7](https://github.com/bridgecrew-perf7) | 15,795 | Public profile |
-| 4 | [ulgbkv (@ulugbekovaslbek13)](https://github.com/ulugbekovaslbek13) | 13,190 | Public profile |
-| 5 | [@bridgecrew-perf4](https://github.com/bridgecrew-perf4) | 12,829 | Public profile |
-| 6 | [MUSKAN MAHAJAN (@muskanmahajan37)](https://github.com/muskanmahajan37) | 10,193 | Public profile |
-| 7 | [@gramtop961](https://github.com/gramtop961) | 9,120 | Public profile |
-| 8 | [Edward Kmett (@ekmett)](https://github.com/ekmett) | 319 | Public profile |
-| 9 | [Josh Baker (@tidwall)](https://github.com/tidwall) | 226 | Public profile |
-| 10 | [Max Lv (@madeye)](https://github.com/madeye) | 122 | Public profile |
+| 2 | [@tmcquind](https://github.com/tmcquind) | 11,524 | Public profile |
+| 3 | [y.kankaya (@ykankaya)](https://github.com/ykankaya) | 10,561 | Public profile |
+| 4 | [yck (@KieSun)](https://github.com/KieSun) | 200 | Public profile |
+| 5 | [Rivaan Ranawat (@RivaanRanawat)](https://github.com/RivaanRanawat) | 96 | Public profile |
+| 6 | [astaxie (@astaxie)](https://github.com/astaxie) | 84 | Public profile |
+| 7 | [Yubo Liu (@liuyubobobo)](https://github.com/liuyubobobo) | 35 | Public profile |
+| 8 | [程序员依扬 (@yygmind)](https://github.com/yygmind) | 21 | Public profile |
+| 9 | [Rafael Caferati (@rcaferati)](https://github.com/rcaferati) | 10 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
