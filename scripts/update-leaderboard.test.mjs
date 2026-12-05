@@ -32,6 +32,26 @@ test('rejects contribution calendars with missing dates', () => {
   );
 });
 
+test('counts activity within the rolling five-year window, including its start date', () => {
+  const days = new Map();
+  for (
+    let date = '2020-12-31';
+    date <= '2026-01-01';
+    date = new Date(new Date(`${date}T00:00:00Z`).getTime() + 86_400_000)
+      .toISOString()
+      .slice(0, 10)
+  ) {
+    days.set(date, 0);
+  }
+  days.set('2020-12-31', 100);
+  days.set('2021-01-01', 2);
+  days.set('2026-01-01', 3);
+
+  const result = calculateContributionMetrics(days, '2020-12-31T00:00:00Z', '2026-01-01');
+
+  assert.equal(result.contributionsLastFiveYears, 5);
+});
+
 test('selects no more than ten leaders and breaks ties by login', () => {
   const users = Array.from({ length: 12 }, (_, index) => ({
     login: `developer-${String(12 - index).padStart(2, '0')}`,
@@ -46,12 +66,13 @@ test('selects no more than ten leaders and breaks ties by login', () => {
 
 test('ranks developers independently and sums stars across their public repositories', () => {
   const users = [
-    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, annualContributions: 10 } },
-    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, annualContributions: 20 } },
-    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, annualContributions: 30 } },
-    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, annualContributions: 100_000 } },
-    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, annualContributions: 50 } },
-    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, annualContributions: 60 } },
+    { login: 'star-champ', followers: 1, public_repos: 2, repositoryStarsComplete: true, contributions: { longestStreak: 1, annualContributions: 10, contributionsLastFiveYears: 1 } },
+    { login: 'repo-king', followers: 2, public_repos: 500, repositoryStarsComplete: true, contributions: { longestStreak: 2, annualContributions: 20, contributionsLastFiveYears: 1 } },
+    { login: 'streak-champ', followers: 3, public_repos: 3, repositoryStarsComplete: true, contributions: { longestStreak: 100_000, annualContributions: 30, contributionsLastFiveYears: 1 } },
+    { login: 'contribution-legend', followers: 4, public_repos: 4, repositoryStarsComplete: true, contributions: { longestStreak: 4, annualContributions: 100_000, contributionsLastFiveYears: 1 } },
+    { login: 'influencer', followers: 1_500, public_repos: 5, repositoryStarsComplete: true, contributions: { longestStreak: 5, annualContributions: 50, contributionsLastFiveYears: 1 } },
+    { login: 'incomplete-star-champ', followers: 5, public_repos: 100, repositoryStarsComplete: false, contributions: { longestStreak: 6, annualContributions: 60, contributionsLastFiveYears: 1 } },
+    { login: 'inactive-user', followers: 1_000_000, public_repos: 1_000_000, repositoryStarsComplete: true, contributions: { longestStreak: 1_000_000, annualContributions: 1_000_000, contributionsLastFiveYears: 0 } },
   ];
   const repositories = [
     { owner: { login: 'star-champ' }, stargazers_count: 100_000 },
@@ -61,6 +82,7 @@ test('ranks developers independently and sums stars across their public reposito
     { owner: { login: 'contribution-legend' }, stargazers_count: 2 },
     { owner: { login: 'influencer' }, stargazers_count: 3 },
     { owner: { login: 'incomplete-star-champ' }, stargazers_count: 300_000 },
+    { owner: { login: 'inactive-user' }, stargazers_count: 1_000_000 },
   ];
 
   const leaderboards = getLeaderboards(users, repositories);
@@ -68,6 +90,9 @@ test('ranks developers independently and sums stars across their public reposito
   assert.equal(leaderboards.stars[0].login, 'star-champ');
   assert.equal(leaderboards.stars[0].totalRepositoryStars, 200_000);
   assert.equal(leaderboards.stars.some(user => user.login === 'incomplete-star-champ'), false);
+  for (const board of Object.values(leaderboards)) {
+    assert.equal(board.some(user => user.login === 'inactive-user'), false);
+  }
   assert.equal(leaderboards['public-repositories'][0].login, 'repo-king');
   assert.equal(leaderboards['all-time-streak'][0].login, 'streak-champ');
   assert.equal(leaderboards['annual-contributions'][0].login, 'contribution-legend');
@@ -169,7 +194,10 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
                 '2026-04-14': 1,
                 '2026-04-15': 2,
               }[date] ?? 0;
-              contributionDays.push({ date, contributionCount });
+              contributionDays.push({
+                date,
+                contributionCount: login === 'sample-dev' ? contributionCount : 0,
+              });
             }
             return [alias, {
               login,
@@ -211,8 +239,11 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
       /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 139 \| Public profile \|/
     );
 
-    assert.match(updatedReadme, /\| Indexed public repositories \| 2 \|/);
-    assert.match(updatedReadme, /\| Developers with complete repository-star coverage \| 1 \|/);
+    assert.match(updatedReadme, /\| Indexed active public repositories \| 2 \|/);
+    assert.match(updatedReadme, /\| Active developers \| 1 \|/);
+    assert.match(updatedReadme, /\| Active developers with complete repository-star coverage \| 1 \|/);
+    assert.match(updatedReadme, /\| Activity requirement \| At least one contribution since 2021-04-15 UTC \|/);
+    assert.doesNotMatch(updatedReadme, /Large Developer/);
     assert.doesNotMatch(updatedReadme, /private-repo/);
     assert.doesNotMatch(updatedReadme, /GITHUB-LEADERBOARD:(?:current-streak|overall|rising):START/);
     assert.equal(
