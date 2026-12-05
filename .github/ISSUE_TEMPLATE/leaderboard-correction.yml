@@ -1,0 +1,40 @@
+name: Leaderboard correction
+description: Report an incorrect leaderboard record or request removal
+title: "[Correction]: "
+labels:
+  - data-correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Provide public evidence so maintainers can verify the request.
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type
+      options:
+        - Correction
+        - Removal
+    validations:
+      required: true
+  - type: input
+    id: github_account
+    attributes:
+      label: GitHub account or repository
+      placeholder: username or owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Incorrect value or requested change
+      description: Include the category, displayed value, and expected value.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting public evidence
+      description: Provide links to public GitHub pages or API responses.
+    validations:
+      required: true

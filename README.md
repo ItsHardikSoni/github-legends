@@ -15,6 +15,8 @@
 ![GitHub-Developers-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Developers-181717?style=flat&logo=github)
 ![Global-Leaderboard-blue?style=for-the-badge](https://img.shields.io/badge/Global-Leaderboard-blue?style=flat)
 ![Open%20Source-Community-success?style=for-the-badge](https://img.shields.io/badge/Open%20Source-Community-success?style=flat)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 </div>
 
@@ -206,6 +208,8 @@ Open-source contributions are welcome!
 - Improve documentation and accessibility.
 
 Please open an issue before proposing changes to the ranking methodology.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and pull request
+guidelines. Please follow our [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## 🔐 Security & Privacy
 
