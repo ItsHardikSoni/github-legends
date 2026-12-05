@@ -1,4 +1,4 @@
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -9,23 +9,15 @@ const PER_SEARCH = 10;
 const API_CONCURRENCY = 2;
 const GRAPHQL_BATCH_SIZE = 10;
 const REST_REQUEST_BUDGET = 900;
-const HISTORY_DAYS = 40;
-const RISING_MIN_AGE_DAYS = 27;
-const RISING_MAX_AGE_DAYS = 35;
-const RISING_TARGET_AGE_DAYS = 30;
 const FIRST_CONTRIBUTION_YEAR = 2008;
-const DAY_MS = 24 * 60 * 60 * 1000;
 
 const MARKERS = {
   status: ['<!-- GITHUB-LEADERBOARD:STATUS:START -->', '<!-- GITHUB-LEADERBOARD:STATUS:END -->'],
   'all-time-streak': ['<!-- GITHUB-LEADERBOARD:all-time-streak:START -->', '<!-- GITHUB-LEADERBOARD:all-time-streak:END -->'],
-  'current-streak': ['<!-- GITHUB-LEADERBOARD:current-streak:START -->', '<!-- GITHUB-LEADERBOARD:current-streak:END -->'],
   stars: ['<!-- GITHUB-LEADERBOARD:stars:START -->', '<!-- GITHUB-LEADERBOARD:stars:END -->'],
   'annual-contributions': ['<!-- GITHUB-LEADERBOARD:annual-contributions:START -->', '<!-- GITHUB-LEADERBOARD:annual-contributions:END -->'],
   followers: ['<!-- GITHUB-LEADERBOARD:followers:START -->', '<!-- GITHUB-LEADERBOARD:followers:END -->'],
   'public-repositories': ['<!-- GITHUB-LEADERBOARD:public-repositories:START -->', '<!-- GITHUB-LEADERBOARD:public-repositories:END -->'],
-  overall: ['<!-- GITHUB-LEADERBOARD:overall:START -->', '<!-- GITHUB-LEADERBOARD:overall:END -->'],
-  rising: ['<!-- GITHUB-LEADERBOARD:rising:START -->', '<!-- GITHUB-LEADERBOARD:rising:END -->'],
 };
 
 class GitHubApiError extends Error {
@@ -300,13 +292,6 @@ export function calculateContributionMetrics(days, createdAt, today) {
     }
   }
 
-  let currentStreak = 0;
-  let currentDate = days.get(today) > 0 ? today : addDays(today, -1);
-  while (currentDate >= start && days.get(currentDate) > 0) {
-    currentStreak += 1;
-    currentDate = addDays(currentDate, -1);
-  }
-
   const yearStart = `${today.slice(0, 4)}-01-01`;
   const annualContributions = expectedDates
     .filter((date) => date >= yearStart)
@@ -314,8 +299,6 @@ export function calculateContributionMetrics(days, createdAt, today) {
 
   return {
     annualContributions,
-    currentStreak,
-    lastContributionDate,
     longestStreak,
     coverageFrom: start,
     year: Number(today.slice(0, 4)),
@@ -453,6 +436,7 @@ async function collectUsers(client) {
 
       return repositories.filter(
         repo =>
+          repo.private === false &&
           repo.owner?.login?.toLowerCase() ===
           profile.login.toLowerCase()
       );
@@ -489,145 +473,32 @@ export function selectTop(users, metric, limit = 10) {
     .slice(0, limit);
 }
 
-function getRisingBaseline(snapshots, now) {
-  const targetAge = RISING_TARGET_AGE_DAYS * DAY_MS;
-  return snapshots
-    .map((snapshot) => ({
-      snapshot,
-      age: now.getTime() - new Date(snapshot.at).getTime(),
-    }))
-    .filter(({ age }) =>
-      age >= RISING_MIN_AGE_DAYS * DAY_MS && age <= RISING_MAX_AGE_DAYS * DAY_MS,
-    )
-    .sort((left, right) => Math.abs(left.age - targetAge) - Math.abs(right.age - targetAge))[0]?.snapshot ?? null;
-}
+export function getLeaderboards(users, repositories) {
+  const starsByLogin = new Map(users.map(user => [user.login.toLowerCase(), 0]));
+  for (const repo of repositories) {
+    const login = repo.owner?.login?.toLowerCase();
+    if (login && starsByLogin.has(login)) {
+      starsByLogin.set(login, starsByLogin.get(login) + (repo.stargazers_count ?? 0));
+    }
+  }
 
-
-function getLeaderboards(users, repositories, snapshots, now) {
-  const overallCandidates = users.filter(
-    user => user.contributions
-  );
-
-  const maxAnnual = Math.max(
-    0,
-    ...overallCandidates.map(
-      user => user.contributions.annualContributions
-    )
-  );
-
-  const maxStreak = Math.max(
-    0,
-    ...overallCandidates.map(
-      user => user.contributions.longestStreak
-    )
-  );
-
-  const maxFollowers = Math.max(
-    0,
-    ...overallCandidates.map(user => user.followers)
-  );
-
-  const maxPublicRepos = Math.max(
-    0,
-    ...overallCandidates.map(user => user.public_repos)
-  );
-
-  const overall = overallCandidates.map(user => ({
+  const developersWithStars = users.map(user => ({
     ...user,
-
-    overallScore:
-      (maxAnnual
-        ? user.contributions.annualContributions / maxAnnual
-        : 0) * 40 +
-
-      (maxStreak
-        ? user.contributions.longestStreak / maxStreak
-        : 0) * 30 +
-
-      (maxFollowers
-        ? user.followers / maxFollowers
-        : 0) * 20 +
-
-      (maxPublicRepos
-        ? user.public_repos / maxPublicRepos
-        : 0) * 10,
+    totalRepositoryStars: starsByLogin.get(user.login.toLowerCase()) ?? 0,
   }));
-
-  // Rising developers: contribution growth only.
-  const baseline = getRisingBaseline(snapshots, now);
-
-  const previousUsers = new Map(
-    (baseline?.users ?? []).map(user => [
-      user.login.toLowerCase(),
-      user,
-    ])
-  );
-
-  const growthCandidates = users.flatMap(user => {
-    const previous = previousUsers.get(
-      user.login.toLowerCase()
-    );
-
-    if (!previous || !user.contributions) return [];
-
-    return [{
-      ...user,
-      contributionGrowth:
-        user.contributions.annualContributions -
-        previous.annualContributions,
-    }];
-  });
-
-  const maxContributionGrowth = Math.max(
-    0,
-    ...growthCandidates.map(user => user.contributionGrowth)
-  );
-
-  const rising = growthCandidates
-    .filter(user => user.contributionGrowth > 0)
-    .map(user => ({
-      ...user,
-      growthScore: maxContributionGrowth
-        ? (user.contributionGrowth / maxContributionGrowth) * 100
-        : 0,
-    }));
 
   return {
     'all-time-streak': selectTop(
-      users,
+      developersWithStars,
       user => user.contributions?.longestStreak ?? Number.NaN
     ),
-
-    'current-streak': selectTop(
-      users,
-      user => user.contributions?.currentStreak ?? Number.NaN
-    ),
-
-    // Individual repositories, not developer-level star totals.
-    stars: selectTop(
-      repositories,
-      repo => repo.stargazers_count
-    ),
-
+    stars: selectTop(developersWithStars, user => user.totalRepositoryStars),
     'annual-contributions': selectTop(
-      users,
+      developersWithStars,
       user => user.contributions?.annualContributions ?? Number.NaN
     ),
-
-    followers: selectTop(users, user => user.followers),
-
-    'public-repositories': selectTop(
-      users,
-      user => user.public_repos
-    ),
-
-    overall: selectTop(overall, user => user.overallScore),
-
-    rising: baseline
-      ? selectTop(rising, user => user.growthScore)
-      : [],
-
-    risingBaseline: baseline,
+    followers: selectTop(developersWithStars, user => user.followers),
+    'public-repositories': selectTop(developersWithStars, user => user.public_repos),
   };
 }
 
@@ -651,29 +522,6 @@ function formatDeveloper(user) {
   return `[${safeLabel}](https://github.com/${encodeURIComponent(user.login)})`;
 }
 
-function formatRepository(repo) {
-  const owner = repo.owner?.login ?? 'unknown';
-  const name = repo.name ?? 'unknown';
-
-  const label = `${owner}/${name}`
-    .replaceAll('[', '\\[')
-    .replaceAll(']', '\\]')
-    .replaceAll('|', '\\|');
-
-  const url = `https://github.com/${[owner, name].map(encodeURIComponent).join('/')
-    }`;
-
-  return `[${label}](${url})`;
-}
-
-function formatRepositoryOwner(repo) {
-  const owner = repo.owner?.login ?? 'unknown';
-
-  return `[@${owner}](
-    https://github.com/${encodeURIComponent(owner)}
-  )`.replace(/\s+/g, '');
-}
-
 function makeTable(headers, rows, emptyMessage) {
   const header = `| ${headers.join(' | ')} |\n| ${headers.map((_, index) => index === 0 ? '---:' : '---').join(' | ')} |`;
   const body = rows.length
@@ -693,34 +541,14 @@ function renderCategoryTables(leaderboards) {
       ]),
       empty: 'No contribution calendars available',
     },
-    'current-streak': {
-      headers: ['Rank', 'Developer', 'Current streak', 'Last contribution'],
-      rows: leaderboards['current-streak'].map((user) => [
-        formatDeveloper(user),
-        `${formatNumber(user.contributions.currentStreak)} days`,
-        user.contributions.lastContributionDate ?? 'None observed',
-      ]),
-      empty: 'No contribution calendars available',
-    },
     stars: {
-      headers: [
-        'Rank',
-        'Repository',
-        'Owner',
-        'Stars',
-        'Language',
-        'Forks',
-      ],
-
-      rows: leaderboards.stars.map(repo => [
-        formatRepository(repo),
-        formatRepositoryOwner(repo),
-        formatNumber(repo.stargazers_count),
-        repo.language ?? '—',
-        formatNumber(repo.forks_count ?? 0),
+      headers: ['Rank', 'Developer', 'Stars across public repositories', 'Profile'],
+      rows: leaderboards.stars.map(user => [
+        formatDeveloper(user),
+        formatNumber(user.totalRepositoryStars),
+        'Public profile',
       ]),
-
-      empty: 'No public repositories available',
+      empty: 'No public profiles available',
     },
     'annual-contributions': {
       headers: ['Rank', 'Developer', 'Contributions this year', 'Year'],
@@ -748,28 +576,6 @@ function renderCategoryTables(leaderboards) {
         'Public profile',
       ]),
       empty: 'No public profiles available',
-    },
-    overall: {
-      headers: ['Rank', 'Developer', 'Overall score / 100', 'Profile'],
-      rows: leaderboards.overall.map((user) => [
-        formatDeveloper(user),
-        user.overallScore.toFixed(1),
-        'Public profile',
-      ]),
-      empty: 'No complete score data available',
-    },
-    rising: {
-      headers: [
-        'Rank',
-        'Developer',
-        'Contribution growth',
-      ],
-
-      rows: leaderboards.rising.map(user => [
-        formatDeveloper(user),
-        `+${formatNumber(user.contributionGrowth)}`,
-      ]),
-      empty: 'Requires a comparable snapshot from about 30 days earlier',
     },
   };
 
@@ -800,7 +606,7 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       '| Status | Value |',
       '|---|---|',
       `| Last successful update | ${date} UTC |`,
-      `| Indexed repositories | ${formatNumber(repositories.length)} |`,
+      `| Indexed public repositories | ${formatNumber(repositories.length)} |`,
       `| Indexed developers | ${formatNumber(users.length)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
       '| Ranking timezone | UTC |',
@@ -811,31 +617,6 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
     result = replaceMarkerRegion(result, key, table);
   }
   return result;
-}
-
-async function readHistory(filename) {
-  try {
-    const contents = await readFile(filename, 'utf8');
-    const history = JSON.parse(contents);
-    if (!Array.isArray(history.snapshots)) throw new Error('History file is missing its snapshots array.');
-    return history;
-  } catch (error) {
-    if (error.code === 'ENOENT') return { snapshots: [] };
-    throw error;
-  }
-}
-
-function createSnapshot(users, at) {
-  return {
-    at: at.toISOString(),
-    users: users
-      .filter(user => user.contributions)
-      .map(user => ({
-        login: user.login,
-        annualContributions:
-          user.contributions.annualContributions,
-      })),
-  };
 }
 
 async function writeAtomically(filename, contents) {
@@ -849,25 +630,17 @@ export async function updateLeaderboard({ token = process.env.GITHUB_TOKEN, root
   const today = utcDate(now);
   const { profiles, repositories } = await collectUsers(client);
   const users = await fetchContributionMetrics(client, profiles, today);
-  const historyPath = path.join(root, 'data', 'leaderboard-history.json');
   const readmePath = path.join(root, 'README.md');
-  const history = await readHistory(historyPath);
-  const snapshots = [
-    ...history.snapshots,
-    createSnapshot(users, now),
-  ].filter((snapshot) => now.getTime() - new Date(snapshot.at).getTime() <= HISTORY_DAYS * DAY_MS);
-  const leaderboards = getLeaderboards(users, repositories, history.snapshots, now);
+  const leaderboards = getLeaderboards(users, repositories);
   const readme = await readFile(readmePath, 'utf8');
   const updatedReadme = renderReadme(readme, users, repositories, leaderboards, now);
 
-  await mkdir(path.dirname(historyPath), { recursive: true });
-  await writeAtomically(historyPath, `${JSON.stringify({ snapshots }, null, 2)}\n`);
   await writeAtomically(readmePath, updatedReadme);
 
   console.log(
     `Updated ${users.length} indexed developers; ` +
-    `${client.restRequests} REST and ${client.graphqlRequests} GraphQL requests. ` +
-    `Rising baseline: ${leaderboards.risingBaseline?.at ?? 'not available yet'}.`,
+    `${repositories.length} indexed public repositories; ` +
+    `${client.restRequests} REST and ${client.graphqlRequests} GraphQL requests.`,
   );
 }
 
