@@ -220,6 +220,8 @@ Open-source contributions are welcome!
 - Improve documentation and accessibility.
 
 Please open an issue before proposing changes to the ranking methodology.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and pull request
+guidelines. Please follow our [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## 🔐 Security & Privacy
 
