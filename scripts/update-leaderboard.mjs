@@ -245,9 +245,9 @@ function dateRange(start, end) {
   return dates;
 }
 
-function dateFiveYearsAgo(today) {
+function dateOneYearAgo(today) {
   const date = new Date(`${today}T00:00:00.000Z`);
-  date.setUTCFullYear(date.getUTCFullYear() - 5);
+  date.setUTCFullYear(date.getUTCFullYear() - 1);
   return utcDate(date);
 }
 
@@ -304,8 +304,8 @@ export function calculateContributionMetrics(days, createdAt, today) {
   }
 
   const yearStart = `${today.slice(0, 4)}-01-01`;
-  const recentActivityStart = dateFiveYearsAgo(today);
-  const contributionsLastFiveYears = expectedDates
+  const recentActivityStart = dateOneYearAgo(today);
+  const contributionsLastYear = expectedDates
     .filter((date) => date >= recentActivityStart)
     .reduce((sum, date) => sum + days.get(date), 0);
   const annualContributions = expectedDates
@@ -314,7 +314,7 @@ export function calculateContributionMetrics(days, createdAt, today) {
 
   return {
     annualContributions,
-    contributionsLastFiveYears,
+    contributionsLastYear,
     longestStreak,
     coverageFrom: start,
     year: Number(today.slice(0, 4)),
@@ -541,7 +541,7 @@ export function selectTop(users, metric, limit = 10) {
 
 export function getLeaderboards(users, repositories) {
   const activeUsers = users.filter(
-    user => user.contributions?.contributionsLastFiveYears > 0,
+    user => user.contributions?.contributionsLastYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositories = repositories.filter(
@@ -676,7 +676,7 @@ export function replaceMarkerRegion(readme, key, content) {
 function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
   const date = updatedAt.toISOString().replace('T', ' ').slice(0, 16);
   const activeUsers = users.filter(
-    user => user.contributions.contributionsLastFiveYears > 0,
+    user => user.contributions.contributionsLastYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositories = repositories.filter(
@@ -693,7 +693,7 @@ function renderReadme(readme, users, repositories, leaderboards, updatedAt) {
       `| Active developers | ${formatNumber(activeUsers.length)} |`,
       `| Active developers with complete repository-star coverage | ${formatNumber(activeUsers.filter(user => user.repositoryStarsComplete).length)} |`,
       `| Candidate discovery | Top ${PER_SEARCH} by followers + top ${PER_SEARCH} by public repositories |`,
-      `| Activity requirement | At least one contribution since ${dateFiveYearsAgo(utcDate(updatedAt))} UTC |`,
+      `| Activity requirement | At least one contribution since ${dateOneYearAgo(utcDate(updatedAt))} UTC |`,
       '| Ranking timezone | UTC |',
     ].join('\n'),
   );
@@ -723,7 +723,7 @@ export async function updateLeaderboard({ token = process.env.GITHUB_TOKEN, root
   await writeAtomically(readmePath, updatedReadme);
 
   const activeUsers = users.filter(
-    user => user.contributions.contributionsLastFiveYears > 0,
+    user => user.contributions.contributionsLastYear > 0,
   );
   const activeLogins = new Set(activeUsers.map(user => user.login.toLowerCase()));
   const activeRepositoryCount = repositories.filter(
