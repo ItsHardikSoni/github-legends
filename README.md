@@ -191,6 +191,4 @@ Please open an issue before proposing changes to the ranking methodology.
 
 **Made with ❤️ by the open-source community.**
 
-[Back to top ↑](#global-leaderboard)
-
 </div>
