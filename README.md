@@ -30,13 +30,13 @@
 <!-- GITHUB-LEADERBOARD:STATUS:START -->
 | Status | Value |
 |---|---|
-| Calendar year | Updated on next successful run |
-| Calendar year range | January 1 – December 31 of the current UTC year |
-| Data updated through | Pending next successful run |
-| Last successful update | Pending next successful run |
-| Indexed active public repositories | Pending next successful run |
-| Active developers | Pending next successful run |
-| Active developers with complete repository-star coverage | Pending next successful run |
+| Calendar year | 2026 |
+| Calendar year range | January 1, 2026 – December 31, 2026 |
+| Data updated through | December 5, 2026 (UTC) |
+| Last successful update | 2026-12-05 14:55 UTC |
+| Indexed active public repositories | 159 |
+| Active developers | 5 |
+| Active developers with complete repository-star coverage | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -59,7 +59,11 @@ Ranks developers by their longest consecutive-day contribution streak from Janua
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Developer | Longest streak this year | Data coverage |
 | ---: | --- | --- | --- |
-| — | Awaiting current calendar-year refresh | — | — |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 2026-01-01 through 2026-12-05 |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 2026-05-21 through 2026-12-05 |
+| 3 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 2026-01-01 through 2026-12-05 |
+| 4 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1 days | 2026-01-01 through 2026-12-05 |
+| 5 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 1 days | 2026-01-01 through 2026-12-05 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -69,7 +73,9 @@ Ranks developers by the total stars on all of their public repositories. A devel
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Developer | Stars across public repositories | Profile |
 | ---: | --- | --- | --- |
-| — | Awaiting current calendar-year refresh | — | — |
+| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 14,164 | Public profile |
+| 2 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 1,072 | Public profile |
+| 3 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 239 | Public profile |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 Contribution Legend
@@ -78,8 +84,12 @@ Ranks developers by their total GitHub contributions from January 1 through the 
 
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Developer | Contributions this year | Year |
-| ---: | --- | ---: | ---: |
-| — | Awaiting current calendar-year refresh | — | — |
+| ---: | --- | --- | --- |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 2026 |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 2026 |
+| 3 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 2026 |
+| 4 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 6 | 2026 |
+| 5 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 5 | 2026 |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -89,7 +99,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| — | Awaiting current calendar-year refresh | — | — |
+| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
+| 2 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 951 | Public profile |
+| 3 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 880 | Public profile |
+| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -99,7 +113,11 @@ Ranks developers by the number of public repositories they own.
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Public repositories | Profile |
 | ---: | --- | --- | --- |
-| — | Awaiting current calendar-year refresh | — | — |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 8,832 | Public profile |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8,110 | Public profile |
+| 3 | [Pratham (@PrathamKumar14)](https://github.com/PrathamKumar14) | 69 | Public profile |
+| 4 | [Sana (@Sana-Rasheed)](https://github.com/Sana-Rasheed) | 52 | Public profile |
+| 5 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 38 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
