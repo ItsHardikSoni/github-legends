@@ -94,15 +94,31 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
           name: 'Sample Developer',
           created_at: '2025-01-01T00:00:00Z',
           followers: 123,
-          public_repos: 1,
+          public_repos: 2,
         });
       }
 
       if (url.pathname === '/users/sample-dev/repos') {
-        return Response.json([{
-          owner: { login: 'sample-dev' },
-          stargazers_count: 42,
-        }]);
+        return Response.json([
+          {
+            owner: { login: 'sample-dev' },
+            name: 'sample-repo',
+            full_name: 'sample-dev/sample-repo',
+            html_url: 'https://github.com/sample-dev/sample-repo',
+            stargazers_count: 42,
+            forks_count: 3,
+            language: 'JavaScript',
+          },
+          {
+            owner: { login: 'sample-dev' },
+            name: 'top-repo',
+            full_name: 'sample-dev/top-repo',
+            html_url: 'https://github.com/sample-dev/top-repo',
+            stargazers_count: 97,
+            forks_count: 10,
+            language: 'TypeScript',
+          },
+        ]);
       }
 
       if (url.pathname === '/graphql') {
@@ -140,11 +156,46 @@ test('fetches API data and renders the first leaderboard snapshot', async () => 
     const updatedReadme = await readFile(path.join(root, 'README.md'), 'utf8');
     const history = JSON.parse(await readFile(path.join(root, 'data/leaderboard-history.json'), 'utf8'));
 
-    assert.match(updatedReadme, /Last successful update \| 2026-04-15 12:00 UTC/);
-    assert.match(updatedReadme, /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 days \| 2025-01-01 to current \|/);
-    assert.match(updatedReadme, /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 42 \| 1 \|/);
+
+    assert.match(
+      updatedReadme,
+      /Last successful update \| 2026-04-15 12:00 UTC/
+    );
+
+    assert.match(
+      updatedReadme,
+      /\| 1 \| \[Sample Developer \(@sample-dev\)\]\(https:\/\/github.com\/sample-dev\) \| 2 days \| 2025-01-01 to current \|/
+    );
+
+    const starsSection = updatedReadme.match(
+      /<!-- GITHUB-LEADERBOARD:stars:START -->([\s\S]*?)<!-- GITHUB-LEADERBOARD:stars:END -->/
+    );
+
+    assert.ok(starsSection, 'Starred repositories section should exist');
+
+    assert.match(
+      starsSection[1],
+      /\| 1 \| \[sample-dev\/top-repo\]\(https:\/\/github.com\/sample-dev\/top-repo\) \| \[@sample-dev\]\(https:\/\/github.com\/sample-dev\) \| 97 \| TypeScript \| 10 \|/
+    );
+
+    assert.match(
+      starsSection[1],
+      /\| 2 \| \[sample-dev\/sample-repo\]\(https:\/\/github.com\/sample-dev\/sample-repo\) \| \[@sample-dev\]\(https:\/\/github.com\/sample-dev\) \| 42 \| JavaScript \| 3 \|/
+    );
+
+    assert.doesNotMatch(updatedReadme, /Total stars/);
+
+    assert.equal(
+      'totalStars' in history.snapshots[0].users[0],
+      false
+    );
+
     assert.equal(history.snapshots.length, 1);
-    assert.equal(requests.filter(({ url }) => url.pathname === '/graphql').length, 2);
+
+    assert.equal(
+      requests.filter(({ url }) => url.pathname === '/graphql').length,
+      2
+    );
   } finally {
     globalThis.fetch = originalFetch;
     await rm(root, { recursive: true, force: true });
