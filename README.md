@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 6, 2026 (UTC) |
-| Last successful update | 2026-12-06 17:04 UTC |
-| Indexed active public repositories | 576 |
-| Active developers | 5 |
-| Active developers with star-history data | 4 |
+| Last successful update | 2026-12-06 23:19 UTC |
+| Indexed active public repositories | 610 |
+| Active developers | 9 |
+| Active developers with star-history data | 7 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,15 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 13 days | 602 |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
-| 3 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 1 day | 19 |
-| 4 | [DMQ (@DMQ)](https://github.com/DMQ) | 1 day | 6 |
-| 5 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 1 day | 12 |
+| 1 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 94 days | 20,523 |
+| 2 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 33 days | 4,477 |
+| 3 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 12 days | 272 |
+| 4 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 11 days | 287 |
+| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 6 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 4 days | 61 |
+| 7 | [@icepy](https://github.com/icepy) | 2 days | 67 |
+| 8 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 2 days | 5 |
+| 9 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +79,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [DMQ/mvvm](https://github.com/DMQ/mvvm) | [DMQ (@DMQ)](https://github.com/DMQ) | 24 | [View Repository](https://github.com/DMQ/mvvm) |
-| 2 | [maxdenaro/astro-maxgraph](https://github.com/maxdenaro/astro-maxgraph) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 8 | [View Repository](https://github.com/maxdenaro/astro-maxgraph) |
-| 3 | [maxdenaro/maxgraph-youtube-source](https://github.com/maxdenaro/maxgraph-youtube-source) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 6 | [View Repository](https://github.com/maxdenaro/maxgraph-youtube-source) |
-| 4 | [maxdenaro/gulp-maxgraph](https://github.com/maxdenaro/gulp-maxgraph) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 5 | [View Repository](https://github.com/maxdenaro/gulp-maxgraph) |
-| 5 | [AzharRivaldi/AlQuran-Android](https://github.com/AzharRivaldi/AlQuran-Android) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 4 | [View Repository](https://github.com/AzharRivaldi/AlQuran-Android) |
-| 6 | [AzharRivaldi/absensi-face-detection-flutter](https://github.com/AzharRivaldi/absensi-face-detection-flutter) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/absensi-face-detection-flutter) |
-| 7 | [AzharRivaldi/Bank-Sampah](https://github.com/AzharRivaldi/Bank-Sampah) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Bank-Sampah) |
-| 8 | [AzharRivaldi/Laundry-App](https://github.com/AzharRivaldi/Laundry-App) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Laundry-App) |
-| 9 | [maxdenaro/graph-modal](https://github.com/maxdenaro/graph-modal) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 3 | [View Repository](https://github.com/maxdenaro/graph-modal) |
-| 10 | [AzharRivaldi/Pemesanan-Tiket](https://github.com/AzharRivaldi/Pemesanan-Tiket) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/Pemesanan-Tiket) |
+| 1 | [nuysoft/Mock](https://github.com/nuysoft/Mock) | [nuysoft (@nuysoft)](https://github.com/nuysoft) | 87 | [View Repository](https://github.com/nuysoft/Mock) |
+| 2 | [AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits](https://github.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits) | [AlexisAhmed (@AlexisAhmed)](https://github.com/AlexisAhmed) | 85 | [View Repository](https://github.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits) |
+| 3 | [kjk/edna](https://github.com/kjk/edna) | [kjk (@kjk)](https://github.com/kjk) | 68 | [View Repository](https://github.com/kjk/edna) |
+| 4 | [JsonChao/Awesome-Android-Interview](https://github.com/JsonChao/Awesome-Android-Interview) | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 57 | [View Repository](https://github.com/JsonChao/Awesome-Android-Interview) |
+| 5 | [AlexisAhmed/BugBountyToolkit](https://github.com/AlexisAhmed/BugBountyToolkit) | [AlexisAhmed (@AlexisAhmed)](https://github.com/AlexisAhmed) | 54 | [View Repository](https://github.com/AlexisAhmed/BugBountyToolkit) |
+| 6 | [JsonChao/Awesome-Android-Notebook](https://github.com/JsonChao/Awesome-Android-Notebook) | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 34 | [View Repository](https://github.com/JsonChao/Awesome-Android-Notebook) |
+| 7 | [kjk/gpui-kit-cpp](https://github.com/kjk/gpui-kit-cpp) | [kjk (@kjk)](https://github.com/kjk) | 26 | [View Repository](https://github.com/kjk/gpui-kit-cpp) |
+| 8 | [JsonChao/Awesome-Android-Performance](https://github.com/JsonChao/Awesome-Android-Performance) | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 22 | [View Repository](https://github.com/JsonChao/Awesome-Android-Performance) |
+| 9 | [jaceklaskowski/learn-databricks](https://github.com/jaceklaskowski/learn-databricks) | [jaceklaskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 16 | [View Repository](https://github.com/jaceklaskowski/learn-databricks) |
+| 10 | [icepy/Awsome-Apple-Develop-Guide](https://github.com/icepy/Awsome-Apple-Develop-Guide) | [icepy (@icepy)](https://github.com/icepy) | 10 | [View Repository](https://github.com/icepy/Awsome-Apple-Develop-Guide) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +98,15 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
-| 2 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 602 | 13 days |
-| 3 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 19 | 1 day |
-| 4 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 12 | 1 day |
-| 5 | [DMQ (@DMQ)](https://github.com/DMQ) | 6 | 1 day |
+| 1 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 20,523 | 94 days |
+| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 3 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 4,477 | 33 days |
+| 4 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 287 | 11 days |
+| 5 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 272 | 12 days |
+| 6 | [@icepy](https://github.com/icepy) | 67 | 2 days |
+| 7 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 61 | 4 days |
+| 8 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 5 | 2 days |
+| 9 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +116,15 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 931 | Public profile |
-| 2 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 837 | Public profile |
-| 3 | [DMQ (@DMQ)](https://github.com/DMQ) | 721 | Public profile |
-| 4 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 660 | Public profile |
-| 5 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
+| 1 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 2,339 | Public profile |
+| 2 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 2,318 | Public profile |
+| 3 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 2,229 | Public profile |
+| 4 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 1,869 | Public profile |
+| 5 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 1,510 | Public profile |
+| 6 | [@icepy](https://github.com/icepy) | 1,453 | Public profile |
+| 7 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 1,352 | Public profile |
+| 8 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 53 | Public profile |
+| 9 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +134,15 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 4 | Public profile |
-| 2 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 3 | Public profile |
-| 3 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | Public profile |
-| 4 | [DMQ (@DMQ)](https://github.com/DMQ) | 2 | Public profile |
-| 5 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
+| 1 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 14 | Public profile |
+| 2 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 10 | Public profile |
+| 3 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 9 | Public profile |
+| 4 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 1 | Public profile |
+| 5 | [@icepy](https://github.com/icepy) | 1 | Public profile |
+| 6 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 1 | Public profile |
+| 7 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 1 | Public profile |
+| 8 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 0 | Public profile |
+| 9 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
