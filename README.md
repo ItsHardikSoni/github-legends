@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 18:43 UTC |
-| Indexed active public repositories | 264 |
-| Active developers | 10 |
+| Last successful update | 2026-12-05 23:59 UTC |
+| Indexed active public repositories | 687 |
+| Active developers | 8 |
 | Active developers with star-history data | 7 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,16 +61,14 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 2 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 11 days | 316 |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 4 | [村长 (@57code)](https://github.com/57code) | 4 days | 64 |
-| 5 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 4 days | 10,497 |
-| 6 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 4 days | 90 |
-| 7 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 2 days | 14 |
-| 8 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 1 day | 50 |
-| 9 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1 day | 1 |
-| 10 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 1 day | 3 |
+| 1 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 325 days | 664 |
+| 2 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 36 days | 3,296 |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 4 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 12 days | 1,560 |
+| 5 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 5 days | 75 |
+| 6 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 2 days | 103 |
+| 7 | [砖家 (@brickspert)](https://github.com/brickspert) | 1 day | 11 |
+| 8 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 1 day | 8 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -80,16 +78,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [zhisheng17/flink-learning](https://github.com/zhisheng17/flink-learning) | [zhisheng17 (@zhisheng17)](https://github.com/zhisheng17) | 258 | [View Repository](https://github.com/zhisheng17/flink-learning) |
-| 2 | [JeffSackmann/tennis_MatchChartingProject](https://github.com/JeffSackmann/tennis_MatchChartingProject) | [JeffSackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 163 | [View Repository](https://github.com/JeffSackmann/tennis_MatchChartingProject) |
-| 3 | [gzc/CLRS](https://github.com/gzc/CLRS) | [gzc (@gzc)](https://github.com/gzc) | 88 | [View Repository](https://github.com/gzc/CLRS) |
-| 4 | [crownpku/Awesome-Chinese-NLP](https://github.com/crownpku/Awesome-Chinese-NLP) | [crownpku (@crownpku)](https://github.com/crownpku) | 81 | [View Repository](https://github.com/crownpku/Awesome-Chinese-NLP) |
-| 5 | [57code/vue-interview](https://github.com/57code/vue-interview) | [57code (@57code)](https://github.com/57code) | 26 | [View Repository](https://github.com/57code/vue-interview) |
-| 6 | [coolnameismy/BabyBluetooth](https://github.com/coolnameismy/BabyBluetooth) | [coolnameismy (@coolnameismy)](https://github.com/coolnameismy) | 19 | [View Repository](https://github.com/coolnameismy/BabyBluetooth) |
-| 7 | [zahariev-webbersof/Common-Fundamentals-05-2026](https://github.com/zahariev-webbersof/Common-Fundamentals-05-2026) | [zahariev-webbersof (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 19 | [View Repository](https://github.com/zahariev-webbersof/Common-Fundamentals-05-2026) |
-| 8 | [zahariev-webbersof/python-mini-projects](https://github.com/zahariev-webbersof/python-mini-projects) | [zahariev-webbersof (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 18 | [View Repository](https://github.com/zahariev-webbersof/python-mini-projects) |
-| 9 | [zhisheng17/blog](https://github.com/zhisheng17/blog) | [zhisheng17 (@zhisheng17)](https://github.com/zhisheng17) | 16 | [View Repository](https://github.com/zhisheng17/blog) |
-| 10 | [crownpku/Information-Extraction-Chinese](https://github.com/crownpku/Information-Extraction-Chinese) | [crownpku (@crownpku)](https://github.com/crownpku) | 15 | [View Repository](https://github.com/crownpku/Information-Extraction-Chinese) |
+| 1 | [techiesms/SecureKey](https://github.com/techiesms/SecureKey) | [techiesms (@techiesms)](https://github.com/techiesms) | 67 | [View Repository](https://github.com/techiesms/SecureKey) |
+| 2 | [soumyadip007/Java-JavaFx-Swing-Projects-Desktop-Application-GUI-Software](https://github.com/soumyadip007/Java-JavaFx-Swing-Projects-Desktop-Application-GUI-Software) | [soumyadip007 (@soumyadip007)](https://github.com/soumyadip007) | 32 | [View Repository](https://github.com/soumyadip007/Java-JavaFx-Swing-Projects-Desktop-Application-GUI-Software) |
+| 3 | [techiesms/XIAOZHI-AI-Voice-Assistant](https://github.com/techiesms/XIAOZHI-AI-Voice-Assistant) | [techiesms (@techiesms)](https://github.com/techiesms) | 26 | [View Repository](https://github.com/techiesms/XIAOZHI-AI-Voice-Assistant) |
+| 4 | [techiesms/Realtime-Tracker-with-Circuit-Digest-Cloud](https://github.com/techiesms/Realtime-Tracker-with-Circuit-Digest-Cloud) | [techiesms (@techiesms)](https://github.com/techiesms) | 23 | [View Repository](https://github.com/techiesms/Realtime-Tracker-with-Circuit-Digest-Cloud) |
+| 5 | [techiesms/ESP32-Groq-Speech-to-Text](https://github.com/techiesms/ESP32-Groq-Speech-to-Text) | [techiesms (@techiesms)](https://github.com/techiesms) | 20 | [View Repository](https://github.com/techiesms/ESP32-Groq-Speech-to-Text) |
+| 6 | [techiesms/AI-Pin-](https://github.com/techiesms/AI-Pin-) | [techiesms (@techiesms)](https://github.com/techiesms) | 19 | [View Repository](https://github.com/techiesms/AI-Pin-) |
+| 7 | [techiesms/sleeplamp-mmwave-sleep-tracker](https://github.com/techiesms/sleeplamp-mmwave-sleep-tracker) | [techiesms (@techiesms)](https://github.com/techiesms) | 18 | [View Repository](https://github.com/techiesms/sleeplamp-mmwave-sleep-tracker) |
+| 8 | [brickspert/blog](https://github.com/brickspert/blog) | [brickspert (@brickspert)](https://github.com/brickspert) | 17 | [View Repository](https://github.com/brickspert/blog) |
+| 9 | [techiesms/MeetingRecorder](https://github.com/techiesms/MeetingRecorder) | [techiesms (@techiesms)](https://github.com/techiesms) | 15 | [View Repository](https://github.com/techiesms/MeetingRecorder) |
+| 10 | [techiesms/AI-Payment-Sound-Box-](https://github.com/techiesms/AI-Payment-Sound-Box-) | [techiesms (@techiesms)](https://github.com/techiesms) | 14 | [View Repository](https://github.com/techiesms/AI-Payment-Sound-Box-) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -100,15 +98,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,497 | 4 days |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 4 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 316 | 11 days |
-| 5 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 90 | 4 days |
-| 6 | [村长 (@57code)](https://github.com/57code) | 64 | 4 days |
-| 7 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 50 | 1 day |
-| 8 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 14 | 2 days |
-| 9 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 3 | 1 day |
-| 10 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1 | 1 day |
+| 2 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 3,296 | 36 days |
+| 3 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 1,560 | 12 days |
+| 4 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 664 | 325 days |
+| 5 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 103 | 2 days |
+| 6 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 75 | 5 days |
+| 7 | [砖家 (@brickspert)](https://github.com/brickspert) | 11 | 1 day |
+| 8 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 8 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -118,16 +114,14 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 1,472 | Public profile |
-| 2 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1,459 | Public profile |
-| 3 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 1,412 | Public profile |
-| 4 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 1,405 | Public profile |
-| 5 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 1,262 | Public profile |
-| 6 | [村长 (@57code)](https://github.com/57code) | 1,256 | Public profile |
-| 7 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 1,172 | Public profile |
-| 8 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 3 | Public profile |
-| 9 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 10 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [砖家 (@brickspert)](https://github.com/brickspert) | 1,887 | Public profile |
+| 2 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 1,601 | Public profile |
+| 3 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 1,597 | Public profile |
+| 4 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 1,443 | Public profile |
+| 5 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 1,261 | Public profile |
+| 6 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 1,241 | Public profile |
+| 7 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 1,236 | Public profile |
+| 8 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -137,16 +131,14 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Guan Wang (@crownpku)](https://github.com/crownpku) | 5 | Public profile |
-| 2 | [Mario Zahariev (@zahariev-webbersof)](https://github.com/zahariev-webbersof) | 3 | Public profile |
-| 3 | [刘彦玮 (@coolnameismy)](https://github.com/coolnameismy) | 1 | Public profile |
-| 4 | [Zhenchao Gan (@gzc)](https://github.com/gzc) | 1 | Public profile |
-| 5 | [zhisheng (@zhisheng17)](https://github.com/zhisheng17) | 1 | Public profile |
-| 6 | [村长 (@57code)](https://github.com/57code) | 0 | Public profile |
-| 7 | [Jeff Sackmann (@JeffSackmann)](https://github.com/JeffSackmann) | 0 | Public profile |
-| 8 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 9 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
-| 10 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 0 | Public profile |
+| 1 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 21 | Public profile |
+| 2 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 10 | Public profile |
+| 3 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 9 | Public profile |
+| 4 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 1 | Public profile |
+| 5 | [砖家 (@brickspert)](https://github.com/brickspert) | 0 | Public profile |
+| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 7 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 0 | Public profile |
+| 8 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
