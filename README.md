@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 5, 2026 (UTC) |
-| Last successful update | 2026-12-05 23:59 UTC |
-| Indexed active public repositories | 687 |
-| Active developers | 8 |
-| Active developers with star-history data | 7 |
+| Data updated through | December 6, 2026 (UTC) |
+| Last successful update | 2026-12-06 17:04 UTC |
+| Indexed active public repositories | 576 |
+| Active developers | 5 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,14 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 325 days | 664 |
-| 2 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 36 days | 3,296 |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 4 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 12 days | 1,560 |
-| 5 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 5 days | 75 |
-| 6 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 2 days | 103 |
-| 7 | [砖家 (@brickspert)](https://github.com/brickspert) | 1 day | 11 |
-| 8 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 1 day | 8 |
+| 1 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 13 days | 602 |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
+| 3 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 1 day | 19 |
+| 4 | [DMQ (@DMQ)](https://github.com/DMQ) | 1 day | 6 |
+| 5 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 1 day | 12 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [techiesms/SecureKey](https://github.com/techiesms/SecureKey) | [techiesms (@techiesms)](https://github.com/techiesms) | 67 | [View Repository](https://github.com/techiesms/SecureKey) |
-| 2 | [soumyadip007/Java-JavaFx-Swing-Projects-Desktop-Application-GUI-Software](https://github.com/soumyadip007/Java-JavaFx-Swing-Projects-Desktop-Application-GUI-Software) | [soumyadip007 (@soumyadip007)](https://github.com/soumyadip007) | 32 | [View Repository](https://github.com/soumyadip007/Java-JavaFx-Swing-Projects-Desktop-Application-GUI-Software) |
-| 3 | [techiesms/XIAOZHI-AI-Voice-Assistant](https://github.com/techiesms/XIAOZHI-AI-Voice-Assistant) | [techiesms (@techiesms)](https://github.com/techiesms) | 26 | [View Repository](https://github.com/techiesms/XIAOZHI-AI-Voice-Assistant) |
-| 4 | [techiesms/Realtime-Tracker-with-Circuit-Digest-Cloud](https://github.com/techiesms/Realtime-Tracker-with-Circuit-Digest-Cloud) | [techiesms (@techiesms)](https://github.com/techiesms) | 23 | [View Repository](https://github.com/techiesms/Realtime-Tracker-with-Circuit-Digest-Cloud) |
-| 5 | [techiesms/ESP32-Groq-Speech-to-Text](https://github.com/techiesms/ESP32-Groq-Speech-to-Text) | [techiesms (@techiesms)](https://github.com/techiesms) | 20 | [View Repository](https://github.com/techiesms/ESP32-Groq-Speech-to-Text) |
-| 6 | [techiesms/AI-Pin-](https://github.com/techiesms/AI-Pin-) | [techiesms (@techiesms)](https://github.com/techiesms) | 19 | [View Repository](https://github.com/techiesms/AI-Pin-) |
-| 7 | [techiesms/sleeplamp-mmwave-sleep-tracker](https://github.com/techiesms/sleeplamp-mmwave-sleep-tracker) | [techiesms (@techiesms)](https://github.com/techiesms) | 18 | [View Repository](https://github.com/techiesms/sleeplamp-mmwave-sleep-tracker) |
-| 8 | [brickspert/blog](https://github.com/brickspert/blog) | [brickspert (@brickspert)](https://github.com/brickspert) | 17 | [View Repository](https://github.com/brickspert/blog) |
-| 9 | [techiesms/MeetingRecorder](https://github.com/techiesms/MeetingRecorder) | [techiesms (@techiesms)](https://github.com/techiesms) | 15 | [View Repository](https://github.com/techiesms/MeetingRecorder) |
-| 10 | [techiesms/AI-Payment-Sound-Box-](https://github.com/techiesms/AI-Payment-Sound-Box-) | [techiesms (@techiesms)](https://github.com/techiesms) | 14 | [View Repository](https://github.com/techiesms/AI-Payment-Sound-Box-) |
+| 1 | [DMQ/mvvm](https://github.com/DMQ/mvvm) | [DMQ (@DMQ)](https://github.com/DMQ) | 24 | [View Repository](https://github.com/DMQ/mvvm) |
+| 2 | [maxdenaro/astro-maxgraph](https://github.com/maxdenaro/astro-maxgraph) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 8 | [View Repository](https://github.com/maxdenaro/astro-maxgraph) |
+| 3 | [maxdenaro/maxgraph-youtube-source](https://github.com/maxdenaro/maxgraph-youtube-source) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 6 | [View Repository](https://github.com/maxdenaro/maxgraph-youtube-source) |
+| 4 | [maxdenaro/gulp-maxgraph](https://github.com/maxdenaro/gulp-maxgraph) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 5 | [View Repository](https://github.com/maxdenaro/gulp-maxgraph) |
+| 5 | [AzharRivaldi/AlQuran-Android](https://github.com/AzharRivaldi/AlQuran-Android) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 4 | [View Repository](https://github.com/AzharRivaldi/AlQuran-Android) |
+| 6 | [AzharRivaldi/absensi-face-detection-flutter](https://github.com/AzharRivaldi/absensi-face-detection-flutter) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/absensi-face-detection-flutter) |
+| 7 | [AzharRivaldi/Bank-Sampah](https://github.com/AzharRivaldi/Bank-Sampah) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Bank-Sampah) |
+| 8 | [AzharRivaldi/Laundry-App](https://github.com/AzharRivaldi/Laundry-App) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Laundry-App) |
+| 9 | [maxdenaro/graph-modal](https://github.com/maxdenaro/graph-modal) | [maxdenaro (@maxdenaro)](https://github.com/maxdenaro) | 3 | [View Repository](https://github.com/maxdenaro/graph-modal) |
+| 10 | [AzharRivaldi/Pemesanan-Tiket](https://github.com/AzharRivaldi/Pemesanan-Tiket) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/Pemesanan-Tiket) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -97,14 +94,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 3,296 | 36 days |
-| 3 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 1,560 | 12 days |
-| 4 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 664 | 325 days |
-| 5 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 103 | 2 days |
-| 6 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 75 | 5 days |
-| 7 | [砖家 (@brickspert)](https://github.com/brickspert) | 11 | 1 day |
-| 8 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 8 | 1 day |
+| 1 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
+| 2 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 602 | 13 days |
+| 3 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 19 | 1 day |
+| 4 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 12 | 1 day |
+| 5 | [DMQ (@DMQ)](https://github.com/DMQ) | 6 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -114,14 +108,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [砖家 (@brickspert)](https://github.com/brickspert) | 1,887 | Public profile |
-| 2 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 1,601 | Public profile |
-| 3 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 1,597 | Public profile |
-| 4 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 1,443 | Public profile |
-| 5 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 1,261 | Public profile |
-| 6 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 1,241 | Public profile |
-| 7 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 1,236 | Public profile |
-| 8 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 931 | Public profile |
+| 2 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 837 | Public profile |
+| 3 | [DMQ (@DMQ)](https://github.com/DMQ) | 721 | Public profile |
+| 4 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 660 | Public profile |
+| 5 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -131,14 +122,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Sachin Soni (@techiesms)](https://github.com/techiesms) | 21 | Public profile |
-| 2 | [Soumyadip Chowdhury (@soumyadip007)](https://github.com/soumyadip007) | 10 | Public profile |
-| 3 | [Chao (@xiyouMc)](https://github.com/xiyouMc) | 9 | Public profile |
-| 4 | [李威威 (@liweiwei1419)](https://github.com/liweiwei1419) | 1 | Public profile |
-| 5 | [砖家 (@brickspert)](https://github.com/brickspert) | 0 | Public profile |
-| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 7 | [Matias Niemelä (@matsko)](https://github.com/matsko) | 0 | Public profile |
-| 8 | [Max Goodridge (@maxg203)](https://github.com/maxg203) | 0 | Public profile |
+| 1 | [Andrii Danylko (@riko1212)](https://github.com/riko1212) | 4 | Public profile |
+| 2 | [Maksim Vasyanovich (@maxdenaro)](https://github.com/maxdenaro) | 3 | Public profile |
+| 3 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | Public profile |
+| 4 | [DMQ (@DMQ)](https://github.com/DMQ) | 2 | Public profile |
+| 5 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
