@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 6, 2026 (UTC) |
-| Last successful update | 2026-12-06 23:19 UTC |
-| Indexed active public repositories | 610 |
-| Active developers | 9 |
-| Active developers with star-history data | 7 |
+| Data updated through | December 7, 2026 (UTC) |
+| Last successful update | 2026-12-07 07:59 UTC |
+| Indexed active public repositories | 262 |
+| Active developers | 7 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,15 +61,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 94 days | 20,523 |
-| 2 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 33 days | 4,477 |
-| 3 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 12 days | 272 |
-| 4 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 11 days | 287 |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 6 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 4 days | 61 |
-| 7 | [@icepy](https://github.com/icepy) | 2 days | 67 |
-| 8 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 2 days | 5 |
-| 9 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 1 day | 1 |
+| 1 | [Abdulkerim Hamid (@devefy)](https://github.com/devefy) | 19 days | 588 |
+| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 3 | [Adrian Wälchli (@awaelchli)](https://github.com/awaelchli) | 14 days | 547 |
+| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 5 | [夜尽天明 (@biaochenxuying)](https://github.com/biaochenxuying) | 1 day | 1 |
+| 6 | [@misterch0c](https://github.com/misterch0c) | 1 day | 1 |
+| 7 | [xiaojue (@xiaojue)](https://github.com/xiaojue) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -79,16 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [nuysoft/Mock](https://github.com/nuysoft/Mock) | [nuysoft (@nuysoft)](https://github.com/nuysoft) | 87 | [View Repository](https://github.com/nuysoft/Mock) |
-| 2 | [AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits](https://github.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits) | [AlexisAhmed (@AlexisAhmed)](https://github.com/AlexisAhmed) | 85 | [View Repository](https://github.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits) |
-| 3 | [kjk/edna](https://github.com/kjk/edna) | [kjk (@kjk)](https://github.com/kjk) | 68 | [View Repository](https://github.com/kjk/edna) |
-| 4 | [JsonChao/Awesome-Android-Interview](https://github.com/JsonChao/Awesome-Android-Interview) | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 57 | [View Repository](https://github.com/JsonChao/Awesome-Android-Interview) |
-| 5 | [AlexisAhmed/BugBountyToolkit](https://github.com/AlexisAhmed/BugBountyToolkit) | [AlexisAhmed (@AlexisAhmed)](https://github.com/AlexisAhmed) | 54 | [View Repository](https://github.com/AlexisAhmed/BugBountyToolkit) |
-| 6 | [JsonChao/Awesome-Android-Notebook](https://github.com/JsonChao/Awesome-Android-Notebook) | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 34 | [View Repository](https://github.com/JsonChao/Awesome-Android-Notebook) |
-| 7 | [kjk/gpui-kit-cpp](https://github.com/kjk/gpui-kit-cpp) | [kjk (@kjk)](https://github.com/kjk) | 26 | [View Repository](https://github.com/kjk/gpui-kit-cpp) |
-| 8 | [JsonChao/Awesome-Android-Performance](https://github.com/JsonChao/Awesome-Android-Performance) | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 22 | [View Repository](https://github.com/JsonChao/Awesome-Android-Performance) |
-| 9 | [jaceklaskowski/learn-databricks](https://github.com/jaceklaskowski/learn-databricks) | [jaceklaskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 16 | [View Repository](https://github.com/jaceklaskowski/learn-databricks) |
-| 10 | [icepy/Awsome-Apple-Develop-Guide](https://github.com/icepy/Awsome-Apple-Develop-Guide) | [icepy (@icepy)](https://github.com/icepy) | 10 | [View Repository](https://github.com/icepy/Awsome-Apple-Develop-Guide) |
+| 1 | [biaochenxuying/blog](https://github.com/biaochenxuying/blog) | [biaochenxuying (@biaochenxuying)](https://github.com/biaochenxuying) | 56 | [View Repository](https://github.com/biaochenxuying/blog) |
+| 2 | [misterch0c/malSploitBase](https://github.com/misterch0c/malSploitBase) | [misterch0c (@misterch0c)](https://github.com/misterch0c) | 25 | [View Repository](https://github.com/misterch0c/malSploitBase) |
+| 3 | [biaochenxuying/blog-vue-typescript](https://github.com/biaochenxuying/blog-vue-typescript) | [biaochenxuying (@biaochenxuying)](https://github.com/biaochenxuying) | 15 | [View Repository](https://github.com/biaochenxuying/blog-vue-typescript) |
+| 4 | [biaochenxuying/awesome-books](https://github.com/biaochenxuying/awesome-books) | [biaochenxuying (@biaochenxuying)](https://github.com/biaochenxuying) | 10 | [View Repository](https://github.com/biaochenxuying/awesome-books) |
+| 5 | [misterch0c/CrimeBoards](https://github.com/misterch0c/CrimeBoards) | [misterch0c (@misterch0c)](https://github.com/misterch0c) | 10 | [View Repository](https://github.com/misterch0c/CrimeBoards) |
+| 6 | [misterch0c/what_is_this_c2](https://github.com/misterch0c/what_is_this_c2) | [misterch0c (@misterch0c)](https://github.com/misterch0c) | 7 | [View Repository](https://github.com/misterch0c/what_is_this_c2) |
+| 7 | [biaochenxuying/blog-react-admin](https://github.com/biaochenxuying/blog-react-admin) | [biaochenxuying (@biaochenxuying)](https://github.com/biaochenxuying) | 3 | [View Repository](https://github.com/biaochenxuying/blog-react-admin) |
+| 8 | [biaochenxuying/vue-family-mindmap](https://github.com/biaochenxuying/vue-family-mindmap) | [biaochenxuying (@biaochenxuying)](https://github.com/biaochenxuying) | 3 | [View Repository](https://github.com/biaochenxuying/vue-family-mindmap) |
+| 9 | [misterch0c/twitterBFTD](https://github.com/misterch0c/twitterBFTD) | [misterch0c (@misterch0c)](https://github.com/misterch0c) | 3 | [View Repository](https://github.com/misterch0c/twitterBFTD) |
+| 10 | [biaochenxuying/blog-node](https://github.com/biaochenxuying/blog-node) | [biaochenxuying (@biaochenxuying)](https://github.com/biaochenxuying) | 2 | [View Repository](https://github.com/biaochenxuying/blog-node) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -98,15 +96,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 20,523 | 94 days |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 3 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 4,477 | 33 days |
-| 4 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 287 | 11 days |
-| 5 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 272 | 12 days |
-| 6 | [@icepy](https://github.com/icepy) | 67 | 2 days |
-| 7 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 61 | 4 days |
-| 8 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 5 | 2 days |
-| 9 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 3 | [Abdulkerim Hamid (@devefy)](https://github.com/devefy) | 588 | 19 days |
+| 4 | [Adrian Wälchli (@awaelchli)](https://github.com/awaelchli) | 547 | 14 days |
+| 5 | [xiaojue (@xiaojue)](https://github.com/xiaojue) | 2 | 1 day |
+| 6 | [夜尽天明 (@biaochenxuying)](https://github.com/biaochenxuying) | 1 | 1 day |
+| 7 | [@misterch0c](https://github.com/misterch0c) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -116,15 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 2,339 | Public profile |
-| 2 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 2,318 | Public profile |
-| 3 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 2,229 | Public profile |
-| 4 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 1,869 | Public profile |
-| 5 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 1,510 | Public profile |
-| 6 | [@icepy](https://github.com/icepy) | 1,453 | Public profile |
-| 7 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 1,352 | Public profile |
-| 8 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 53 | Public profile |
-| 9 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [夜尽天明 (@biaochenxuying)](https://github.com/biaochenxuying) | 4,290 | Public profile |
+| 2 | [Adrian Wälchli (@awaelchli)](https://github.com/awaelchli) | 2,788 | Public profile |
+| 3 | [@misterch0c](https://github.com/misterch0c) | 2,336 | Public profile |
+| 4 | [xiaojue (@xiaojue)](https://github.com/xiaojue) | 1,836 | Public profile |
+| 5 | [Abdulkerim Hamid (@devefy)](https://github.com/devefy) | 1,521 | Public profile |
+| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 7 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -134,15 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [JsonChao (@JsonChao)](https://github.com/JsonChao) | 14 | Public profile |
-| 2 | [Sébastien Saunier (@ssaunier)](https://github.com/ssaunier) | 10 | Public profile |
-| 3 | [Krzysztof Kowalczyk (@kjk)](https://github.com/kjk) | 9 | Public profile |
-| 4 | [0xLexus (@AlexisAhmed)](https://github.com/AlexisAhmed) | 1 | Public profile |
-| 5 | [@icepy](https://github.com/icepy) | 1 | Public profile |
-| 6 | [Jacek Laskowski (@jaceklaskowski)](https://github.com/jaceklaskowski) | 1 | Public profile |
-| 7 | [高云 墨智 (@nuysoft)](https://github.com/nuysoft) | 1 | Public profile |
-| 8 | [changsongyang (@changsongyang)](https://github.com/changsongyang) | 0 | Public profile |
-| 9 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 1 | [夜尽天明 (@biaochenxuying)](https://github.com/biaochenxuying) | 1 | Public profile |
+| 2 | [Abdulkerim Hamid (@devefy)](https://github.com/devefy) | 1 | Public profile |
+| 3 | [@misterch0c](https://github.com/misterch0c) | 1 | Public profile |
+| 4 | [Adrian Wälchli (@awaelchli)](https://github.com/awaelchli) | 0 | Public profile |
+| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 6 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 7 | [xiaojue (@xiaojue)](https://github.com/xiaojue) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
