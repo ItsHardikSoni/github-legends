@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 8, 2026 (UTC) |
-| Last successful update | 2026-12-08 07:40 UTC |
-| Indexed active public repositories | 992 |
-| Active developers | 10 |
-| Active developers with star-history data | 8 |
+| Last successful update | 2026-12-08 20:22 UTC |
+| Indexed active public repositories | 205 |
+| Active developers | 3 |
+| Active developers with star-history data | 2 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,16 +61,9 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Harminder Virk (@thetutlage)](https://github.com/thetutlage) | 56 days | 5,345 |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,110 |
-| 3 | [Tilen Majerle (@MaJerle)](https://github.com/MaJerle) | 25 days | 1,916 |
-| 4 | [Airen (@airen)](https://github.com/airen) | 23 days | 1,254 |
-| 5 | [Sadee (@codewithsadee)](https://github.com/codewithsadee) | 12 days | 362 |
-| 6 | [Eileen (@eileencodes)](https://github.com/eileencodes) | 12 days | 3,665 |
-| 7 | [Kohsuke Kawaguchi (@kohsuke)](https://github.com/kohsuke) | 7 days | 791 |
-| 8 | [Dr. Ayyüce Kızrak (@ayyucekizrak)](https://github.com/ayyucekizrak) | 2 days | 11 |
-| 9 | [无重力广场 (@zhaopufeng)](https://github.com/zhaopufeng) | 2 days | 101 |
-| 10 | [bang (@bang590)](https://github.com/bang590) | 1 day | 1 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,111 |
+| 2 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 1 day | 19 |
+| 3 | [DMQ (@DMQ)](https://github.com/DMQ) | 1 day | 6 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -80,16 +73,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [codewithsadee/vcard-personal-portfolio](https://github.com/codewithsadee/vcard-personal-portfolio) | [codewithsadee (@codewithsadee)](https://github.com/codewithsadee) | 947 | [View Repository](https://github.com/codewithsadee/vcard-personal-portfolio) |
-| 2 | [MaJerle/lwrb](https://github.com/MaJerle/lwrb) | [MaJerle (@MaJerle)](https://github.com/MaJerle) | 244 | [View Repository](https://github.com/MaJerle/lwrb) |
-| 3 | [MaJerle/stm32-usart-uart-dma-rx-tx](https://github.com/MaJerle/stm32-usart-uart-dma-rx-tx) | [MaJerle (@MaJerle)](https://github.com/MaJerle) | 179 | [View Repository](https://github.com/MaJerle/stm32-usart-uart-dma-rx-tx) |
-| 4 | [codewithsadee/anon-ecommerce-website](https://github.com/codewithsadee/anon-ecommerce-website) | [codewithsadee (@codewithsadee)](https://github.com/codewithsadee) | 168 | [View Repository](https://github.com/codewithsadee/anon-ecommerce-website) |
-| 5 | [MaJerle/stm32f429](https://github.com/MaJerle/stm32f429) | [MaJerle (@MaJerle)](https://github.com/MaJerle) | 134 | [View Repository](https://github.com/MaJerle/stm32f429) |
-| 6 | [MaJerle/c-code-style](https://github.com/MaJerle/c-code-style) | [MaJerle (@MaJerle)](https://github.com/MaJerle) | 124 | [View Repository](https://github.com/MaJerle/c-code-style) |
-| 7 | [codewithsadee/grilli](https://github.com/codewithsadee/grilli) | [codewithsadee (@codewithsadee)](https://github.com/codewithsadee) | 83 | [View Repository](https://github.com/codewithsadee/grilli) |
-| 8 | [MaJerle/lwpkt](https://github.com/MaJerle/lwpkt) | [MaJerle (@MaJerle)](https://github.com/MaJerle) | 65 | [View Repository](https://github.com/MaJerle/lwpkt) |
-| 9 | [MaJerle/stm32-cube-cmake-vscode](https://github.com/MaJerle/stm32-cube-cmake-vscode) | [MaJerle (@MaJerle)](https://github.com/MaJerle) | 56 | [View Repository](https://github.com/MaJerle/stm32-cube-cmake-vscode) |
-| 10 | [codewithsadee/homeverse](https://github.com/codewithsadee/homeverse) | [codewithsadee (@codewithsadee)](https://github.com/codewithsadee) | 52 | [View Repository](https://github.com/codewithsadee/homeverse) |
+| 1 | [DMQ/mvvm](https://github.com/DMQ/mvvm) | [DMQ (@DMQ)](https://github.com/DMQ) | 25 | [View Repository](https://github.com/DMQ/mvvm) |
+| 2 | [AzharRivaldi/AlQuran-Android](https://github.com/AzharRivaldi/AlQuran-Android) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 4 | [View Repository](https://github.com/AzharRivaldi/AlQuran-Android) |
+| 3 | [AzharRivaldi/absensi-face-detection-flutter](https://github.com/AzharRivaldi/absensi-face-detection-flutter) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/absensi-face-detection-flutter) |
+| 4 | [AzharRivaldi/Bank-Sampah](https://github.com/AzharRivaldi/Bank-Sampah) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Bank-Sampah) |
+| 5 | [AzharRivaldi/Laundry-App](https://github.com/AzharRivaldi/Laundry-App) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Laundry-App) |
+| 6 | [DMQ/claude-code](https://github.com/DMQ/claude-code) | [DMQ (@DMQ)](https://github.com/DMQ) | 3 | [View Repository](https://github.com/DMQ/claude-code) |
+| 7 | [AzharRivaldi/blur-listview-flutter](https://github.com/AzharRivaldi/blur-listview-flutter) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/blur-listview-flutter) |
+| 8 | [AzharRivaldi/flutter-captcha-verification](https://github.com/AzharRivaldi/flutter-captcha-verification) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/flutter-captcha-verification) |
+| 9 | [AzharRivaldi/kalender_hijriah](https://github.com/AzharRivaldi/kalender_hijriah) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/kalender_hijriah) |
+| 10 | [AzharRivaldi/Pemesanan-Tiket](https://github.com/AzharRivaldi/Pemesanan-Tiket) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/Pemesanan-Tiket) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -99,16 +92,9 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,110 | 40 days |
-| 2 | [Harminder Virk (@thetutlage)](https://github.com/thetutlage) | 5,345 | 56 days |
-| 3 | [Eileen (@eileencodes)](https://github.com/eileencodes) | 3,665 | 12 days |
-| 4 | [Tilen Majerle (@MaJerle)](https://github.com/MaJerle) | 1,916 | 25 days |
-| 5 | [Airen (@airen)](https://github.com/airen) | 1,254 | 23 days |
-| 6 | [Kohsuke Kawaguchi (@kohsuke)](https://github.com/kohsuke) | 791 | 7 days |
-| 7 | [Sadee (@codewithsadee)](https://github.com/codewithsadee) | 362 | 12 days |
-| 8 | [无重力广场 (@zhaopufeng)](https://github.com/zhaopufeng) | 101 | 2 days |
-| 9 | [Dr. Ayyüce Kızrak (@ayyucekizrak)](https://github.com/ayyucekizrak) | 11 | 2 days |
-| 10 | [bang (@bang590)](https://github.com/bang590) | 1 | 1 day |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,111 | 40 days |
+| 2 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 19 | 1 day |
+| 3 | [DMQ (@DMQ)](https://github.com/DMQ) | 6 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -118,16 +104,9 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Sadee (@codewithsadee)](https://github.com/codewithsadee) | 7,081 | Public profile |
-| 2 | [Eileen (@eileencodes)](https://github.com/eileencodes) | 3,224 | Public profile |
-| 3 | [Tilen Majerle (@MaJerle)](https://github.com/MaJerle) | 3,101 | Public profile |
-| 4 | [Airen (@airen)](https://github.com/airen) | 3,098 | Public profile |
-| 5 | [bang (@bang590)](https://github.com/bang590) | 2,753 | Public profile |
-| 6 | [Harminder Virk (@thetutlage)](https://github.com/thetutlage) | 2,637 | Public profile |
-| 7 | [Dr. Ayyüce Kızrak (@ayyucekizrak)](https://github.com/ayyucekizrak) | 2,558 | Public profile |
-| 8 | [Kohsuke Kawaguchi (@kohsuke)](https://github.com/kohsuke) | 2,309 | Public profile |
-| 9 | [无重力广场 (@zhaopufeng)](https://github.com/zhaopufeng) | 140 | Public profile |
-| 10 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 837 | Public profile |
+| 2 | [DMQ (@DMQ)](https://github.com/DMQ) | 721 | Public profile |
+| 3 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -137,16 +116,9 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Harminder Virk (@thetutlage)](https://github.com/thetutlage) | 13 | Public profile |
-| 2 | [Tilen Majerle (@MaJerle)](https://github.com/MaJerle) | 6 | Public profile |
-| 3 | [Eileen (@eileencodes)](https://github.com/eileencodes) | 4 | Public profile |
-| 4 | [Airen (@airen)](https://github.com/airen) | 2 | Public profile |
-| 5 | [bang (@bang590)](https://github.com/bang590) | 1 | Public profile |
-| 6 | [Kohsuke Kawaguchi (@kohsuke)](https://github.com/kohsuke) | 1 | Public profile |
-| 7 | [Dr. Ayyüce Kızrak (@ayyucekizrak)](https://github.com/ayyucekizrak) | 0 | Public profile |
-| 8 | [Sadee (@codewithsadee)](https://github.com/codewithsadee) | 0 | Public profile |
-| 9 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 10 | [无重力广场 (@zhaopufeng)](https://github.com/zhaopufeng) | 0 | Public profile |
+| 1 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | Public profile |
+| 2 | [DMQ (@DMQ)](https://github.com/DMQ) | 2 | Public profile |
+| 3 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
