@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 8, 2026 (UTC) |
-| Last successful update | 2026-12-08 20:22 UTC |
-| Indexed active public repositories | 205 |
-| Active developers | 3 |
-| Active developers with star-history data | 2 |
+| Data updated through | December 9, 2026 (UTC) |
+| Last successful update | 2026-12-09 05:40 UTC |
+| Indexed active public repositories | 868 |
+| Active developers | 9 |
+| Active developers with star-history data | 8 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,9 +61,15 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,111 |
-| 2 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 1 day | 19 |
-| 3 | [DMQ (@DMQ)](https://github.com/DMQ) | 1 day | 6 |
+| 1 | [黄伟平 (@Nightonke)](https://github.com/Nightonke) | 123 days | 1,185 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 3 | [Wajahat Karim (@wajahatkarim3)](https://github.com/wajahatkarim3) | 24 days | 5,355 |
+| 4 | [Rebecca Murphey (@rmurphey)](https://github.com/rmurphey) | 5 days | 294 |
+| 5 | [maia arson crimew (@nyancrimew)](https://github.com/nyancrimew) | 2 days | 15 |
+| 6 | [vczero (@vczero)](https://github.com/vczero) | 2 days | 37 |
+| 7 | [@friendlyarm](https://github.com/friendlyarm) | 1 day | 2 |
+| 8 | [Kyle Fuller (@kylef)](https://github.com/kylef) | 1 day | 32 |
+| 9 | [Shuo (@ShuoYangRobotics)](https://github.com/ShuoYangRobotics) | 1 day | 10 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -73,16 +79,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [DMQ/mvvm](https://github.com/DMQ/mvvm) | [DMQ (@DMQ)](https://github.com/DMQ) | 25 | [View Repository](https://github.com/DMQ/mvvm) |
-| 2 | [AzharRivaldi/AlQuran-Android](https://github.com/AzharRivaldi/AlQuran-Android) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 4 | [View Repository](https://github.com/AzharRivaldi/AlQuran-Android) |
-| 3 | [AzharRivaldi/absensi-face-detection-flutter](https://github.com/AzharRivaldi/absensi-face-detection-flutter) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/absensi-face-detection-flutter) |
-| 4 | [AzharRivaldi/Bank-Sampah](https://github.com/AzharRivaldi/Bank-Sampah) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Bank-Sampah) |
-| 5 | [AzharRivaldi/Laundry-App](https://github.com/AzharRivaldi/Laundry-App) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 3 | [View Repository](https://github.com/AzharRivaldi/Laundry-App) |
-| 6 | [DMQ/claude-code](https://github.com/DMQ/claude-code) | [DMQ (@DMQ)](https://github.com/DMQ) | 3 | [View Repository](https://github.com/DMQ/claude-code) |
-| 7 | [AzharRivaldi/blur-listview-flutter](https://github.com/AzharRivaldi/blur-listview-flutter) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/blur-listview-flutter) |
-| 8 | [AzharRivaldi/flutter-captcha-verification](https://github.com/AzharRivaldi/flutter-captcha-verification) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/flutter-captcha-verification) |
-| 9 | [AzharRivaldi/kalender_hijriah](https://github.com/AzharRivaldi/kalender_hijriah) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/kalender_hijriah) |
-| 10 | [AzharRivaldi/Pemesanan-Tiket](https://github.com/AzharRivaldi/Pemesanan-Tiket) | [AzharRivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | [View Repository](https://github.com/AzharRivaldi/Pemesanan-Tiket) |
+| 1 | [friendlyarm/Actions-FriendlyWrt](https://github.com/friendlyarm/Actions-FriendlyWrt) | [friendlyarm (@friendlyarm)](https://github.com/friendlyarm) | 144 | [View Repository](https://github.com/friendlyarm/Actions-FriendlyWrt) |
+| 2 | [ShuoYangRobotics/A1-QP-MPC-Controller](https://github.com/ShuoYangRobotics/A1-QP-MPC-Controller) | [ShuoYangRobotics (@ShuoYangRobotics)](https://github.com/ShuoYangRobotics) | 49 | [View Repository](https://github.com/ShuoYangRobotics/A1-QP-MPC-Controller) |
+| 3 | [nyancrimew/goop](https://github.com/nyancrimew/goop) | [nyancrimew (@nyancrimew)](https://github.com/nyancrimew) | 33 | [View Repository](https://github.com/nyancrimew/goop) |
+| 4 | [wajahatkarim3/play-data-safety-skill](https://github.com/wajahatkarim3/play-data-safety-skill) | [wajahatkarim3 (@wajahatkarim3)](https://github.com/wajahatkarim3) | 29 | [View Repository](https://github.com/wajahatkarim3/play-data-safety-skill) |
+| 5 | [friendlyarm/friendlywrt](https://github.com/friendlyarm/friendlywrt) | [friendlyarm (@friendlyarm)](https://github.com/friendlyarm) | 26 | [View Repository](https://github.com/friendlyarm/friendlywrt) |
+| 6 | [kylef/PathKit](https://github.com/kylef/PathKit) | [kylef (@kylef)](https://github.com/kylef) | 26 | [View Repository](https://github.com/kylef/PathKit) |
+| 7 | [ShuoYangRobotics/Cerberus](https://github.com/ShuoYangRobotics/Cerberus) | [ShuoYangRobotics (@ShuoYangRobotics)](https://github.com/ShuoYangRobotics) | 25 | [View Repository](https://github.com/ShuoYangRobotics/Cerberus) |
+| 8 | [Nightonke/BoomMenu](https://github.com/Nightonke/BoomMenu) | [Nightonke (@Nightonke)](https://github.com/Nightonke) | 22 | [View Repository](https://github.com/Nightonke/BoomMenu) |
+| 9 | [rmurphey/js-assessment](https://github.com/rmurphey/js-assessment) | [rmurphey (@rmurphey)](https://github.com/rmurphey) | 21 | [View Repository](https://github.com/rmurphey/js-assessment) |
+| 10 | [friendlyarm/Actions-Alpine-Linux](https://github.com/friendlyarm/Actions-Alpine-Linux) | [friendlyarm (@friendlyarm)](https://github.com/friendlyarm) | 17 | [View Repository](https://github.com/friendlyarm/Actions-Alpine-Linux) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -92,9 +98,15 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,111 | 40 days |
-| 2 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 19 | 1 day |
-| 3 | [DMQ (@DMQ)](https://github.com/DMQ) | 6 | 1 day |
+| 1 | [Wajahat Karim (@wajahatkarim3)](https://github.com/wajahatkarim3) | 5,355 | 24 days |
+| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 3 | [黄伟平 (@Nightonke)](https://github.com/Nightonke) | 1,185 | 123 days |
+| 4 | [Rebecca Murphey (@rmurphey)](https://github.com/rmurphey) | 294 | 5 days |
+| 5 | [vczero (@vczero)](https://github.com/vczero) | 37 | 2 days |
+| 6 | [Kyle Fuller (@kylef)](https://github.com/kylef) | 32 | 1 day |
+| 7 | [maia arson crimew (@nyancrimew)](https://github.com/nyancrimew) | 15 | 2 days |
+| 8 | [Shuo (@ShuoYangRobotics)](https://github.com/ShuoYangRobotics) | 10 | 1 day |
+| 9 | [@friendlyarm](https://github.com/friendlyarm) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -104,9 +116,15 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 837 | Public profile |
-| 2 | [DMQ (@DMQ)](https://github.com/DMQ) | 721 | Public profile |
-| 3 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [vczero (@vczero)](https://github.com/vczero) | 2,646 | Public profile |
+| 2 | [Kyle Fuller (@kylef)](https://github.com/kylef) | 2,286 | Public profile |
+| 3 | [Rebecca Murphey (@rmurphey)](https://github.com/rmurphey) | 2,259 | Public profile |
+| 4 | [@friendlyarm](https://github.com/friendlyarm) | 2,125 | Public profile |
+| 5 | [maia arson crimew (@nyancrimew)](https://github.com/nyancrimew) | 1,869 | Public profile |
+| 6 | [Wajahat Karim (@wajahatkarim3)](https://github.com/wajahatkarim3) | 1,844 | Public profile |
+| 7 | [黄伟平 (@Nightonke)](https://github.com/Nightonke) | 1,804 | Public profile |
+| 8 | [Shuo (@ShuoYangRobotics)](https://github.com/ShuoYangRobotics) | 1,801 | Public profile |
+| 9 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -116,9 +134,15 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Azhar Rivaldi (@AzharRivaldi)](https://github.com/AzharRivaldi) | 2 | Public profile |
-| 2 | [DMQ (@DMQ)](https://github.com/DMQ) | 2 | Public profile |
-| 3 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 1 | [Wajahat Karim (@wajahatkarim3)](https://github.com/wajahatkarim3) | 9 | Public profile |
+| 2 | [黄伟平 (@Nightonke)](https://github.com/Nightonke) | 6 | Public profile |
+| 3 | [maia arson crimew (@nyancrimew)](https://github.com/nyancrimew) | 4 | Public profile |
+| 4 | [Rebecca Murphey (@rmurphey)](https://github.com/rmurphey) | 4 | Public profile |
+| 5 | [vczero (@vczero)](https://github.com/vczero) | 4 | Public profile |
+| 6 | [@friendlyarm](https://github.com/friendlyarm) | 2 | Public profile |
+| 7 | [Shuo (@ShuoYangRobotics)](https://github.com/ShuoYangRobotics) | 2 | Public profile |
+| 8 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 9 | [Kyle Fuller (@kylef)](https://github.com/kylef) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
