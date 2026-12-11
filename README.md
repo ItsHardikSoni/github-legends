@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 10, 2026 (UTC) |
-| Last successful update | 2026-12-10 09:31 UTC |
-| Indexed active public repositories | 591 |
-| Active developers | 9 |
-| Active developers with star-history data | 6 |
+| Data updated through | December 11, 2026 (UTC) |
+| Last successful update | 2026-12-11 03:23 UTC |
+| Indexed active public repositories | 129 |
+| Active developers | 6 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,15 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 2 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 5 days | 65 |
-| 3 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 4 days | 10,497 |
-| 4 | [Kunal Verma (@verma-kunal)](https://github.com/verma-kunal) | 3 days | 25 |
-| 5 | [@huaxz1986](https://github.com/huaxz1986) | 2 days | 2 |
-| 6 | [Jacksgong (@Jacksgong)](https://github.com/Jacksgong) | 1 day | 4 |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
-| 8 | [MartinRGB (@MartinRGB)](https://github.com/MartinRGB) | 1 day | 4 |
-| 9 | [小茗同学(阿拐) (@sxei)](https://github.com/sxei) | 1 day | 1 |
+| 1 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 36 days | 2,981 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 3 | [John Leider (@johnleider)](https://github.com/johnleider) | 26 days | 4,647 |
+| 4 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 17 days | 800 |
+| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 6 | [bang (@bang590)](https://github.com/bang590) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -79,16 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [sxei/chrome-plugin-demo](https://github.com/sxei/chrome-plugin-demo) | [sxei (@sxei)](https://github.com/sxei) | 97 | [View Repository](https://github.com/sxei/chrome-plugin-demo) |
-| 2 | [huaxz1986/cplusplus-_Implementation_Of_Introduction_to_Algorithms](https://github.com/huaxz1986/cplusplus-_Implementation_Of_Introduction_to_Algorithms) | [huaxz1986 (@huaxz1986)](https://github.com/huaxz1986) | 78 | [View Repository](https://github.com/huaxz1986/cplusplus-_Implementation_Of_Introduction_to_Algorithms) |
-| 3 | [verma-kunal/AWS-Session](https://github.com/verma-kunal/AWS-Session) | [verma-kunal (@verma-kunal)](https://github.com/verma-kunal) | 52 | [View Repository](https://github.com/verma-kunal/AWS-Session) |
-| 4 | [huaxz1986/APUE_notes](https://github.com/huaxz1986/APUE_notes) | [huaxz1986 (@huaxz1986)](https://github.com/huaxz1986) | 25 | [View Repository](https://github.com/huaxz1986/APUE_notes) |
-| 5 | [sxei/pinyinjs](https://github.com/sxei/pinyinjs) | [sxei (@sxei)](https://github.com/sxei) | 24 | [View Repository](https://github.com/sxei/pinyinjs) |
-| 6 | [sxei/vscode-plugin-demo](https://github.com/sxei/vscode-plugin-demo) | [sxei (@sxei)](https://github.com/sxei) | 15 | [View Repository](https://github.com/sxei/vscode-plugin-demo) |
-| 7 | [Jacksgong/JKeyboardPanelSwitch](https://github.com/Jacksgong/JKeyboardPanelSwitch) | [Jacksgong (@Jacksgong)](https://github.com/Jacksgong) | 8 | [View Repository](https://github.com/Jacksgong/JKeyboardPanelSwitch) |
-| 8 | [huaxz1986/python_learning_notes](https://github.com/huaxz1986/python_learning_notes) | [huaxz1986 (@huaxz1986)](https://github.com/huaxz1986) | 5 | [View Repository](https://github.com/huaxz1986/python_learning_notes) |
-| 9 | [MartinRGB/GiftCard-Android](https://github.com/MartinRGB/GiftCard-Android) | [MartinRGB (@MartinRGB)](https://github.com/MartinRGB) | 5 | [View Repository](https://github.com/MartinRGB/GiftCard-Android) |
-| 10 | [huaxz1986/git_book](https://github.com/huaxz1986/git_book) | [huaxz1986 (@huaxz1986)](https://github.com/huaxz1986) | 4 | [View Repository](https://github.com/huaxz1986/git_book) |
+| 1 | [bang590/JSPatch](https://github.com/bang590/JSPatch) | [bang590 (@bang590)](https://github.com/bang590) | 26 | [View Repository](https://github.com/bang590/JSPatch) |
+| 2 | [Jabrils/Uncle-Rober-Baseball-Predictor](https://github.com/Jabrils/Uncle-Rober-Baseball-Predictor) | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 7 | [View Repository](https://github.com/Jabrils/Uncle-Rober-Baseball-Predictor) |
+| 3 | [Jabrils/Download-All-YouTube-Comments-From-Any-Video](https://github.com/Jabrils/Download-All-YouTube-Comments-From-Any-Video) | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 2 | [View Repository](https://github.com/Jabrils/Download-All-YouTube-Comments-From-Any-Video) |
+| 4 | [johnleider/hots-api](https://github.com/johnleider/hots-api) | [johnleider (@johnleider)](https://github.com/johnleider) | 2 | [View Repository](https://github.com/johnleider/hots-api) |
+| 5 | [sergiolopes/operamini-offline](https://github.com/sergiolopes/operamini-offline) | [sergiolopes (@sergiolopes)](https://github.com/sergiolopes) | 2 | [View Repository](https://github.com/sergiolopes/operamini-offline) |
+| 6 | [bang590/JSPatchConvertor](https://github.com/bang590/JSPatchConvertor) | [bang590 (@bang590)](https://github.com/bang590) | 1 | [View Repository](https://github.com/bang590/JSPatchConvertor) |
+| 7 | [Jabrils/SDEC](https://github.com/Jabrils/SDEC) | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 1 | [View Repository](https://github.com/Jabrils/SDEC) |
+| 8 | [johnleider/vue-materials-docs](https://github.com/johnleider/vue-materials-docs) | [johnleider (@johnleider)](https://github.com/johnleider) | 1 | [View Repository](https://github.com/johnleider/vue-materials-docs) |
+| 9 | [sergiolopes/cenourapp](https://github.com/sergiolopes/cenourapp) | [sergiolopes (@sergiolopes)](https://github.com/sergiolopes) | 1 | [View Repository](https://github.com/sergiolopes/cenourapp) |
+| 10 | [sergiolopes/garconapp](https://github.com/sergiolopes/garconapp) | [sergiolopes (@sergiolopes)](https://github.com/sergiolopes) | 1 | [View Repository](https://github.com/sergiolopes/garconapp) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -98,15 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 10,497 | 4 days |
-| 3 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 65 | 5 days |
-| 4 | [Kunal Verma (@verma-kunal)](https://github.com/verma-kunal) | 25 | 3 days |
-| 5 | [Jacksgong (@Jacksgong)](https://github.com/Jacksgong) | 4 | 1 day |
-| 6 | [MartinRGB (@MartinRGB)](https://github.com/MartinRGB) | 4 | 1 day |
-| 7 | [@huaxz1986](https://github.com/huaxz1986) | 2 | 2 days |
-| 8 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
-| 9 | [小茗同学(阿拐) (@sxei)](https://github.com/sxei) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 3 | [John Leider (@johnleider)](https://github.com/johnleider) | 4,647 | 26 days |
+| 4 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 2,981 | 36 days |
+| 5 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 800 | 17 days |
+| 6 | [bang (@bang590)](https://github.com/bang590) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -116,15 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@huaxz1986](https://github.com/huaxz1986) | 2,299 | Public profile |
-| 2 | [MartinRGB (@MartinRGB)](https://github.com/MartinRGB) | 1,888 | Public profile |
-| 3 | [Jacksgong (@Jacksgong)](https://github.com/Jacksgong) | 1,499 | Public profile |
-| 4 | [Kunal Verma (@verma-kunal)](https://github.com/verma-kunal) | 1,418 | Public profile |
-| 5 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 1,356 | Public profile |
-| 6 | [小茗同学(阿拐) (@sxei)](https://github.com/sxei) | 1,286 | Public profile |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 8 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 3 | Public profile |
-| 9 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [bang (@bang590)](https://github.com/bang590) | 2,753 | Public profile |
+| 2 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 2,596 | Public profile |
+| 3 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 1,639 | Public profile |
+| 4 | [John Leider (@johnleider)](https://github.com/johnleider) | 1,633 | Public profile |
+| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -134,15 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Kunal Verma (@verma-kunal)](https://github.com/verma-kunal) | 6 | Public profile |
-| 2 | [@huaxz1986](https://github.com/huaxz1986) | 2 | Public profile |
-| 3 | [Jacksgong (@Jacksgong)](https://github.com/Jacksgong) | 0 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
-| 6 | [MartinRGB (@MartinRGB)](https://github.com/MartinRGB) | 0 | Public profile |
-| 7 | [Charan Musali (@mcharanrm)](https://github.com/mcharanrm) | 0 | Public profile |
-| 8 | [Stefan (@stefvndev)](https://github.com/stefvndev) | 0 | Public profile |
-| 9 | [小茗同学(阿拐) (@sxei)](https://github.com/sxei) | 0 | Public profile |
+| 1 | [John Leider (@johnleider)](https://github.com/johnleider) | 2 | Public profile |
+| 2 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 2 | Public profile |
+| 3 | [bang (@bang590)](https://github.com/bang590) | 1 | Public profile |
+| 4 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 1 | Public profile |
+| 5 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
