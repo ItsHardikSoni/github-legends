@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 11, 2026 (UTC) |
-| Last successful update | 2026-12-11 03:23 UTC |
-| Indexed active public repositories | 129 |
-| Active developers | 6 |
-| Active developers with star-history data | 4 |
+| Data updated through | December 13, 2026 (UTC) |
+| Last successful update | 2026-12-13 02:51 UTC |
+| Indexed active public repositories | 1,281 |
+| Active developers | 11 |
+| Active developers with star-history data | 9 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,12 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 36 days | 2,981 |
-| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 3 | [John Leider (@johnleider)](https://github.com/johnleider) | 26 days | 4,647 |
-| 4 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 17 days | 800 |
+| 1 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 121 days | 11,641 |
+| 2 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 118 days | 5,901 |
+| 3 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 65 days | 5,661 |
+| 4 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 20 days | 1,934 |
 | 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 6 | [bang (@bang590)](https://github.com/bang590) | 1 day | 1 |
+| 6 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 14 days | 2,708 |
+| 7 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 13 days | 1,667 |
+| 8 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 9 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 6 days | 166 |
+| 10 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 5 days | 87 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [bang590/JSPatch](https://github.com/bang590/JSPatch) | [bang590 (@bang590)](https://github.com/bang590) | 26 | [View Repository](https://github.com/bang590/JSPatch) |
-| 2 | [Jabrils/Uncle-Rober-Baseball-Predictor](https://github.com/Jabrils/Uncle-Rober-Baseball-Predictor) | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 7 | [View Repository](https://github.com/Jabrils/Uncle-Rober-Baseball-Predictor) |
-| 3 | [Jabrils/Download-All-YouTube-Comments-From-Any-Video](https://github.com/Jabrils/Download-All-YouTube-Comments-From-Any-Video) | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 2 | [View Repository](https://github.com/Jabrils/Download-All-YouTube-Comments-From-Any-Video) |
-| 4 | [johnleider/hots-api](https://github.com/johnleider/hots-api) | [johnleider (@johnleider)](https://github.com/johnleider) | 2 | [View Repository](https://github.com/johnleider/hots-api) |
-| 5 | [sergiolopes/operamini-offline](https://github.com/sergiolopes/operamini-offline) | [sergiolopes (@sergiolopes)](https://github.com/sergiolopes) | 2 | [View Repository](https://github.com/sergiolopes/operamini-offline) |
-| 6 | [bang590/JSPatchConvertor](https://github.com/bang590/JSPatchConvertor) | [bang590 (@bang590)](https://github.com/bang590) | 1 | [View Repository](https://github.com/bang590/JSPatchConvertor) |
-| 7 | [Jabrils/SDEC](https://github.com/Jabrils/SDEC) | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 1 | [View Repository](https://github.com/Jabrils/SDEC) |
-| 8 | [johnleider/vue-materials-docs](https://github.com/johnleider/vue-materials-docs) | [johnleider (@johnleider)](https://github.com/johnleider) | 1 | [View Repository](https://github.com/johnleider/vue-materials-docs) |
-| 9 | [sergiolopes/cenourapp](https://github.com/sergiolopes/cenourapp) | [sergiolopes (@sergiolopes)](https://github.com/sergiolopes) | 1 | [View Repository](https://github.com/sergiolopes/cenourapp) |
-| 10 | [sergiolopes/garconapp](https://github.com/sergiolopes/garconapp) | [sergiolopes (@sergiolopes)](https://github.com/sergiolopes) | 1 | [View Repository](https://github.com/sergiolopes/garconapp) |
+| 1 | [minimaxir/big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 496 | [View Repository](https://github.com/minimaxir/big-list-of-naughty-strings) |
+| 2 | [barryvdh/laravel-ide-helper](https://github.com/barryvdh/laravel-ide-helper) | [barryvdh (@barryvdh)](https://github.com/barryvdh) | 331 | [View Repository](https://github.com/barryvdh/laravel-ide-helper) |
+| 3 | [minimaxir/miditui](https://github.com/minimaxir/miditui) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 254 | [View Repository](https://github.com/minimaxir/miditui) |
+| 4 | [barryvdh/laravel-dompdf](https://github.com/barryvdh/laravel-dompdf) | [barryvdh (@barryvdh)](https://github.com/barryvdh) | 160 | [View Repository](https://github.com/barryvdh/laravel-dompdf) |
+| 5 | [minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 146 | [View Repository](https://github.com/minimaxir/hacker-news-undocumented) |
+| 6 | [dyc87112/SpringBoot-Learning](https://github.com/dyc87112/SpringBoot-Learning) | [dyc87112 (@dyc87112)](https://github.com/dyc87112) | 104 | [View Repository](https://github.com/dyc87112/SpringBoot-Learning) |
+| 7 | [minimaxir/ballin](https://github.com/minimaxir/ballin) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 102 | [View Repository](https://github.com/minimaxir/ballin) |
+| 8 | [calebporzio/sushi](https://github.com/calebporzio/sushi) | [calebporzio (@calebporzio)](https://github.com/calebporzio) | 52 | [View Repository](https://github.com/calebporzio/sushi) |
+| 9 | [Yidadaa/shuangpin](https://github.com/Yidadaa/shuangpin) | [Yidadaa (@Yidadaa)](https://github.com/Yidadaa) | 43 | [View Repository](https://github.com/Yidadaa/shuangpin) |
+| 10 | [minimaxir/gemimg](https://github.com/minimaxir/gemimg) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 35 | [View Repository](https://github.com/minimaxir/gemimg) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,11 +100,15 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 3 | [John Leider (@johnleider)](https://github.com/johnleider) | 4,647 | 26 days |
-| 4 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 2,981 | 36 days |
-| 5 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 800 | 17 days |
-| 6 | [bang (@bang590)](https://github.com/bang590) | 1 | 1 day |
+| 2 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 11,641 | 121 days |
+| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 4 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 5,901 | 118 days |
+| 5 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 5,661 | 65 days |
+| 6 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 2,708 | 14 days |
+| 7 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 1,934 | 20 days |
+| 8 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 1,667 | 13 days |
+| 9 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 166 | 6 days |
+| 10 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 87 | 5 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [bang (@bang590)](https://github.com/bang590) | 2,753 | Public profile |
-| 2 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 2,596 | Public profile |
-| 3 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 1,639 | Public profile |
-| 4 | [John Leider (@johnleider)](https://github.com/johnleider) | 1,633 | Public profile |
-| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
-| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 15,162 | Public profile |
+| 2 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 9,609 | Public profile |
+| 3 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 9,076 | Public profile |
+| 4 | [Maximilian Schwarzmüller (@maxschwarzmueller)](https://github.com/maxschwarzmueller) | 8,812 | Public profile |
+| 5 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 6,939 | Public profile |
+| 6 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 6,510 | Public profile |
+| 7 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 5,670 | Public profile |
+| 8 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 5,421 | Public profile |
+| 9 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 5,125 | Public profile |
+| 10 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [John Leider (@johnleider)](https://github.com/johnleider) | 2 | Public profile |
-| 2 | [Sérgio Lopes (@sergiolopes)](https://github.com/sergiolopes) | 2 | Public profile |
-| 3 | [bang (@bang590)](https://github.com/bang590) | 1 | Public profile |
-| 4 | [Jabrils (@Jabrils)](https://github.com/Jabrils) | 1 | Public profile |
-| 5 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 1 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 49 | Public profile |
+| 2 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 29 | Public profile |
+| 3 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 14 | Public profile |
+| 4 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 9 | Public profile |
+| 5 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 7 | Public profile |
+| 6 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 5 | Public profile |
+| 7 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 2 | Public profile |
+| 8 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 1 | Public profile |
+| 9 | [Maximilian Schwarzmüller (@maxschwarzmueller)](https://github.com/maxschwarzmueller) | 1 | Public profile |
+| 10 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
