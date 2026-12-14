@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 13, 2026 (UTC) |
-| Last successful update | 2026-12-13 02:51 UTC |
-| Indexed active public repositories | 1,281 |
-| Active developers | 11 |
-| Active developers with star-history data | 9 |
+| Data updated through | December 14, 2026 (UTC) |
+| Last successful update | 2026-12-14 07:49 UTC |
+| Indexed active public repositories | 262 |
+| Active developers | 6 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,16 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 121 days | 11,641 |
-| 2 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 118 days | 5,901 |
-| 3 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 65 days | 5,661 |
-| 4 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 20 days | 1,934 |
-| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 6 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 14 days | 2,708 |
-| 7 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 13 days | 1,667 |
-| 8 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 9 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 6 days | 166 |
-| 10 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 5 days | 87 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,111 |
+| 2 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 6 days | 176 |
+| 3 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 3 days | 21 |
+| 4 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 day | 1 |
+| 5 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 1 day | 3 |
+| 6 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -80,16 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [minimaxir/big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 496 | [View Repository](https://github.com/minimaxir/big-list-of-naughty-strings) |
-| 2 | [barryvdh/laravel-ide-helper](https://github.com/barryvdh/laravel-ide-helper) | [barryvdh (@barryvdh)](https://github.com/barryvdh) | 331 | [View Repository](https://github.com/barryvdh/laravel-ide-helper) |
-| 3 | [minimaxir/miditui](https://github.com/minimaxir/miditui) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 254 | [View Repository](https://github.com/minimaxir/miditui) |
-| 4 | [barryvdh/laravel-dompdf](https://github.com/barryvdh/laravel-dompdf) | [barryvdh (@barryvdh)](https://github.com/barryvdh) | 160 | [View Repository](https://github.com/barryvdh/laravel-dompdf) |
-| 5 | [minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 146 | [View Repository](https://github.com/minimaxir/hacker-news-undocumented) |
-| 6 | [dyc87112/SpringBoot-Learning](https://github.com/dyc87112/SpringBoot-Learning) | [dyc87112 (@dyc87112)](https://github.com/dyc87112) | 104 | [View Repository](https://github.com/dyc87112/SpringBoot-Learning) |
-| 7 | [minimaxir/ballin](https://github.com/minimaxir/ballin) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 102 | [View Repository](https://github.com/minimaxir/ballin) |
-| 8 | [calebporzio/sushi](https://github.com/calebporzio/sushi) | [calebporzio (@calebporzio)](https://github.com/calebporzio) | 52 | [View Repository](https://github.com/calebporzio/sushi) |
-| 9 | [Yidadaa/shuangpin](https://github.com/Yidadaa/shuangpin) | [Yidadaa (@Yidadaa)](https://github.com/Yidadaa) | 43 | [View Repository](https://github.com/Yidadaa/shuangpin) |
-| 10 | [minimaxir/gemimg](https://github.com/minimaxir/gemimg) | [minimaxir (@minimaxir)](https://github.com/minimaxir) | 35 | [View Repository](https://github.com/minimaxir/gemimg) |
+| 1 | [anhkgg/SuperRDP](https://github.com/anhkgg/SuperRDP) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 153 | [View Repository](https://github.com/anhkgg/SuperRDP) |
+| 2 | [anhkgg/SuperWeChatPC](https://github.com/anhkgg/SuperWeChatPC) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 93 | [View Repository](https://github.com/anhkgg/SuperWeChatPC) |
+| 3 | [anhkgg/SuperDllHijack](https://github.com/anhkgg/SuperDllHijack) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 48 | [View Repository](https://github.com/anhkgg/SuperDllHijack) |
+| 4 | [guobinhit/mysql-tutorial](https://github.com/guobinhit/mysql-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 18 | [View Repository](https://github.com/guobinhit/mysql-tutorial) |
+| 5 | [anhkgg/awesome-windbg-extensions](https://github.com/anhkgg/awesome-windbg-extensions) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 16 | [View Repository](https://github.com/anhkgg/awesome-windbg-extensions) |
+| 6 | [guobinhit/intellij-idea-tutorial](https://github.com/guobinhit/intellij-idea-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 12 | [View Repository](https://github.com/guobinhit/intellij-idea-tutorial) |
+| 7 | [guobinhit/cg-blog](https://github.com/guobinhit/cg-blog) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 11 | [View Repository](https://github.com/guobinhit/cg-blog) |
+| 8 | [anhkgg/awesome-wechat-technology](https://github.com/anhkgg/awesome-wechat-technology) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 8 | [View Repository](https://github.com/anhkgg/awesome-wechat-technology) |
+| 9 | [wemos/D1_mini_Examples](https://github.com/wemos/D1_mini_Examples) | [wemos (@wemos)](https://github.com/wemos) | 7 | [View Repository](https://github.com/wemos/D1_mini_Examples) |
+| 10 | [anhkgg/anhkgg-tools](https://github.com/anhkgg/anhkgg-tools) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 6 | [View Repository](https://github.com/anhkgg/anhkgg-tools) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -99,16 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 11,641 | 121 days |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 4 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 5,901 | 118 days |
-| 5 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 5,661 | 65 days |
-| 6 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 2,708 | 14 days |
-| 7 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 1,934 | 20 days |
-| 8 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 1,667 | 13 days |
-| 9 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 166 | 6 days |
-| 10 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 87 | 5 days |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,111 | 40 days |
+| 2 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 176 | 6 days |
+| 3 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 21 | 3 days |
+| 4 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 3 | 1 day |
+| 5 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 2 | 1 day |
+| 6 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -118,16 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 15,162 | Public profile |
-| 2 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 9,609 | Public profile |
-| 3 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 9,076 | Public profile |
-| 4 | [Maximilian Schwarzmüller (@maxschwarzmueller)](https://github.com/maxschwarzmueller) | 8,812 | Public profile |
-| 5 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 6,939 | Public profile |
-| 6 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 6,510 | Public profile |
-| 7 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 5,670 | Public profile |
-| 8 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 5,421 | Public profile |
-| 9 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 5,125 | Public profile |
-| 10 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 1,108 | Public profile |
+| 2 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1,035 | Public profile |
+| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 914 | Public profile |
+| 4 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 871 | Public profile |
+| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 845 | Public profile |
+| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -137,16 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 49 | Public profile |
-| 2 | [Barry vd. Heuvel (@barryvdh)](https://github.com/barryvdh) | 29 | Public profile |
-| 3 | [Sean Larkin (@TheLarkInn)](https://github.com/TheLarkInn) | 14 | Public profile |
-| 4 | [程序猿DD (@dyc87112)](https://github.com/dyc87112) | 9 | Public profile |
-| 5 | [Max Woolf (@minimaxir)](https://github.com/minimaxir) | 7 | Public profile |
-| 6 | [Yifei Zhang (@Yidadaa)](https://github.com/Yidadaa) | 5 | Public profile |
-| 7 | [Sebastian Markbåge (@sebmarkbage)](https://github.com/sebmarkbage) | 2 | Public profile |
-| 8 | [Caleb Porzio (@calebporzio)](https://github.com/calebporzio) | 1 | Public profile |
-| 9 | [Maximilian Schwarzmüller (@maxschwarzmueller)](https://github.com/maxschwarzmueller) | 1 | Public profile |
-| 10 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 1 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 1 | Public profile |
+| 2 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 | Public profile |
+| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 0 | Public profile |
+| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 5 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 0 | Public profile |
+| 6 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
