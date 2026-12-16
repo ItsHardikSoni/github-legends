@@ -34,10 +34,10 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 14, 2026 (UTC) |
-| Last successful update | 2026-12-14 07:49 UTC |
-| Indexed active public repositories | 262 |
-| Active developers | 6 |
+| Data updated through | December 16, 2026 (UTC) |
+| Last successful update | 2026-12-16 01:06 UTC |
+| Indexed active public repositories | 267 |
+| Active developers | 7 |
 | Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,12 +61,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,111 |
-| 2 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 6 days | 176 |
-| 3 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 3 days | 21 |
-| 4 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 day | 1 |
-| 5 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 1 day | 3 |
-| 6 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 day | 2 |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,831 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 3 | [Ben Copsey (@pokeb)](https://github.com/pokeb) | 23 days | 1,135 |
+| 4 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 5 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
+| 6 | [Leo (@ltebean)](https://github.com/ltebean) | 1 day | 1 |
+| 7 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [anhkgg/SuperRDP](https://github.com/anhkgg/SuperRDP) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 153 | [View Repository](https://github.com/anhkgg/SuperRDP) |
-| 2 | [anhkgg/SuperWeChatPC](https://github.com/anhkgg/SuperWeChatPC) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 93 | [View Repository](https://github.com/anhkgg/SuperWeChatPC) |
-| 3 | [anhkgg/SuperDllHijack](https://github.com/anhkgg/SuperDllHijack) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 48 | [View Repository](https://github.com/anhkgg/SuperDllHijack) |
-| 4 | [guobinhit/mysql-tutorial](https://github.com/guobinhit/mysql-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 18 | [View Repository](https://github.com/guobinhit/mysql-tutorial) |
-| 5 | [anhkgg/awesome-windbg-extensions](https://github.com/anhkgg/awesome-windbg-extensions) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 16 | [View Repository](https://github.com/anhkgg/awesome-windbg-extensions) |
-| 6 | [guobinhit/intellij-idea-tutorial](https://github.com/guobinhit/intellij-idea-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 12 | [View Repository](https://github.com/guobinhit/intellij-idea-tutorial) |
-| 7 | [guobinhit/cg-blog](https://github.com/guobinhit/cg-blog) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 11 | [View Repository](https://github.com/guobinhit/cg-blog) |
-| 8 | [anhkgg/awesome-wechat-technology](https://github.com/anhkgg/awesome-wechat-technology) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 8 | [View Repository](https://github.com/anhkgg/awesome-wechat-technology) |
-| 9 | [wemos/D1_mini_Examples](https://github.com/wemos/D1_mini_Examples) | [wemos (@wemos)](https://github.com/wemos) | 7 | [View Repository](https://github.com/wemos/D1_mini_Examples) |
-| 10 | [anhkgg/anhkgg-tools](https://github.com/anhkgg/anhkgg-tools) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 6 | [View Repository](https://github.com/anhkgg/anhkgg-tools) |
+| 1 | [pokeb/asi-http-request](https://github.com/pokeb/asi-http-request) | [pokeb (@pokeb)](https://github.com/pokeb) | 12 | [View Repository](https://github.com/pokeb/asi-http-request) |
+| 2 | [ltebean/Live](https://github.com/ltebean/Live) | [ltebean (@ltebean)](https://github.com/ltebean) | 9 | [View Repository](https://github.com/ltebean/Live) |
+| 3 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
+| 4 | [vsandrade/ProEventos](https://github.com/vsandrade/ProEventos) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 3 | [View Repository](https://github.com/vsandrade/ProEventos) |
+| 5 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
+| 6 | [ltebean/LTInfiniteScrollView-Swift](https://github.com/ltebean/LTInfiniteScrollView-Swift) | [ltebean (@ltebean)](https://github.com/ltebean) | 1 | [View Repository](https://github.com/ltebean/LTInfiniteScrollView-Swift) |
+| 7 | [pokeb/benzl](https://github.com/pokeb/benzl) | [pokeb (@pokeb)](https://github.com/pokeb) | 1 | [View Repository](https://github.com/pokeb/benzl) |
+| 8 | [pokeb/php-mvc-router](https://github.com/pokeb/php-mvc-router) | [pokeb (@pokeb)](https://github.com/pokeb) | 1 | [View Repository](https://github.com/pokeb/php-mvc-router) |
+| 9 | [vsandrade/AspNetCoreIdentityCourse](https://github.com/vsandrade/AspNetCoreIdentityCourse) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/AspNetCoreIdentityCourse) |
+| 10 | [vsandrade/curso-bootstrap4](https://github.com/vsandrade/curso-bootstrap4) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/curso-bootstrap4) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +96,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,111 | 40 days |
-| 2 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 176 | 6 days |
-| 3 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 21 | 3 days |
-| 4 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 3 | 1 day |
-| 5 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 2 | 1 day |
-| 6 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 | 1 day |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,831 | 49 days |
+| 4 | [Ben Copsey (@pokeb)](https://github.com/pokeb) | 1,135 | 23 days |
+| 5 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
+| 6 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | 1 day |
+| 7 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 1,108 | Public profile |
-| 2 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1,035 | Public profile |
-| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 914 | Public profile |
-| 4 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 871 | Public profile |
-| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 845 | Public profile |
-| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
+| 2 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
+| 3 | [Leo (@ltebean)](https://github.com/ltebean) | 763 | Public profile |
+| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
+| 5 | [Ben Copsey (@pokeb)](https://github.com/pokeb) | 500 | Public profile |
+| 6 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 7 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [École du Web (@ecole-du-web)](https://github.com/ecole-du-web) | 1 | Public profile |
-| 2 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 | Public profile |
-| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 0 | Public profile |
-| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 5 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 0 | Public profile |
-| 6 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 0 | Public profile |
+| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
+| 2 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | Public profile |
+| 3 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
+| 5 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 6 | [Ben Copsey (@pokeb)](https://github.com/pokeb) | 0 | Public profile |
+| 7 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
