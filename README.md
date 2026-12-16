@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 16, 2026 (UTC) |
-| Last successful update | 2026-12-16 12:20 UTC |
-| Indexed active public repositories | 199 |
-| Active developers | 6 |
-| Active developers with star-history data | 5 |
+| Last successful update | 2026-12-16 21:42 UTC |
+| Indexed active public repositories | 258 |
+| Active developers | 5 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,12 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Trevor Sawler (@tsawler)](https://github.com/tsawler) | 76 days | 4,759 |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,833 |
-| 3 | [Ganis Zulfa Santoso (@ganiszulfa)](https://github.com/ganiszulfa) | 18 days | 650 |
-| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 5 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 36 |
-| 6 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 3 days | 21 |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,833 |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
+| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 day | 1 |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 193 | [View Repository](https://github.com/DeathKing/Learning-SICP) |
-| 2 | [tsawler/tabula](https://github.com/tsawler/tabula) | [tsawler (@tsawler)](https://github.com/tsawler) | 27 | [View Repository](https://github.com/tsawler/tabula) |
-| 3 | [DeathKing/LaTeX-Template-Cn](https://github.com/DeathKing/LaTeX-Template-Cn) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 25 | [View Repository](https://github.com/DeathKing/LaTeX-Template-Cn) |
-| 4 | [tsawler/go-metal](https://github.com/tsawler/go-metal) | [tsawler (@tsawler)](https://github.com/tsawler) | 13 | [View Repository](https://github.com/tsawler/go-metal) |
-| 5 | [tsawler/prose](https://github.com/tsawler/prose) | [tsawler (@tsawler)](https://github.com/tsawler) | 10 | [View Repository](https://github.com/tsawler/prose) |
-| 6 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
-| 7 | [DeathKing/hit-oslab](https://github.com/DeathKing/hit-oslab) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 8 | [View Repository](https://github.com/DeathKing/hit-oslab) |
-| 8 | [tsawler/go-microservices](https://github.com/tsawler/go-microservices) | [tsawler (@tsawler)](https://github.com/tsawler) | 7 | [View Repository](https://github.com/tsawler/go-microservices) |
-| 9 | [wemos/D1_mini_Examples](https://github.com/wemos/D1_mini_Examples) | [wemos (@wemos)](https://github.com/wemos) | 7 | [View Repository](https://github.com/wemos/D1_mini_Examples) |
-| 10 | [DeathKing/yast-cn](https://github.com/DeathKing/yast-cn) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 5 | [View Repository](https://github.com/DeathKing/yast-cn) |
+| 1 | [ltebean/Live](https://github.com/ltebean/Live) | [ltebean (@ltebean)](https://github.com/ltebean) | 9 | [View Repository](https://github.com/ltebean/Live) |
+| 2 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
+| 3 | [vsandrade/ProEventos](https://github.com/vsandrade/ProEventos) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 3 | [View Repository](https://github.com/vsandrade/ProEventos) |
+| 4 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
+| 5 | [ltebean/LTInfiniteScrollView-Swift](https://github.com/ltebean/LTInfiniteScrollView-Swift) | [ltebean (@ltebean)](https://github.com/ltebean) | 1 | [View Repository](https://github.com/ltebean/LTInfiniteScrollView-Swift) |
+| 6 | [vsandrade/AspNetCoreIdentityCourse](https://github.com/vsandrade/AspNetCoreIdentityCourse) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/AspNetCoreIdentityCourse) |
+| 7 | [vsandrade/curso-bootstrap4](https://github.com/vsandrade/curso-bootstrap4) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/curso-bootstrap4) |
+| 8 | [vsandrade/react-dotnetcore-efcore](https://github.com/vsandrade/react-dotnetcore-efcore) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/react-dotnetcore-efcore) |
+| 9 | [vsandrade/RxJS_Angular_Material](https://github.com/vsandrade/RxJS_Angular_Material) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/RxJS_Angular_Material) |
+| 10 | [vsandrade/SmartSchoolApp](https://github.com/vsandrade/SmartSchoolApp) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/SmartSchoolApp) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +94,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [Trevor Sawler (@tsawler)](https://github.com/tsawler) | 4,759 | 76 days |
-| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,833 | 49 days |
-| 4 | [Ganis Zulfa Santoso (@ganiszulfa)](https://github.com/ganiszulfa) | 650 | 18 days |
-| 5 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 4 days |
-| 6 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 21 | 3 days |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,833 | 49 days |
+| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
+| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | 1 day |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +108,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Ganis Zulfa Santoso (@ganiszulfa)](https://github.com/ganiszulfa) | 1,156 | Public profile |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
-| 3 | [Trevor Sawler (@tsawler)](https://github.com/tsawler) | 944 | Public profile |
-| 4 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 845 | Public profile |
-| 5 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
+| 2 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
+| 3 | [Leo (@ltebean)](https://github.com/ltebean) | 763 | Public profile |
+| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +122,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Trevor Sawler (@tsawler)](https://github.com/tsawler) | 5 | Public profile |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1 | Public profile |
-| 3 | [Ganis Zulfa Santoso (@ganiszulfa)](https://github.com/ganiszulfa) | 1 | Public profile |
-| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
-| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 6 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 0 | Public profile |
+| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
+| 2 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | Public profile |
+| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
+| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
