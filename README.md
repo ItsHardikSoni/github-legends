@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 17, 2026 (UTC) |
-| Last successful update | 2026-12-17 09:43 UTC |
-| Indexed active public repositories | 176 |
-| Active developers | 7 |
-| Active developers with star-history data | 5 |
+| Last successful update | 2026-12-17 16:30 UTC |
+| Indexed active public repositories | 1,166 |
+| Active developers | 11 |
+| Active developers with star-history data | 9 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,13 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 3 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 6 days | 186 |
-| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 36 |
-| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 3 days | 21 |
-| 6 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 day | 1 |
-| 7 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 day | 2 |
+| 1 | [Fengda Huang (@phodal)](https://github.com/phodal) | 351 days | 24,586 |
+| 2 | [Fabio Akita (@akitaonrails)](https://github.com/akitaonrails) | 129 days | 14,246 |
+| 3 | [Garry Tan (@garrytan)](https://github.com/garrytan) | 122 days | 46,217 |
+| 4 | [Christian Deacon (@gamemann)](https://github.com/gamemann) | 116 days | 31,584 |
+| 5 | [Ryan Dahl (@ry)](https://github.com/ry) | 80 days | 5,473 |
+| 6 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 65 days | 5,691 |
+| 7 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 8 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 482 |
+| 9 | [Forrest Knight (@ForrestKnight)](https://github.com/ForrestKnight) | 6 days | 1,002 |
+| 10 | [Constantine Zavezeon (@Kwynto)](https://github.com/Kwynto) | 2 days | 55 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 193 | [View Repository](https://github.com/DeathKing/Learning-SICP) |
-| 2 | [anhkgg/SuperRDP](https://github.com/anhkgg/SuperRDP) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 154 | [View Repository](https://github.com/anhkgg/SuperRDP) |
-| 3 | [anhkgg/SuperWeChatPC](https://github.com/anhkgg/SuperWeChatPC) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 93 | [View Repository](https://github.com/anhkgg/SuperWeChatPC) |
-| 4 | [anhkgg/SuperDllHijack](https://github.com/anhkgg/SuperDllHijack) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 48 | [View Repository](https://github.com/anhkgg/SuperDllHijack) |
-| 5 | [DeathKing/LaTeX-Template-Cn](https://github.com/DeathKing/LaTeX-Template-Cn) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 25 | [View Repository](https://github.com/DeathKing/LaTeX-Template-Cn) |
-| 6 | [guobinhit/mysql-tutorial](https://github.com/guobinhit/mysql-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 18 | [View Repository](https://github.com/guobinhit/mysql-tutorial) |
-| 7 | [anhkgg/awesome-windbg-extensions](https://github.com/anhkgg/awesome-windbg-extensions) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 16 | [View Repository](https://github.com/anhkgg/awesome-windbg-extensions) |
-| 8 | [guobinhit/intellij-idea-tutorial](https://github.com/guobinhit/intellij-idea-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 12 | [View Repository](https://github.com/guobinhit/intellij-idea-tutorial) |
-| 9 | [guobinhit/cg-blog](https://github.com/guobinhit/cg-blog) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 11 | [View Repository](https://github.com/guobinhit/cg-blog) |
-| 10 | [anhkgg/awesome-wechat-technology](https://github.com/anhkgg/awesome-wechat-technology) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 8 | [View Repository](https://github.com/anhkgg/awesome-wechat-technology) |
+| 1 | [garrytan/gstack](https://github.com/garrytan/gstack) | [garrytan (@garrytan)](https://github.com/garrytan) | 144,584 | [View Repository](https://github.com/garrytan/gstack) |
+| 2 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | [garrytan (@garrytan)](https://github.com/garrytan) | 34,472 | [View Repository](https://github.com/garrytan/gbrain) |
+| 3 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | [akitaonrails (@akitaonrails)](https://github.com/akitaonrails) | 17,075 | [View Repository](https://github.com/akitaonrails/ai-memory) |
+| 4 | [ForrestKnight/open-source-cs](https://github.com/ForrestKnight/open-source-cs) | [ForrestKnight (@ForrestKnight)](https://github.com/ForrestKnight) | 3,416 | [View Repository](https://github.com/ForrestKnight/open-source-cs) |
+| 5 | [phodal/routa](https://github.com/phodal/routa) | [phodal (@phodal)](https://github.com/phodal) | 1,850 | [View Repository](https://github.com/phodal/routa) |
+| 6 | [akitaonrails/ai-jail](https://github.com/akitaonrails/ai-jail) | [akitaonrails (@akitaonrails)](https://github.com/akitaonrails) | 1,577 | [View Repository](https://github.com/akitaonrails/ai-jail) |
+| 7 | [akitaonrails/ai-usagebar](https://github.com/akitaonrails/ai-usagebar) | [akitaonrails (@akitaonrails)](https://github.com/akitaonrails) | 838 | [View Repository](https://github.com/akitaonrails/ai-usagebar) |
+| 8 | [phodal/github](https://github.com/phodal/github) | [phodal (@phodal)](https://github.com/phodal) | 797 | [View Repository](https://github.com/phodal/github) |
+| 9 | [phodal/understand-prompt](https://github.com/phodal/understand-prompt) | [phodal (@phodal)](https://github.com/phodal) | 779 | [View Repository](https://github.com/phodal/understand-prompt) |
+| 10 | [akitaonrails/FrankMD](https://github.com/akitaonrails/FrankMD) | [akitaonrails (@akitaonrails)](https://github.com/akitaonrails) | 595 | [View Repository](https://github.com/akitaonrails/FrankMD) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +99,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 3 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 186 | 6 days |
-| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 4 days |
-| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 21 | 3 days |
-| 6 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 2 | 1 day |
-| 7 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 | 1 day |
+| 1 | [Garry Tan (@garrytan)](https://github.com/garrytan) | 46,217 | 122 days |
+| 2 | [Christian Deacon (@gamemann)](https://github.com/gamemann) | 31,584 | 116 days |
+| 3 | [Fengda Huang (@phodal)](https://github.com/phodal) | 24,586 | 351 days |
+| 4 | [Fabio Akita (@akitaonrails)](https://github.com/akitaonrails) | 14,246 | 129 days |
+| 5 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 5,691 | 65 days |
+| 6 | [Ryan Dahl (@ry)](https://github.com/ry) | 5,473 | 80 days |
+| 7 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 8 | [Forrest Knight (@ForrestKnight)](https://github.com/ForrestKnight) | 1,002 | 6 days |
+| 9 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 482 | 16 days |
+| 10 | [Constantine Zavezeon (@Kwynto)](https://github.com/Kwynto) | 55 | 2 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1,035 | Public profile |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
-| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 914 | Public profile |
-| 4 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 871 | Public profile |
-| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 845 | Public profile |
-| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 7 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [Rafaella Ballerini (@rafaballerini)](https://github.com/rafaballerini) | 60,163 | Public profile |
+| 2 | [Ryan Dahl (@ry)](https://github.com/ry) | 33,658 | Public profile |
+| 3 | [Christian Deacon (@gamemann)](https://github.com/gamemann) | 31,680 | Public profile |
+| 4 | [Fabio Akita (@akitaonrails)](https://github.com/akitaonrails) | 23,674 | Public profile |
+| 5 | [Fengda Huang (@phodal)](https://github.com/phodal) | 20,870 | Public profile |
+| 6 | [Garry Tan (@garrytan)](https://github.com/garrytan) | 16,768 | Public profile |
+| 7 | [Forrest Knight (@ForrestKnight)](https://github.com/ForrestKnight) | 16,053 | Public profile |
+| 8 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 15,175 | Public profile |
+| 9 | [Constantine Zavezeon (@Kwynto)](https://github.com/Kwynto) | 15,058 | Public profile |
+| 10 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1 | Public profile |
-| 2 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 | Public profile |
-| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 0 | Public profile |
-| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
-| 6 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 0 | Public profile |
-| 7 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 0 | Public profile |
+| 1 | [Fabio Akita (@akitaonrails)](https://github.com/akitaonrails) | 94 | Public profile |
+| 2 | [Tanner Linsley (@tannerlinsley)](https://github.com/tannerlinsley) | 49 | Public profile |
+| 3 | [Fengda Huang (@phodal)](https://github.com/phodal) | 23 | Public profile |
+| 4 | [Garry Tan (@garrytan)](https://github.com/garrytan) | 16 | Public profile |
+| 5 | [Christian Deacon (@gamemann)](https://github.com/gamemann) | 14 | Public profile |
+| 6 | [Forrest Knight (@ForrestKnight)](https://github.com/ForrestKnight) | 12 | Public profile |
+| 7 | [Ryan Dahl (@ry)](https://github.com/ry) | 6 | Public profile |
+| 8 | [Rafaella Ballerini (@rafaballerini)](https://github.com/rafaballerini) | 3 | Public profile |
+| 9 | [Constantine Zavezeon (@Kwynto)](https://github.com/Kwynto) | 2 | Public profile |
+| 10 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
