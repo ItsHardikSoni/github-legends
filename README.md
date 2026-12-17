@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 16, 2026 (UTC) |
-| Last successful update | 2026-12-16 21:42 UTC |
-| Indexed active public repositories | 258 |
-| Active developers | 5 |
-| Active developers with star-history data | 4 |
+| Data updated through | December 17, 2026 (UTC) |
+| Last successful update | 2026-12-17 02:21 UTC |
+| Indexed active public repositories | 32 |
+| Active developers | 4 |
+| Active developers with star-history data | 2 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,833 |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
-| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 day | 1 |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 day | 1 |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 3 | [@shack2](https://github.com/shack2) | 2 days | 25 |
+| 4 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +74,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [ltebean/Live](https://github.com/ltebean/Live) | [ltebean (@ltebean)](https://github.com/ltebean) | 9 | [View Repository](https://github.com/ltebean/Live) |
-| 2 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
-| 3 | [vsandrade/ProEventos](https://github.com/vsandrade/ProEventos) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 3 | [View Repository](https://github.com/vsandrade/ProEventos) |
-| 4 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
-| 5 | [ltebean/LTInfiniteScrollView-Swift](https://github.com/ltebean/LTInfiniteScrollView-Swift) | [ltebean (@ltebean)](https://github.com/ltebean) | 1 | [View Repository](https://github.com/ltebean/LTInfiniteScrollView-Swift) |
-| 6 | [vsandrade/AspNetCoreIdentityCourse](https://github.com/vsandrade/AspNetCoreIdentityCourse) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/AspNetCoreIdentityCourse) |
-| 7 | [vsandrade/curso-bootstrap4](https://github.com/vsandrade/curso-bootstrap4) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/curso-bootstrap4) |
-| 8 | [vsandrade/react-dotnetcore-efcore](https://github.com/vsandrade/react-dotnetcore-efcore) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/react-dotnetcore-efcore) |
-| 9 | [vsandrade/RxJS_Angular_Material](https://github.com/vsandrade/RxJS_Angular_Material) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/RxJS_Angular_Material) |
-| 10 | [vsandrade/SmartSchoolApp](https://github.com/vsandrade/SmartSchoolApp) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/SmartSchoolApp) |
+| 1 | [shack2/SNETCracker](https://github.com/shack2/SNETCracker) | [shack2 (@shack2)](https://github.com/shack2) | 134 | [View Repository](https://github.com/shack2/SNETCracker) |
+| 2 | [zhukov/webogram](https://github.com/zhukov/webogram) | [zhukov (@zhukov)](https://github.com/zhukov) | 84 | [View Repository](https://github.com/zhukov/webogram) |
+| 3 | [shack2/SuperSQLInjection](https://github.com/shack2/SuperSQLInjection) | [shack2 (@shack2)](https://github.com/shack2) | 26 | [View Repository](https://github.com/shack2/SuperSQLInjection) |
+| 4 | [shack2/javaserializetools](https://github.com/shack2/javaserializetools) | [shack2 (@shack2)](https://github.com/shack2) | 21 | [View Repository](https://github.com/shack2/javaserializetools) |
+| 5 | [shack2/skyscorpion](https://github.com/shack2/skyscorpion) | [shack2 (@shack2)](https://github.com/shack2) | 3 | [View Repository](https://github.com/shack2/skyscorpion) |
+| 6 | [shack2/Struts2VulsTools](https://github.com/shack2/Struts2VulsTools) | [shack2 (@shack2)](https://github.com/shack2) | 3 | [View Repository](https://github.com/shack2/Struts2VulsTools) |
+| 7 | [shack2/NewRDP](https://github.com/shack2/NewRDP) | [shack2 (@shack2)](https://github.com/shack2) | 2 | [View Repository](https://github.com/shack2/NewRDP) |
+| 8 | [zhukov/opus-recorder](https://github.com/zhukov/opus-recorder) | [zhukov (@zhukov)](https://github.com/zhukov) | 2 | [View Repository](https://github.com/zhukov/opus-recorder) |
+| 9 | [shack2/ByPassBehinder](https://github.com/shack2/ByPassBehinder) | [shack2 (@shack2)](https://github.com/shack2) | 1 | [View Repository](https://github.com/shack2/ByPassBehinder) |
+| 10 | [shack2/SJavaWebManage](https://github.com/shack2/SJavaWebManage) | [shack2 (@shack2)](https://github.com/shack2) | 1 | [View Repository](https://github.com/shack2/SJavaWebManage) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +93,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,833 | 49 days |
-| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
-| 4 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | 1 day |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 3 | [@shack2](https://github.com/shack2) | 25 | 2 days |
+| 4 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +106,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 2 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
-| 3 | [Leo (@ltebean)](https://github.com/ltebean) | 763 | Public profile |
-| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [@shack2](https://github.com/shack2) | 2,027 | Public profile |
+| 2 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 1,610 | Public profile |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +119,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
-| 2 | [Leo (@ltebean)](https://github.com/ltebean) | 1 | Public profile |
-| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
-| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
+| 1 | [@shack2](https://github.com/shack2) | 2 | Public profile |
+| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 4 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
