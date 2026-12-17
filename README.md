@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 17, 2026 (UTC) |
-| Last successful update | 2026-12-17 02:21 UTC |
-| Indexed active public repositories | 32 |
-| Active developers | 4 |
-| Active developers with star-history data | 2 |
+| Last successful update | 2026-12-17 09:43 UTC |
+| Indexed active public repositories | 176 |
+| Active developers | 7 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -63,8 +63,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
 | 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 3 | [@shack2](https://github.com/shack2) | 2 days | 25 |
-| 4 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 1 day | 1 |
+| 3 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 6 days | 186 |
+| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 36 |
+| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 3 days | 21 |
+| 6 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 day | 1 |
+| 7 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -74,16 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [shack2/SNETCracker](https://github.com/shack2/SNETCracker) | [shack2 (@shack2)](https://github.com/shack2) | 134 | [View Repository](https://github.com/shack2/SNETCracker) |
-| 2 | [zhukov/webogram](https://github.com/zhukov/webogram) | [zhukov (@zhukov)](https://github.com/zhukov) | 84 | [View Repository](https://github.com/zhukov/webogram) |
-| 3 | [shack2/SuperSQLInjection](https://github.com/shack2/SuperSQLInjection) | [shack2 (@shack2)](https://github.com/shack2) | 26 | [View Repository](https://github.com/shack2/SuperSQLInjection) |
-| 4 | [shack2/javaserializetools](https://github.com/shack2/javaserializetools) | [shack2 (@shack2)](https://github.com/shack2) | 21 | [View Repository](https://github.com/shack2/javaserializetools) |
-| 5 | [shack2/skyscorpion](https://github.com/shack2/skyscorpion) | [shack2 (@shack2)](https://github.com/shack2) | 3 | [View Repository](https://github.com/shack2/skyscorpion) |
-| 6 | [shack2/Struts2VulsTools](https://github.com/shack2/Struts2VulsTools) | [shack2 (@shack2)](https://github.com/shack2) | 3 | [View Repository](https://github.com/shack2/Struts2VulsTools) |
-| 7 | [shack2/NewRDP](https://github.com/shack2/NewRDP) | [shack2 (@shack2)](https://github.com/shack2) | 2 | [View Repository](https://github.com/shack2/NewRDP) |
-| 8 | [zhukov/opus-recorder](https://github.com/zhukov/opus-recorder) | [zhukov (@zhukov)](https://github.com/zhukov) | 2 | [View Repository](https://github.com/zhukov/opus-recorder) |
-| 9 | [shack2/ByPassBehinder](https://github.com/shack2/ByPassBehinder) | [shack2 (@shack2)](https://github.com/shack2) | 1 | [View Repository](https://github.com/shack2/ByPassBehinder) |
-| 10 | [shack2/SJavaWebManage](https://github.com/shack2/SJavaWebManage) | [shack2 (@shack2)](https://github.com/shack2) | 1 | [View Repository](https://github.com/shack2/SJavaWebManage) |
+| 1 | [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 193 | [View Repository](https://github.com/DeathKing/Learning-SICP) |
+| 2 | [anhkgg/SuperRDP](https://github.com/anhkgg/SuperRDP) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 154 | [View Repository](https://github.com/anhkgg/SuperRDP) |
+| 3 | [anhkgg/SuperWeChatPC](https://github.com/anhkgg/SuperWeChatPC) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 93 | [View Repository](https://github.com/anhkgg/SuperWeChatPC) |
+| 4 | [anhkgg/SuperDllHijack](https://github.com/anhkgg/SuperDllHijack) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 48 | [View Repository](https://github.com/anhkgg/SuperDllHijack) |
+| 5 | [DeathKing/LaTeX-Template-Cn](https://github.com/DeathKing/LaTeX-Template-Cn) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 25 | [View Repository](https://github.com/DeathKing/LaTeX-Template-Cn) |
+| 6 | [guobinhit/mysql-tutorial](https://github.com/guobinhit/mysql-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 18 | [View Repository](https://github.com/guobinhit/mysql-tutorial) |
+| 7 | [anhkgg/awesome-windbg-extensions](https://github.com/anhkgg/awesome-windbg-extensions) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 16 | [View Repository](https://github.com/anhkgg/awesome-windbg-extensions) |
+| 8 | [guobinhit/intellij-idea-tutorial](https://github.com/guobinhit/intellij-idea-tutorial) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 12 | [View Repository](https://github.com/guobinhit/intellij-idea-tutorial) |
+| 9 | [guobinhit/cg-blog](https://github.com/guobinhit/cg-blog) | [guobinhit (@guobinhit)](https://github.com/guobinhit) | 11 | [View Repository](https://github.com/guobinhit/cg-blog) |
+| 10 | [anhkgg/awesome-wechat-technology](https://github.com/anhkgg/awesome-wechat-technology) | [anhkgg (@anhkgg)](https://github.com/anhkgg) | 8 | [View Repository](https://github.com/anhkgg/awesome-wechat-technology) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,8 +98,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
 | 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 3 | [@shack2](https://github.com/shack2) | 25 | 2 days |
-| 4 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 1 | 1 day |
+| 3 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 186 | 6 days |
+| 4 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 4 days |
+| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 21 | 3 days |
+| 6 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 2 | 1 day |
+| 7 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -106,10 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@shack2](https://github.com/shack2) | 2,027 | Public profile |
-| 2 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 1,610 | Public profile |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1,035 | Public profile |
+| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
+| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 914 | Public profile |
+| 4 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 871 | Public profile |
+| 5 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 845 | Public profile |
+| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 7 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -119,10 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@shack2](https://github.com/shack2) | 2 | Public profile |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
-| 4 | [Igor Zhukov (@zhukov)](https://github.com/zhukov) | 0 | Public profile |
+| 1 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1 | Public profile |
+| 2 | [GUO BIN (@guobinhit)](https://github.com/guobinhit) | 1 | Public profile |
+| 3 | [Anhkgg (@anhkgg)](https://github.com/anhkgg) | 0 | Public profile |
+| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 6 | [Vasco Lavos (@Vazkii)](https://github.com/Vazkii) | 0 | Public profile |
+| 7 | [WEMOS Electronics (@wemos)](https://github.com/wemos) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
