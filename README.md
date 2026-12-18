@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 18, 2026 (UTC) |
-| Last successful update | 2026-12-18 13:48 UTC |
-| Indexed active public repositories | 93 |
-| Active developers | 2 |
-| Active developers with star-history data | 1 |
+| Last successful update | 2026-12-18 18:51 UTC |
+| Indexed active public repositories | 184 |
+| Active developers | 5 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,8 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 2 | [molon (@molon)](https://github.com/molon) | 11 days | 373 |
+| 1 | [@adammyhre](https://github.com/adammyhre) | 2 days | 17 |
+| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 1 day | 11 |
+| 3 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 day | 1 |
+| 4 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 1 day | 2 |
+| 5 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -72,7 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [molon/hunkwise](https://github.com/molon/hunkwise) | [molon (@molon)](https://github.com/molon) | 96 | [View Repository](https://github.com/molon/hunkwise) |
+| 1 | [adammyhre/Unity-Utils](https://github.com/adammyhre/Unity-Utils) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 171 | [View Repository](https://github.com/adammyhre/Unity-Utils) |
+| 2 | [dhg/Skeleton](https://github.com/dhg/Skeleton) | [dhg (@dhg)](https://github.com/dhg) | 103 | [View Repository](https://github.com/dhg/Skeleton) |
+| 3 | [adammyhre/Unity-Event-Bus](https://github.com/adammyhre/Unity-Event-Bus) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 59 | [View Repository](https://github.com/adammyhre/Unity-Event-Bus) |
+| 4 | [adammyhre/Unity-Environment-Query-System](https://github.com/adammyhre/Unity-Environment-Query-System) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 57 | [View Repository](https://github.com/adammyhre/Unity-Environment-Query-System) |
+| 5 | [adammyhre/Unity-Improved-Timers](https://github.com/adammyhre/Unity-Improved-Timers) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 42 | [View Repository](https://github.com/adammyhre/Unity-Improved-Timers) |
+| 6 | [adammyhre/Unity-Inventory-System](https://github.com/adammyhre/Unity-Inventory-System) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 42 | [View Repository](https://github.com/adammyhre/Unity-Inventory-System) |
+| 7 | [adammyhre/Unity-Hierarchical-StateMachine](https://github.com/adammyhre/Unity-Hierarchical-StateMachine) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 36 | [View Repository](https://github.com/adammyhre/Unity-Hierarchical-StateMachine) |
+| 8 | [adammyhre/Unity-Serialized-Interface](https://github.com/adammyhre/Unity-Serialized-Interface) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 29 | [View Repository](https://github.com/adammyhre/Unity-Serialized-Interface) |
+| 9 | [adammyhre/Advanced-Player-Controller](https://github.com/adammyhre/Advanced-Player-Controller) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 27 | [View Repository](https://github.com/adammyhre/Advanced-Player-Controller) |
+| 10 | [adammyhre/Unity-Utility-AI](https://github.com/adammyhre/Unity-Utility-AI) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 26 | [View Repository](https://github.com/adammyhre/Unity-Utility-AI) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -82,8 +94,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [molon (@molon)](https://github.com/molon) | 373 | 11 days |
+| 1 | [@adammyhre](https://github.com/adammyhre) | 17 | 2 days |
+| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 11 | 1 day |
+| 3 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 2 | 1 day |
+| 4 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 | 1 day |
+| 5 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -93,8 +108,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [molon (@molon)](https://github.com/molon) | 445 | Public profile |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [@adammyhre](https://github.com/adammyhre) | 1,941 | Public profile |
+| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 1,935 | Public profile |
+| 3 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
+| 4 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1,557 | Public profile |
+| 5 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 1,541 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -104,8 +122,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [molon (@molon)](https://github.com/molon) | 8 | Public profile |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 1 | [@adammyhre](https://github.com/adammyhre) | 5 | Public profile |
+| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 4 | Public profile |
+| 3 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 0 | Public profile |
+| 4 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 0 | Public profile |
+| 5 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
