@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 18, 2026 (UTC) |
-| Last successful update | 2026-12-18 00:30 UTC |
-| Indexed active public repositories | 213 |
+| Last successful update | 2026-12-18 06:32 UTC |
+| Indexed active public repositories | 335 |
 | Active developers | 6 |
-| Active developers with star-history data | 6 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,12 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [JimSC (@jimdevops19)](https://github.com/jimdevops19) | 12 days | 276 |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 4 days | 36 |
-| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 day | 1 |
-| 4 | [loying (@loyinglin)](https://github.com/loyinglin) | 1 day | 4 |
-| 5 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 1 day | 2 |
-| 6 | [Sarah Purohit (@winocm)](https://github.com/winocm) | 1 day | 1 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 2 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 3 days | 47 |
+| 3 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 3 days | 99 |
+| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 3 days | 27 |
+| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 2 days | 21 |
+| 6 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 193 | [View Repository](https://github.com/DeathKing/Learning-SICP) |
-| 2 | [jimdevops19/PythonOOP](https://github.com/jimdevops19/PythonOOP) | [jimdevops19 (@jimdevops19)](https://github.com/jimdevops19) | 33 | [View Repository](https://github.com/jimdevops19/PythonOOP) |
-| 3 | [DeathKing/LaTeX-Template-Cn](https://github.com/DeathKing/LaTeX-Template-Cn) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 25 | [View Repository](https://github.com/DeathKing/LaTeX-Template-Cn) |
-| 4 | [TritonHo/slides](https://github.com/TritonHo/slides) | [TritonHo (@TritonHo)](https://github.com/TritonHo) | 16 | [View Repository](https://github.com/TritonHo/slides) |
-| 5 | [loyinglin/LearnMetal](https://github.com/loyinglin/LearnMetal) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 12 | [View Repository](https://github.com/loyinglin/LearnMetal) |
-| 6 | [jimdevops19/FlaskSeries](https://github.com/jimdevops19/FlaskSeries) | [jimdevops19 (@jimdevops19)](https://github.com/jimdevops19) | 10 | [View Repository](https://github.com/jimdevops19/FlaskSeries) |
-| 7 | [DeathKing/hit-oslab](https://github.com/DeathKing/hit-oslab) | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 8 | [View Repository](https://github.com/DeathKing/hit-oslab) |
-| 8 | [loyinglin/LearnOpenGLES](https://github.com/loyinglin/LearnOpenGLES) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 8 | [View Repository](https://github.com/loyinglin/LearnOpenGLES) |
-| 9 | [loyinglin/LearnVideoToolBox](https://github.com/loyinglin/LearnVideoToolBox) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 7 | [View Repository](https://github.com/loyinglin/LearnVideoToolBox) |
-| 10 | [jimdevops19/PythonCrashCourse](https://github.com/jimdevops19/PythonCrashCourse) | [jimdevops19 (@jimdevops19)](https://github.com/jimdevops19) | 6 | [View Repository](https://github.com/jimdevops19/PythonCrashCourse) |
+| 1 | [MrXujiang/h5-Dooring](https://github.com/MrXujiang/h5-Dooring) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 229 | [View Repository](https://github.com/MrXujiang/h5-Dooring) |
+| 2 | [MrXujiang/HiCAD](https://github.com/MrXujiang/HiCAD) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 217 | [View Repository](https://github.com/MrXujiang/HiCAD) |
+| 3 | [luisguiserrano/manning](https://github.com/luisguiserrano/manning) | [luisguiserrano (@luisguiserrano)](https://github.com/luisguiserrano) | 155 | [View Repository](https://github.com/luisguiserrano/manning) |
+| 4 | [MrXujiang/pxcharts](https://github.com/MrXujiang/pxcharts) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 155 | [View Repository](https://github.com/MrXujiang/pxcharts) |
+| 5 | [MrXujiang/ApexForge](https://github.com/MrXujiang/ApexForge) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 149 | [View Repository](https://github.com/MrXujiang/ApexForge) |
+| 6 | [MrXujiang/pxcharts-vue](https://github.com/MrXujiang/pxcharts-vue) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 120 | [View Repository](https://github.com/MrXujiang/pxcharts-vue) |
+| 7 | [PaulSec/awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 102 | [View Repository](https://github.com/PaulSec/awesome-sec-talks) |
+| 8 | [PaulSec/Shodan.io-mobile-app](https://github.com/PaulSec/Shodan.io-mobile-app) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 84 | [View Repository](https://github.com/PaulSec/Shodan.io-mobile-app) |
+| 9 | [MrXujiang/opne-aureka](https://github.com/MrXujiang/opne-aureka) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 72 | [View Repository](https://github.com/MrXujiang/opne-aureka) |
+| 10 | [MrXujiang/NO-CRM](https://github.com/MrXujiang/NO-CRM) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 66 | [View Repository](https://github.com/MrXujiang/NO-CRM) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [JimSC (@jimdevops19)](https://github.com/jimdevops19) | 276 | 12 days |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 36 | 4 days |
-| 3 | [loying (@loyinglin)](https://github.com/loyinglin) | 4 | 1 day |
-| 4 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 2 | 1 day |
-| 5 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | 1 day |
-| 6 | [Sarah Purohit (@winocm)](https://github.com/winocm) | 1 | 1 day |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 2 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 99 | 3 days |
+| 3 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 47 | 3 days |
+| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 27 | 3 days |
+| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 21 | 2 days |
+| 6 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 1,541 | Public profile |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1,011 | Public profile |
-| 3 | [loying (@loyinglin)](https://github.com/loyinglin) | 976 | Public profile |
-| 4 | [JimSC (@jimdevops19)](https://github.com/jimdevops19) | 971 | Public profile |
-| 5 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 915 | Public profile |
-| 6 | [Sarah Purohit (@winocm)](https://github.com/winocm) | 862 | Public profile |
+| 1 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 2,104 | Public profile |
+| 2 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 1,882 | Public profile |
+| 3 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 1,466 | Public profile |
+| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 1,444 | Public profile |
+| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 1,294 | Public profile |
+| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [JimSC (@jimdevops19)](https://github.com/jimdevops19) | 2 | Public profile |
-| 2 | [DeathKing (@DeathKing)](https://github.com/DeathKing) | 1 | Public profile |
-| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | Public profile |
-| 4 | [loying (@loyinglin)](https://github.com/loyinglin) | 0 | Public profile |
-| 5 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 0 | Public profile |
-| 6 | [Sarah Purohit (@winocm)](https://github.com/winocm) | 0 | Public profile |
+| 1 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 10 | Public profile |
+| 2 | [Paul (@PaulSec)](https://github.com/PaulSec) | 5 | Public profile |
+| 3 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 1 | Public profile |
+| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 0 | Public profile |
+| 6 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
