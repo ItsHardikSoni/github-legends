@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 18, 2026 (UTC) |
-| Last successful update | 2026-12-18 06:32 UTC |
-| Indexed active public repositories | 335 |
-| Active developers | 6 |
-| Active developers with star-history data | 5 |
+| Last successful update | 2026-12-18 13:48 UTC |
+| Indexed active public repositories | 93 |
+| Active developers | 2 |
+| Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,12 +61,8 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 2 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 3 days | 47 |
-| 3 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 3 days | 99 |
-| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 3 days | 27 |
-| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 2 days | 21 |
-| 6 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 1 day | 1 |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 2 | [molon (@molon)](https://github.com/molon) | 11 days | 373 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +72,7 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [MrXujiang/h5-Dooring](https://github.com/MrXujiang/h5-Dooring) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 229 | [View Repository](https://github.com/MrXujiang/h5-Dooring) |
-| 2 | [MrXujiang/HiCAD](https://github.com/MrXujiang/HiCAD) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 217 | [View Repository](https://github.com/MrXujiang/HiCAD) |
-| 3 | [luisguiserrano/manning](https://github.com/luisguiserrano/manning) | [luisguiserrano (@luisguiserrano)](https://github.com/luisguiserrano) | 155 | [View Repository](https://github.com/luisguiserrano/manning) |
-| 4 | [MrXujiang/pxcharts](https://github.com/MrXujiang/pxcharts) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 155 | [View Repository](https://github.com/MrXujiang/pxcharts) |
-| 5 | [MrXujiang/ApexForge](https://github.com/MrXujiang/ApexForge) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 149 | [View Repository](https://github.com/MrXujiang/ApexForge) |
-| 6 | [MrXujiang/pxcharts-vue](https://github.com/MrXujiang/pxcharts-vue) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 120 | [View Repository](https://github.com/MrXujiang/pxcharts-vue) |
-| 7 | [PaulSec/awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 102 | [View Repository](https://github.com/PaulSec/awesome-sec-talks) |
-| 8 | [PaulSec/Shodan.io-mobile-app](https://github.com/PaulSec/Shodan.io-mobile-app) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 84 | [View Repository](https://github.com/PaulSec/Shodan.io-mobile-app) |
-| 9 | [MrXujiang/opne-aureka](https://github.com/MrXujiang/opne-aureka) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 72 | [View Repository](https://github.com/MrXujiang/opne-aureka) |
-| 10 | [MrXujiang/NO-CRM](https://github.com/MrXujiang/NO-CRM) | [MrXujiang (@MrXujiang)](https://github.com/MrXujiang) | 66 | [View Repository](https://github.com/MrXujiang/NO-CRM) |
+| 1 | [molon/hunkwise](https://github.com/molon/hunkwise) | [molon (@molon)](https://github.com/molon) | 96 | [View Repository](https://github.com/molon/hunkwise) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +82,8 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 2 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 99 | 3 days |
-| 3 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 47 | 3 days |
-| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 27 | 3 days |
-| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 21 | 2 days |
-| 6 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [molon (@molon)](https://github.com/molon) | 373 | 11 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +93,8 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 2,104 | Public profile |
-| 2 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 1,882 | Public profile |
-| 3 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 1,466 | Public profile |
-| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 1,444 | Public profile |
-| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 1,294 | Public profile |
-| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [molon (@molon)](https://github.com/molon) | 445 | Public profile |
+| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +104,8 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [徐小夕 (@MrXujiang)](https://github.com/MrXujiang) | 10 | Public profile |
-| 2 | [Paul (@PaulSec)](https://github.com/PaulSec) | 5 | Public profile |
-| 3 | [Luis Serrano (@luisguiserrano)](https://github.com/luisguiserrano) | 1 | Public profile |
-| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 0 | Public profile |
-| 6 | [Zhiping Yang (@ouyangzhiping)](https://github.com/ouyangzhiping) | 0 | Public profile |
+| 1 | [molon (@molon)](https://github.com/molon) | 8 | Public profile |
+| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
