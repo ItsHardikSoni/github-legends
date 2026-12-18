@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 18, 2026 (UTC) |
-| Last successful update | 2026-12-18 18:51 UTC |
-| Indexed active public repositories | 184 |
+| Last successful update | 2026-12-18 22:44 UTC |
+| Indexed active public repositories | 135 |
 | Active developers | 5 |
-| Active developers with star-history data | 5 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@adammyhre](https://github.com/adammyhre) | 2 days | 17 |
-| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 1 day | 11 |
-| 3 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 day | 1 |
-| 4 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 1 day | 2 |
-| 5 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 482 |
+| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 3 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 5 days | 40 |
+| 4 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 3 days | 29 |
+| 5 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [adammyhre/Unity-Utils](https://github.com/adammyhre/Unity-Utils) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 171 | [View Repository](https://github.com/adammyhre/Unity-Utils) |
-| 2 | [dhg/Skeleton](https://github.com/dhg/Skeleton) | [dhg (@dhg)](https://github.com/dhg) | 103 | [View Repository](https://github.com/dhg/Skeleton) |
-| 3 | [adammyhre/Unity-Event-Bus](https://github.com/adammyhre/Unity-Event-Bus) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 59 | [View Repository](https://github.com/adammyhre/Unity-Event-Bus) |
-| 4 | [adammyhre/Unity-Environment-Query-System](https://github.com/adammyhre/Unity-Environment-Query-System) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 57 | [View Repository](https://github.com/adammyhre/Unity-Environment-Query-System) |
-| 5 | [adammyhre/Unity-Improved-Timers](https://github.com/adammyhre/Unity-Improved-Timers) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 42 | [View Repository](https://github.com/adammyhre/Unity-Improved-Timers) |
-| 6 | [adammyhre/Unity-Inventory-System](https://github.com/adammyhre/Unity-Inventory-System) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 42 | [View Repository](https://github.com/adammyhre/Unity-Inventory-System) |
-| 7 | [adammyhre/Unity-Hierarchical-StateMachine](https://github.com/adammyhre/Unity-Hierarchical-StateMachine) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 36 | [View Repository](https://github.com/adammyhre/Unity-Hierarchical-StateMachine) |
-| 8 | [adammyhre/Unity-Serialized-Interface](https://github.com/adammyhre/Unity-Serialized-Interface) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 29 | [View Repository](https://github.com/adammyhre/Unity-Serialized-Interface) |
-| 9 | [adammyhre/Advanced-Player-Controller](https://github.com/adammyhre/Advanced-Player-Controller) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 27 | [View Repository](https://github.com/adammyhre/Advanced-Player-Controller) |
-| 10 | [adammyhre/Unity-Utility-AI](https://github.com/adammyhre/Unity-Utility-AI) | [adammyhre (@adammyhre)](https://github.com/adammyhre) | 26 | [View Repository](https://github.com/adammyhre/Unity-Utility-AI) |
+| 1 | [thibo73800/metacar](https://github.com/thibo73800/metacar) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 4 | [View Repository](https://github.com/thibo73800/metacar) |
+| 2 | [saishkulkarni/a7-ecommerce-api](https://github.com/saishkulkarni/a7-ecommerce-api) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 3 | [View Repository](https://github.com/saishkulkarni/a7-ecommerce-api) |
+| 3 | [saishkulkarni/microservices-practice-java](https://github.com/saishkulkarni/microservices-practice-java) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 2 | [View Repository](https://github.com/saishkulkarni/microservices-practice-java) |
+| 4 | [saishkulkarni/quizapp-springboot-jsp](https://github.com/saishkulkarni/quizapp-springboot-jsp) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 2 | [View Repository](https://github.com/saishkulkarni/quizapp-springboot-jsp) |
+| 5 | [saishkulkarni/saishkulkarni](https://github.com/saishkulkarni/saishkulkarni) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 2 | [View Repository](https://github.com/saishkulkarni/saishkulkarni) |
+| 6 | [thibo73800/aihub](https://github.com/thibo73800/aihub) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 2 | [View Repository](https://github.com/thibo73800/aihub) |
+| 7 | [thibo73800/capsnet-traffic-sign-classifier](https://github.com/thibo73800/capsnet-traffic-sign-classifier) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 2 | [View Repository](https://github.com/thibo73800/capsnet-traffic-sign-classifier) |
+| 8 | [itsksaurabh/go-grpc-examples](https://github.com/itsksaurabh/go-grpc-examples) | [itsksaurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 1 | [View Repository](https://github.com/itsksaurabh/go-grpc-examples) |
+| 9 | [itsksaurabh/IFSC-Search](https://github.com/itsksaurabh/IFSC-Search) | [itsksaurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 1 | [View Repository](https://github.com/itsksaurabh/IFSC-Search) |
+| 10 | [saishkulkarni/book-my-ticket-springboot-thymeleaf](https://github.com/saishkulkarni/book-my-ticket-springboot-thymeleaf) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 1 | [View Repository](https://github.com/saishkulkarni/book-my-ticket-springboot-thymeleaf) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +94,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@adammyhre](https://github.com/adammyhre) | 17 | 2 days |
-| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 11 | 1 day |
-| 3 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 2 | 1 day |
-| 4 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 | 1 day |
-| 5 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 482 | 16 days |
+| 3 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 40 | 5 days |
+| 4 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 29 | 3 days |
+| 5 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +108,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@adammyhre](https://github.com/adammyhre) | 1,941 | Public profile |
-| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 1,935 | Public profile |
-| 3 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
-| 4 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1,557 | Public profile |
-| 5 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 1,541 | Public profile |
+| 1 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 584 | Public profile |
+| 2 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 582 | Public profile |
+| 3 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 486 | Public profile |
+| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 5 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +122,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@adammyhre](https://github.com/adammyhre) | 5 | Public profile |
-| 2 | [Dave Gamache (@dhg)](https://github.com/dhg) | 4 | Public profile |
-| 3 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 0 | Public profile |
-| 4 | [Triton Ho (@TritonHo)](https://github.com/TritonHo) | 0 | Public profile |
-| 5 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
+| 1 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 3 | Public profile |
+| 2 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 1 | Public profile |
+| 3 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 4 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 0 | Public profile |
+| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
