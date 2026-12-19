@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 19, 2026 (UTC) |
-| Last successful update | 2026-12-19 07:50 UTC |
-| Indexed active public repositories | 93 |
-| Active developers | 6 |
-| Active developers with star-history data | 4 |
+| Last successful update | 2026-12-19 14:06 UTC |
+| Indexed active public repositories | 2,066 |
+| Active developers | 12 |
+| Active developers with star-history data | 9 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,12 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 42 days | 4,263 |
-| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 34 days | 5,104 |
-| 3 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 4 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 2 days | 23 |
-| 5 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 1 day | 32 |
-| 6 | [loying (@loyinglin)](https://github.com/loyinglin) | 1 day | 4 |
+| 1 | [André Staltz (@staltz)](https://github.com/staltz) | 119 days | 5,605 |
+| 2 | [Andrey Sitnik (@ai)](https://github.com/ai) | 90 days | 5,175 |
+| 3 | [Chris Banes (@chrisbanes)](https://github.com/chrisbanes) | 90 days | 7,414 |
+| 4 | [Xinchen Hui (@laruence)](https://github.com/laruence) | 44 days | 826 |
+| 5 | [Glaucia Lemos (@glaucia86)](https://github.com/glaucia86) | 15 days | 2,710 |
+| 6 | [Scott Moss (@Hendrixer)](https://github.com/Hendrixer) | 12 days | 589 |
+| 7 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 8 | [Jamie Kyle (@jamiebuilds)](https://github.com/jamiebuilds) | 6 days | 435 |
+| 9 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
+| 10 | [Coding Stella (@codingstella)](https://github.com/codingstella) | 1 day | 10 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [blueberrymusic/Deep-Learning-A-Visual-Approach](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 30 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) |
-| 2 | [loyinglin/LearnMetal](https://github.com/loyinglin/LearnMetal) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 12 | [View Repository](https://github.com/loyinglin/LearnMetal) |
-| 3 | [loyinglin/LearnOpenGLES](https://github.com/loyinglin/LearnOpenGLES) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 8 | [View Repository](https://github.com/loyinglin/LearnOpenGLES) |
-| 4 | [loyinglin/LearnVideoToolBox](https://github.com/loyinglin/LearnVideoToolBox) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 7 | [View Repository](https://github.com/loyinglin/LearnVideoToolBox) |
-| 5 | [blueberrymusic/Deep-Learning-Resources](https://github.com/blueberrymusic/Deep-Learning-Resources) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 5 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-Resources) |
-| 6 | [blueberrymusic/2D-Animation-and-Interaction](https://github.com/blueberrymusic/2D-Animation-and-Interaction) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/2D-Animation-and-Interaction) |
-| 7 | [blueberrymusic/DeepLearning-FromBasics-1st-Edition](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) |
-| 8 | [blueberrymusic/Quantum-Computing-Book](https://github.com/blueberrymusic/Quantum-Computing-Book) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | [View Repository](https://github.com/blueberrymusic/Quantum-Computing-Book) |
-| 9 | [DesislavaTopuzakova/Exam-Preparation-Foody](https://github.com/DesislavaTopuzakova/Exam-Preparation-Foody) | [DesislavaTopuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 1 | [View Repository](https://github.com/DesislavaTopuzakova/Exam-Preparation-Foody) |
-| 10 | [DesislavaTopuzakova/Java-Fundamentals-January-2024](https://github.com/DesislavaTopuzakova/Java-Fundamentals-January-2024) | [DesislavaTopuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 1 | [View Repository](https://github.com/DesislavaTopuzakova/Java-Fundamentals-January-2024) |
+| 1 | [chrisbanes/skills](https://github.com/chrisbanes/skills) | [chrisbanes (@chrisbanes)](https://github.com/chrisbanes) | 1,200 | [View Repository](https://github.com/chrisbanes/skills) |
+| 2 | [ai/nanoid](https://github.com/ai/nanoid) | [ai (@ai)](https://github.com/ai) | 933 | [View Repository](https://github.com/ai/nanoid) |
+| 3 | [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) | [codingstella (@codingstella)](https://github.com/codingstella) | 796 | [View Repository](https://github.com/codingstella/Lightswind-UI-Library) |
+| 4 | [chrisbanes/haze](https://github.com/chrisbanes/haze) | [chrisbanes (@chrisbanes)](https://github.com/chrisbanes) | 743 | [View Repository](https://github.com/chrisbanes/haze) |
+| 5 | [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | [jamiebuilds (@jamiebuilds)](https://github.com/jamiebuilds) | 367 | [View Repository](https://github.com/jamiebuilds/the-super-tiny-compiler) |
+| 6 | [ai/easings.net](https://github.com/ai/easings.net) | [ai (@ai)](https://github.com/ai) | 299 | [View Repository](https://github.com/ai/easings.net) |
+| 7 | [ai/size-limit](https://github.com/ai/size-limit) | [ai (@ai)](https://github.com/ai) | 262 | [View Repository](https://github.com/ai/size-limit) |
+| 8 | [Hendrixer/ai-engineering-fundamentals](https://github.com/Hendrixer/ai-engineering-fundamentals) | [Hendrixer (@Hendrixer)](https://github.com/Hendrixer) | 223 | [View Repository](https://github.com/Hendrixer/ai-engineering-fundamentals) |
+| 9 | [jamiebuilds/tinykeys](https://github.com/jamiebuilds/tinykeys) | [jamiebuilds (@jamiebuilds)](https://github.com/jamiebuilds) | 185 | [View Repository](https://github.com/jamiebuilds/tinykeys) |
+| 10 | [Hendrixer/harness-engineering](https://github.com/Hendrixer/harness-engineering) | [Hendrixer (@Hendrixer)](https://github.com/Hendrixer) | 140 | [View Repository](https://github.com/Hendrixer/harness-engineering) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +99,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 5,104 | 34 days |
-| 3 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 4,263 | 42 days |
-| 4 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 32 | 1 day |
-| 5 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 23 | 2 days |
-| 6 | [loying (@loyinglin)](https://github.com/loyinglin) | 4 | 1 day |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [Chris Banes (@chrisbanes)](https://github.com/chrisbanes) | 7,414 | 90 days |
+| 3 | [André Staltz (@staltz)](https://github.com/staltz) | 5,605 | 119 days |
+| 4 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
+| 5 | [Andrey Sitnik (@ai)](https://github.com/ai) | 5,175 | 90 days |
+| 6 | [Glaucia Lemos (@glaucia86)](https://github.com/glaucia86) | 2,710 | 15 days |
+| 7 | [Xinchen Hui (@laruence)](https://github.com/laruence) | 826 | 44 days |
+| 8 | [Scott Moss (@Hendrixer)](https://github.com/Hendrixer) | 589 | 12 days |
+| 9 | [Jamie Kyle (@jamiebuilds)](https://github.com/jamiebuilds) | 435 | 6 days |
+| 10 | [Jeffrey Way (@JeffreyWay)](https://github.com/JeffreyWay) | 16 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [loying (@loyinglin)](https://github.com/loyinglin) | 976 | Public profile |
-| 2 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 806 | Public profile |
-| 3 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 731 | Public profile |
-| 4 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 687 | Public profile |
-| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
-| 6 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 1 | Public profile |
+| 1 | [Chris Banes (@chrisbanes)](https://github.com/chrisbanes) | 18,951 | Public profile |
+| 2 | [Jeffrey Way (@JeffreyWay)](https://github.com/JeffreyWay) | 17,280 | Public profile |
+| 3 | [Xinchen Hui (@laruence)](https://github.com/laruence) | 12,242 | Public profile |
+| 4 | [Andrey Sitnik (@ai)](https://github.com/ai) | 10,230 | Public profile |
+| 5 | [Jamie Kyle (@jamiebuilds)](https://github.com/jamiebuilds) | 8,910 | Public profile |
+| 6 | [André Staltz (@staltz)](https://github.com/staltz) | 6,025 | Public profile |
+| 7 | [Scott Moss (@Hendrixer)](https://github.com/Hendrixer) | 5,705 | Public profile |
+| 8 | [Glaucia Lemos (@glaucia86)](https://github.com/glaucia86) | 4,570 | Public profile |
+| 9 | [Coding Stella (@codingstella)](https://github.com/codingstella) | 4,225 | Public profile |
+| 10 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 5 | Public profile |
-| 2 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | Public profile |
-| 3 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 0 | Public profile |
-| 4 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 5 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 0 | Public profile |
-| 6 | [loying (@loyinglin)](https://github.com/loyinglin) | 0 | Public profile |
+| 1 | [Glaucia Lemos (@glaucia86)](https://github.com/glaucia86) | 35 | Public profile |
+| 2 | [Chris Banes (@chrisbanes)](https://github.com/chrisbanes) | 12 | Public profile |
+| 3 | [Scott Moss (@Hendrixer)](https://github.com/Hendrixer) | 10 | Public profile |
+| 4 | [Andrey Sitnik (@ai)](https://github.com/ai) | 9 | Public profile |
+| 5 | [André Staltz (@staltz)](https://github.com/staltz) | 7 | Public profile |
+| 6 | [Coding Stella (@codingstella)](https://github.com/codingstella) | 3 | Public profile |
+| 7 | [Xinchen Hui (@laruence)](https://github.com/laruence) | 3 | Public profile |
+| 8 | [Jamie Kyle (@jamiebuilds)](https://github.com/jamiebuilds) | 2 | Public profile |
+| 9 | [Jeffrey Way (@JeffreyWay)](https://github.com/JeffreyWay) | 0 | Public profile |
+| 10 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
