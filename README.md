@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 19, 2026 (UTC) |
-| Last successful update | 2026-12-19 02:05 UTC |
-| Indexed active public repositories | 11 |
-| Active developers | 4 |
-| Active developers with star-history data | 1 |
+| Last successful update | 2026-12-19 07:50 UTC |
+| Indexed active public repositories | 93 |
+| Active developers | 6 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,10 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@cowgirlsz](https://github.com/cowgirlsz) | 35 days | 5,107 |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 2 days | 23 |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
+| 1 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 42 days | 4,263 |
+| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 34 days | 5,104 |
+| 3 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 4 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 2 days | 23 |
+| 5 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 1 day | 32 |
+| 6 | [loying (@loyinglin)](https://github.com/loyinglin) | 1 day | 4 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,10 +77,15 @@ Ranks public repositories by estimated stars gained during the current calendar 
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
 | 1 | [blueberrymusic/Deep-Learning-A-Visual-Approach](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 30 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) |
-| 2 | [blueberrymusic/Deep-Learning-Resources](https://github.com/blueberrymusic/Deep-Learning-Resources) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 5 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-Resources) |
-| 3 | [blueberrymusic/2D-Animation-and-Interaction](https://github.com/blueberrymusic/2D-Animation-and-Interaction) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/2D-Animation-and-Interaction) |
-| 4 | [blueberrymusic/DeepLearning-FromBasics-1st-Edition](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) |
-| 5 | [blueberrymusic/Quantum-Computing-Book](https://github.com/blueberrymusic/Quantum-Computing-Book) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | [View Repository](https://github.com/blueberrymusic/Quantum-Computing-Book) |
+| 2 | [loyinglin/LearnMetal](https://github.com/loyinglin/LearnMetal) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 12 | [View Repository](https://github.com/loyinglin/LearnMetal) |
+| 3 | [loyinglin/LearnOpenGLES](https://github.com/loyinglin/LearnOpenGLES) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 8 | [View Repository](https://github.com/loyinglin/LearnOpenGLES) |
+| 4 | [loyinglin/LearnVideoToolBox](https://github.com/loyinglin/LearnVideoToolBox) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 7 | [View Repository](https://github.com/loyinglin/LearnVideoToolBox) |
+| 5 | [blueberrymusic/Deep-Learning-Resources](https://github.com/blueberrymusic/Deep-Learning-Resources) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 5 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-Resources) |
+| 6 | [blueberrymusic/2D-Animation-and-Interaction](https://github.com/blueberrymusic/2D-Animation-and-Interaction) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/2D-Animation-and-Interaction) |
+| 7 | [blueberrymusic/DeepLearning-FromBasics-1st-Edition](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) |
+| 8 | [blueberrymusic/Quantum-Computing-Book](https://github.com/blueberrymusic/Quantum-Computing-Book) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | [View Repository](https://github.com/blueberrymusic/Quantum-Computing-Book) |
+| 9 | [DesislavaTopuzakova/Exam-Preparation-Foody](https://github.com/DesislavaTopuzakova/Exam-Preparation-Foody) | [DesislavaTopuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 1 | [View Repository](https://github.com/DesislavaTopuzakova/Exam-Preparation-Foody) |
+| 10 | [DesislavaTopuzakova/Java-Fundamentals-January-2024](https://github.com/DesislavaTopuzakova/Java-Fundamentals-January-2024) | [DesislavaTopuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 1 | [View Repository](https://github.com/DesislavaTopuzakova/Java-Fundamentals-January-2024) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -88,10 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [@cowgirlsz](https://github.com/cowgirlsz) | 5,107 | 35 days |
-| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 23 | 2 days |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 5,104 | 34 days |
+| 3 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 4,263 | 42 days |
+| 4 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 32 | 1 day |
+| 5 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 23 | 2 days |
+| 6 | [loying (@loyinglin)](https://github.com/loyinglin) | 4 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -101,10 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 806 | Public profile |
-| 2 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 3 | [@cowgirlsz](https://github.com/cowgirlsz) | 1 | Public profile |
-| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [loying (@loyinglin)](https://github.com/loyinglin) | 976 | Public profile |
+| 2 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 806 | Public profile |
+| 3 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 731 | Public profile |
+| 4 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 687 | Public profile |
+| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 6 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -114,10 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | Public profile |
-| 2 | [@cowgirlsz](https://github.com/cowgirlsz) | 0 | Public profile |
-| 3 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 1 | [Desislava Topuzakova (@DesislavaTopuzakova)](https://github.com/DesislavaTopuzakova) | 5 | Public profile |
+| 2 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | Public profile |
+| 3 | [Adam Smith (@7E2678562852987564757825)](https://github.com/7E2678562852987564757825) | 0 | Public profile |
+| 4 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 5 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 0 | Public profile |
+| 6 | [loying (@loyinglin)](https://github.com/loyinglin) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
