@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 18, 2026 (UTC) |
-| Last successful update | 2026-12-18 22:44 UTC |
-| Indexed active public repositories | 135 |
-| Active developers | 5 |
-| Active developers with star-history data | 3 |
+| Data updated through | December 19, 2026 (UTC) |
+| Last successful update | 2026-12-19 02:05 UTC |
+| Indexed active public repositories | 11 |
+| Active developers | 4 |
+| Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 482 |
-| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
-| 3 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 5 days | 40 |
-| 4 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 3 days | 29 |
-| 5 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 1 day | 2 |
+| 1 | [@cowgirlsz](https://github.com/cowgirlsz) | 35 days | 5,107 |
+| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 2 days | 23 |
+| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +74,11 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [thibo73800/metacar](https://github.com/thibo73800/metacar) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 4 | [View Repository](https://github.com/thibo73800/metacar) |
-| 2 | [saishkulkarni/a7-ecommerce-api](https://github.com/saishkulkarni/a7-ecommerce-api) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 3 | [View Repository](https://github.com/saishkulkarni/a7-ecommerce-api) |
-| 3 | [saishkulkarni/microservices-practice-java](https://github.com/saishkulkarni/microservices-practice-java) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 2 | [View Repository](https://github.com/saishkulkarni/microservices-practice-java) |
-| 4 | [saishkulkarni/quizapp-springboot-jsp](https://github.com/saishkulkarni/quizapp-springboot-jsp) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 2 | [View Repository](https://github.com/saishkulkarni/quizapp-springboot-jsp) |
-| 5 | [saishkulkarni/saishkulkarni](https://github.com/saishkulkarni/saishkulkarni) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 2 | [View Repository](https://github.com/saishkulkarni/saishkulkarni) |
-| 6 | [thibo73800/aihub](https://github.com/thibo73800/aihub) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 2 | [View Repository](https://github.com/thibo73800/aihub) |
-| 7 | [thibo73800/capsnet-traffic-sign-classifier](https://github.com/thibo73800/capsnet-traffic-sign-classifier) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 2 | [View Repository](https://github.com/thibo73800/capsnet-traffic-sign-classifier) |
-| 8 | [itsksaurabh/go-grpc-examples](https://github.com/itsksaurabh/go-grpc-examples) | [itsksaurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 1 | [View Repository](https://github.com/itsksaurabh/go-grpc-examples) |
-| 9 | [itsksaurabh/IFSC-Search](https://github.com/itsksaurabh/IFSC-Search) | [itsksaurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 1 | [View Repository](https://github.com/itsksaurabh/IFSC-Search) |
-| 10 | [saishkulkarni/book-my-ticket-springboot-thymeleaf](https://github.com/saishkulkarni/book-my-ticket-springboot-thymeleaf) | [saishkulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 1 | [View Repository](https://github.com/saishkulkarni/book-my-ticket-springboot-thymeleaf) |
+| 1 | [blueberrymusic/Deep-Learning-A-Visual-Approach](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 30 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) |
+| 2 | [blueberrymusic/Deep-Learning-Resources](https://github.com/blueberrymusic/Deep-Learning-Resources) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 5 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-Resources) |
+| 3 | [blueberrymusic/2D-Animation-and-Interaction](https://github.com/blueberrymusic/2D-Animation-and-Interaction) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/2D-Animation-and-Interaction) |
+| 4 | [blueberrymusic/DeepLearning-FromBasics-1st-Edition](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) |
+| 5 | [blueberrymusic/Quantum-Computing-Book](https://github.com/blueberrymusic/Quantum-Computing-Book) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | [View Repository](https://github.com/blueberrymusic/Quantum-Computing-Book) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +88,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 482 | 16 days |
-| 3 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 40 | 5 days |
-| 4 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 29 | 3 days |
-| 5 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 2 | 1 day |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [@cowgirlsz](https://github.com/cowgirlsz) | 5,107 | 35 days |
+| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 23 | 2 days |
+| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +101,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 584 | Public profile |
-| 2 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 582 | Public profile |
-| 3 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 486 | Public profile |
-| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 5 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 1 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 806 | Public profile |
+| 2 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
+| 3 | [@cowgirlsz](https://github.com/cowgirlsz) | 1 | Public profile |
+| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +114,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Saish Kulkarni (@saishkulkarni)](https://github.com/saishkulkarni) | 3 | Public profile |
-| 2 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 1 | Public profile |
-| 3 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
-| 4 | [Kumar Saurabh (@itsksaurabh)](https://github.com/itsksaurabh) | 0 | Public profile |
-| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 1 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | Public profile |
+| 2 | [@cowgirlsz](https://github.com/cowgirlsz) | 0 | Public profile |
+| 3 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
+| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
