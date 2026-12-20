@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 20, 2026 (UTC) |
-| Last successful update | 2026-12-20 12:17 UTC |
-| Indexed active public repositories | 147 |
+| Last successful update | 2026-12-20 17:21 UTC |
+| Indexed active public repositories | 552 |
 | Active developers | 8 |
-| Active developers with star-history data | 5 |
+| Active developers with star-history data | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,14 +61,14 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Shashank Singhal (@Shashank02051997)](https://github.com/Shashank02051997) | 12 days | 1,412 |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 3 | [Nguyen Duc Hoang (@sunlight3d)](https://github.com/sunlight3d) | 5 days | 148 |
-| 4 | [Ayaka Ikezawa (@ikeay)](https://github.com/ikeay) | 3 days | 129 |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
-| 6 | [Stark (@NLP-LOVE)](https://github.com/NLP-LOVE) | 1 day | 35 |
-| 7 | [@rebeyond](https://github.com/rebeyond) | 1 day | 1 |
-| 8 | [鱼哥 (@smartyuge)](https://github.com/smartyuge) | 1 day | 1 |
+| 1 | [Yotam Mann (@tambien)](https://github.com/tambien) | 341 days | 727 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 3 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 3 days | 27 |
+| 5 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 2 days | 37 |
+| 6 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 2 days | 21 |
+| 7 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 2 days | 11 |
+| 8 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 2 days | 57 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +78,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [NLP-LOVE/ML-NLP](https://github.com/NLP-LOVE/ML-NLP) | [NLP-LOVE (@NLP-LOVE)](https://github.com/NLP-LOVE) | 670 | [View Repository](https://github.com/NLP-LOVE/ML-NLP) |
-| 2 | [rebeyond/Behinder](https://github.com/rebeyond/Behinder) | [rebeyond (@rebeyond)](https://github.com/rebeyond) | 191 | [View Repository](https://github.com/rebeyond/Behinder) |
-| 3 | [NLP-LOVE/Introduction-NLP](https://github.com/NLP-LOVE/Introduction-NLP) | [NLP-LOVE (@NLP-LOVE)](https://github.com/NLP-LOVE) | 31 | [View Repository](https://github.com/NLP-LOVE/Introduction-NLP) |
-| 4 | [rebeyond/memShell](https://github.com/rebeyond/memShell) | [rebeyond (@rebeyond)](https://github.com/rebeyond) | 18 | [View Repository](https://github.com/rebeyond/memShell) |
-| 5 | [smartyuge/LivePlayback](https://github.com/smartyuge/LivePlayback) | [smartyuge (@smartyuge)](https://github.com/smartyuge) | 12 | [View Repository](https://github.com/smartyuge/LivePlayback) |
-| 6 | [Shashank02051997/VegetableOrderUI-Android](https://github.com/Shashank02051997/VegetableOrderUI-Android) | [Shashank02051997 (@Shashank02051997)](https://github.com/Shashank02051997) | 7 | [View Repository](https://github.com/Shashank02051997/VegetableOrderUI-Android) |
-| 7 | [smartyuge/TVSample](https://github.com/smartyuge/TVSample) | [smartyuge (@smartyuge)](https://github.com/smartyuge) | 6 | [View Repository](https://github.com/smartyuge/TVSample) |
-| 8 | [NLP-LOVE/personal-llm-api](https://github.com/NLP-LOVE/personal-llm-api) | [NLP-LOVE (@NLP-LOVE)](https://github.com/NLP-LOVE) | 5 | [View Repository](https://github.com/NLP-LOVE/personal-llm-api) |
-| 9 | [rebeyond/JNDInjector](https://github.com/rebeyond/JNDInjector) | [rebeyond (@rebeyond)](https://github.com/rebeyond) | 5 | [View Repository](https://github.com/rebeyond/JNDInjector) |
-| 10 | [Shashank02051997/LoginUI-Android](https://github.com/Shashank02051997/LoginUI-Android) | [Shashank02051997 (@Shashank02051997)](https://github.com/Shashank02051997) | 5 | [View Repository](https://github.com/Shashank02051997/LoginUI-Android) |
+| 1 | [PaulSec/awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 105 | [View Repository](https://github.com/PaulSec/awesome-sec-talks) |
+| 2 | [PaulSec/Shodan.io-mobile-app](https://github.com/PaulSec/Shodan.io-mobile-app) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 84 | [View Repository](https://github.com/PaulSec/Shodan.io-mobile-app) |
+| 3 | [staudenmeir/laravel-adjacency-list](https://github.com/staudenmeir/laravel-adjacency-list) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 75 | [View Repository](https://github.com/staudenmeir/laravel-adjacency-list) |
+| 4 | [staudenmeir/eloquent-has-many-deep](https://github.com/staudenmeir/eloquent-has-many-deep) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 56 | [View Repository](https://github.com/staudenmeir/eloquent-has-many-deep) |
+| 5 | [netyouli/WHC_ConfuseSoftware](https://github.com/netyouli/WHC_ConfuseSoftware) | [netyouli (@netyouli)](https://github.com/netyouli) | 46 | [View Repository](https://github.com/netyouli/WHC_ConfuseSoftware) |
+| 6 | [PaulSec/twittor](https://github.com/PaulSec/twittor) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 39 | [View Repository](https://github.com/PaulSec/twittor) |
+| 7 | [PaulSec/awesome-windows-domain-hardening](https://github.com/PaulSec/awesome-windows-domain-hardening) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 37 | [View Repository](https://github.com/PaulSec/awesome-windows-domain-hardening) |
+| 8 | [staudenmeir/laravel-cte](https://github.com/staudenmeir/laravel-cte) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 35 | [View Repository](https://github.com/staudenmeir/laravel-cte) |
+| 9 | [staudenmeir/belongs-to-through](https://github.com/staudenmeir/belongs-to-through) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 25 | [View Repository](https://github.com/staudenmeir/belongs-to-through) |
+| 10 | [staudenmeir/eloquent-json-relations](https://github.com/staudenmeir/eloquent-json-relations) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 20 | [View Repository](https://github.com/staudenmeir/eloquent-json-relations) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -97,14 +97,14 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [Shashank Singhal (@Shashank02051997)](https://github.com/Shashank02051997) | 1,412 | 12 days |
-| 3 | [Nguyen Duc Hoang (@sunlight3d)](https://github.com/sunlight3d) | 148 | 5 days |
-| 4 | [Ayaka Ikezawa (@ikeay)](https://github.com/ikeay) | 129 | 3 days |
-| 5 | [Stark (@NLP-LOVE)](https://github.com/NLP-LOVE) | 35 | 1 day |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
-| 7 | [@rebeyond](https://github.com/rebeyond) | 1 | 1 day |
-| 8 | [鱼哥 (@smartyuge)](https://github.com/smartyuge) | 1 | 1 day |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 3 | [Yotam Mann (@tambien)](https://github.com/tambien) | 727 | 341 days |
+| 4 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 57 | 2 days |
+| 5 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 37 | 2 days |
+| 6 | [Paul (@PaulSec)](https://github.com/PaulSec) | 27 | 3 days |
+| 7 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 21 | 2 days |
+| 8 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 11 | 2 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -114,14 +114,14 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@rebeyond](https://github.com/rebeyond) | 1,843 | Public profile |
-| 2 | [Ayaka Ikezawa (@ikeay)](https://github.com/ikeay) | 1,531 | Public profile |
-| 3 | [Shashank Singhal (@Shashank02051997)](https://github.com/Shashank02051997) | 1,371 | Public profile |
-| 4 | [Nguyen Duc Hoang (@sunlight3d)](https://github.com/sunlight3d) | 1,216 | Public profile |
-| 5 | [Stark (@NLP-LOVE)](https://github.com/NLP-LOVE) | 1,146 | Public profile |
-| 6 | [鱼哥 (@smartyuge)](https://github.com/smartyuge) | 1,119 | Public profile |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 1,738 | Public profile |
+| 2 | [Paul (@PaulSec)](https://github.com/PaulSec) | 1,444 | Public profile |
+| 3 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 1,294 | Public profile |
+| 4 | [Yotam Mann (@tambien)](https://github.com/tambien) | 1,188 | Public profile |
+| 5 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 1,076 | Public profile |
+| 6 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 1,016 | Public profile |
+| 7 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 8 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -131,14 +131,14 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Nguyen Duc Hoang (@sunlight3d)](https://github.com/sunlight3d) | 10 | Public profile |
-| 2 | [@rebeyond](https://github.com/rebeyond) | 1 | Public profile |
-| 3 | [鱼哥 (@smartyuge)](https://github.com/smartyuge) | 1 | Public profile |
-| 4 | [Ayaka Ikezawa (@ikeay)](https://github.com/ikeay) | 0 | Public profile |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 6 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
-| 7 | [Stark (@NLP-LOVE)](https://github.com/NLP-LOVE) | 0 | Public profile |
-| 8 | [Shashank Singhal (@Shashank02051997)](https://github.com/Shashank02051997) | 0 | Public profile |
+| 1 | [Paul (@PaulSec)](https://github.com/PaulSec) | 5 | Public profile |
+| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 3 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 0 | Public profile |
+| 4 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 0 | Public profile |
+| 6 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 0 | Public profile |
+| 7 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 0 | Public profile |
+| 8 | [Yotam Mann (@tambien)](https://github.com/tambien) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
