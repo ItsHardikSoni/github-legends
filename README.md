@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 20, 2026 (UTC) |
-| Last successful update | 2026-12-20 00:54 UTC |
-| Indexed active public repositories | 78 |
-| Active developers | 5 |
+| Last successful update | 2026-12-20 06:14 UTC |
+| Indexed active public repositories | 179 |
+| Active developers | 4 |
 | Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,11 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 2 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 3 days | 122 |
-| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 2 days | 23 |
-| 4 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1 day | 1 |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 482 |
+| 2 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 3 days | 29 |
+| 3 | [litaotao (@litaotao)](https://github.com/litaotao) | 1 day | 2 |
+| 4 | [周梦康 (@zhoumengkang)](https://github.com/zhoumengkang) | 1 day | 15 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +74,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [blueberrymusic/Deep-Learning-A-Visual-Approach](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 30 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) |
-| 2 | [blueberrymusic/Deep-Learning-Resources](https://github.com/blueberrymusic/Deep-Learning-Resources) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 5 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-Resources) |
-| 3 | [blueberrymusic/2D-Animation-and-Interaction](https://github.com/blueberrymusic/2D-Animation-and-Interaction) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/2D-Animation-and-Interaction) |
-| 4 | [blueberrymusic/DeepLearning-FromBasics-1st-Edition](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) |
-| 5 | [Carson-Ho/RxJavaLearningMaterial](https://github.com/Carson-Ho/RxJavaLearningMaterial) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 2 | [View Repository](https://github.com/Carson-Ho/RxJavaLearningMaterial) |
-| 6 | [gordonmzhu/cheatsheet-js](https://github.com/gordonmzhu/cheatsheet-js) | [gordonmzhu (@gordonmzhu)](https://github.com/gordonmzhu) | 2 | [View Repository](https://github.com/gordonmzhu/cheatsheet-js) |
-| 7 | [blueberrymusic/Quantum-Computing-Book](https://github.com/blueberrymusic/Quantum-Computing-Book) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | [View Repository](https://github.com/blueberrymusic/Quantum-Computing-Book) |
-| 8 | [Carson-Ho/AndroidLearning](https://github.com/Carson-Ho/AndroidLearning) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | [View Repository](https://github.com/Carson-Ho/AndroidLearning) |
-| 9 | [Carson-Ho/DataBase_Demo](https://github.com/Carson-Ho/DataBase_Demo) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | [View Repository](https://github.com/Carson-Ho/DataBase_Demo) |
-| 10 | [Carson-Ho/Search_Layout](https://github.com/Carson-Ho/Search_Layout) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | [View Repository](https://github.com/Carson-Ho/Search_Layout) |
+| 1 | [thibo73800/metacar](https://github.com/thibo73800/metacar) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 4 | [View Repository](https://github.com/thibo73800/metacar) |
+| 2 | [litaotao/IPython-Dashboard](https://github.com/litaotao/IPython-Dashboard) | [litaotao (@litaotao)](https://github.com/litaotao) | 3 | [View Repository](https://github.com/litaotao/IPython-Dashboard) |
+| 3 | [zhoumengkang/netty-restful-server](https://github.com/zhoumengkang/netty-restful-server) | [zhoumengkang (@zhoumengkang)](https://github.com/zhoumengkang) | 3 | [View Repository](https://github.com/zhoumengkang/netty-restful-server) |
+| 4 | [thibo73800/aihub](https://github.com/thibo73800/aihub) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 2 | [View Repository](https://github.com/thibo73800/aihub) |
+| 5 | [thibo73800/capsnet-traffic-sign-classifier](https://github.com/thibo73800/capsnet-traffic-sign-classifier) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 2 | [View Repository](https://github.com/thibo73800/capsnet-traffic-sign-classifier) |
+| 6 | [zhoumengkang/netty-websocket](https://github.com/zhoumengkang/netty-websocket) | [zhoumengkang (@zhoumengkang)](https://github.com/zhoumengkang) | 2 | [View Repository](https://github.com/zhoumengkang/netty-websocket) |
+| 7 | [litaotao/Awesome-FinTech](https://github.com/litaotao/Awesome-FinTech) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/Awesome-FinTech) |
+| 8 | [litaotao/machine-learning-crash-course](https://github.com/litaotao/machine-learning-crash-course) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/machine-learning-crash-course) |
+| 9 | [litaotao/Spark-in-Finance-Quantitative-Investing](https://github.com/litaotao/Spark-in-Finance-Quantitative-Investing) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/Spark-in-Finance-Quantitative-Investing) |
+| 10 | [thibo73800/AirSim](https://github.com/thibo73800/AirSim) | [thibo73800 (@thibo73800)](https://github.com/thibo73800) | 1 | [View Repository](https://github.com/thibo73800/AirSim) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +93,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 122 | 3 days |
-| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 23 | 2 days |
-| 4 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | 1 day |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 482 | 16 days |
+| 2 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 29 | 3 days |
+| 3 | [周梦康 (@zhoumengkang)](https://github.com/zhoumengkang) | 15 | 1 day |
+| 4 | [litaotao (@litaotao)](https://github.com/litaotao) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +106,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1,587 | Public profile |
-| 2 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 1,059 | Public profile |
-| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 806 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 584 | Public profile |
+| 2 | [周梦康 (@zhoumengkang)](https://github.com/zhoumengkang) | 573 | Public profile |
+| 3 | [litaotao (@litaotao)](https://github.com/litaotao) | 526 | Public profile |
+| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +119,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | Public profile |
-| 2 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | Public profile |
-| 3 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 0 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 1 | [Thibault Neveu (@thibo73800)](https://github.com/thibo73800) | 1 | Public profile |
+| 2 | [周梦康 (@zhoumengkang)](https://github.com/zhoumengkang) | 1 | Public profile |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 4 | [litaotao (@litaotao)](https://github.com/litaotao) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
