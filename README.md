@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 19, 2026 (UTC) |
-| Last successful update | 2026-12-19 22:04 UTC |
-| Indexed active public repositories | 176 |
-| Active developers | 7 |
-| Active developers with star-history data | 4 |
+| Data updated through | December 20, 2026 (UTC) |
+| Last successful update | 2026-12-20 00:54 UTC |
+| Indexed active public repositories | 78 |
+| Active developers | 5 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,13 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,853 |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 4 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
-| 5 | [新运维社区 (@unixhot)](https://github.com/unixhot) | 3 days | 166 |
-| 6 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
-| 7 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 day | 1 |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 2 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 3 days | 122 |
+| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 2 days | 23 |
+| 4 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1 day | 1 |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [unixhot/opsmini](https://github.com/unixhot/opsmini) | [unixhot (@unixhot)](https://github.com/unixhot) | 26 | [View Repository](https://github.com/unixhot/opsmini) |
-| 2 | [unixhot/waf](https://github.com/unixhot/waf) | [unixhot (@unixhot)](https://github.com/unixhot) | 20 | [View Repository](https://github.com/unixhot/waf) |
-| 3 | [unixhot/opsany-paas](https://github.com/unixhot/opsany-paas) | [unixhot (@unixhot)](https://github.com/unixhot) | 16 | [View Repository](https://github.com/unixhot/opsany-paas) |
-| 4 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
-| 5 | [unixhot/opsant](https://github.com/unixhot/opsant) | [unixhot (@unixhot)](https://github.com/unixhot) | 4 | [View Repository](https://github.com/unixhot/opsant) |
-| 6 | [vsandrade/ProEventos](https://github.com/vsandrade/ProEventos) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 3 | [View Repository](https://github.com/vsandrade/ProEventos) |
-| 7 | [unixhot/opsany-saas-pipeline](https://github.com/unixhot/opsany-saas-pipeline) | [unixhot (@unixhot)](https://github.com/unixhot) | 2 | [View Repository](https://github.com/unixhot/opsany-saas-pipeline) |
-| 8 | [unixhot/salt-kubeadm](https://github.com/unixhot/salt-kubeadm) | [unixhot (@unixhot)](https://github.com/unixhot) | 2 | [View Repository](https://github.com/unixhot/salt-kubeadm) |
-| 9 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
-| 10 | [unixhot/opsany-backend-framework](https://github.com/unixhot/opsany-backend-framework) | [unixhot (@unixhot)](https://github.com/unixhot) | 1 | [View Repository](https://github.com/unixhot/opsany-backend-framework) |
+| 1 | [blueberrymusic/Deep-Learning-A-Visual-Approach](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 30 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-A-Visual-Approach) |
+| 2 | [blueberrymusic/Deep-Learning-Resources](https://github.com/blueberrymusic/Deep-Learning-Resources) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 5 | [View Repository](https://github.com/blueberrymusic/Deep-Learning-Resources) |
+| 3 | [blueberrymusic/2D-Animation-and-Interaction](https://github.com/blueberrymusic/2D-Animation-and-Interaction) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/2D-Animation-and-Interaction) |
+| 4 | [blueberrymusic/DeepLearning-FromBasics-1st-Edition](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 2 | [View Repository](https://github.com/blueberrymusic/DeepLearning-FromBasics-1st-Edition) |
+| 5 | [Carson-Ho/RxJavaLearningMaterial](https://github.com/Carson-Ho/RxJavaLearningMaterial) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 2 | [View Repository](https://github.com/Carson-Ho/RxJavaLearningMaterial) |
+| 6 | [gordonmzhu/cheatsheet-js](https://github.com/gordonmzhu/cheatsheet-js) | [gordonmzhu (@gordonmzhu)](https://github.com/gordonmzhu) | 2 | [View Repository](https://github.com/gordonmzhu/cheatsheet-js) |
+| 7 | [blueberrymusic/Quantum-Computing-Book](https://github.com/blueberrymusic/Quantum-Computing-Book) | [blueberrymusic (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | [View Repository](https://github.com/blueberrymusic/Quantum-Computing-Book) |
+| 8 | [Carson-Ho/AndroidLearning](https://github.com/Carson-Ho/AndroidLearning) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | [View Repository](https://github.com/Carson-Ho/AndroidLearning) |
+| 9 | [Carson-Ho/DataBase_Demo](https://github.com/Carson-Ho/DataBase_Demo) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | [View Repository](https://github.com/Carson-Ho/DataBase_Demo) |
+| 10 | [Carson-Ho/Search_Layout](https://github.com/Carson-Ho/Search_Layout) | [Carson-Ho (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | [View Repository](https://github.com/Carson-Ho/Search_Layout) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +94,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 3 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
-| 4 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,853 | 49 days |
-| 5 | [新运维社区 (@unixhot)](https://github.com/unixhot) | 166 | 3 days |
-| 6 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
-| 7 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 1 day |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 122 | 3 days |
+| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 23 | 2 days |
+| 4 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | 1 day |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +108,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [新运维社区 (@unixhot)](https://github.com/unixhot) | 900 | Public profile |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 3 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
-| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
-| 6 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
-| 7 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1,587 | Public profile |
+| 2 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 1,059 | Public profile |
+| 3 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 806 | Public profile |
+| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
+| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +122,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [新运维社区 (@unixhot)](https://github.com/unixhot) | 6 | Public profile |
-| 2 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
-| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
-| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 6 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
-| 7 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
+| 1 | [Andrew Glassner (@blueberrymusic)](https://github.com/blueberrymusic) | 1 | Public profile |
+| 2 | [Carson带你学Android (@Carson-Ho)](https://github.com/Carson-Ho) | 1 | Public profile |
+| 3 | [Gordon Zhu (@gordonmzhu)](https://github.com/gordonmzhu) | 0 | Public profile |
+| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
+| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
