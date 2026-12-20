@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 20, 2026 (UTC) |
-| Last successful update | 2026-12-20 17:21 UTC |
-| Indexed active public repositories | 552 |
-| Active developers | 8 |
-| Active developers with star-history data | 6 |
+| Last successful update | 2026-12-20 21:32 UTC |
+| Indexed active public repositories | 1,522 |
+| Active developers | 11 |
+| Active developers with star-history data | 9 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,14 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Yotam Mann (@tambien)](https://github.com/tambien) | 341 days | 727 |
-| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 3 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
-| 4 | [Paul (@PaulSec)](https://github.com/PaulSec) | 3 days | 27 |
-| 5 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 2 days | 37 |
-| 6 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 2 days | 21 |
-| 7 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 2 days | 11 |
-| 8 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 2 days | 57 |
+| 1 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 67 days | 4,968 |
+| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 55 days | 5,738 |
+| 3 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 44 days | 2,905 |
+| 4 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20 days | 1,083 |
+| 5 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 17 days | 821 |
+| 6 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 11 days | 421 |
+| 7 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 8 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 4 days | 56 |
+| 9 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 3 days | 64 |
+| 10 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 1 day | 3 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [PaulSec/awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 105 | [View Repository](https://github.com/PaulSec/awesome-sec-talks) |
-| 2 | [PaulSec/Shodan.io-mobile-app](https://github.com/PaulSec/Shodan.io-mobile-app) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 84 | [View Repository](https://github.com/PaulSec/Shodan.io-mobile-app) |
-| 3 | [staudenmeir/laravel-adjacency-list](https://github.com/staudenmeir/laravel-adjacency-list) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 75 | [View Repository](https://github.com/staudenmeir/laravel-adjacency-list) |
-| 4 | [staudenmeir/eloquent-has-many-deep](https://github.com/staudenmeir/eloquent-has-many-deep) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 56 | [View Repository](https://github.com/staudenmeir/eloquent-has-many-deep) |
-| 5 | [netyouli/WHC_ConfuseSoftware](https://github.com/netyouli/WHC_ConfuseSoftware) | [netyouli (@netyouli)](https://github.com/netyouli) | 46 | [View Repository](https://github.com/netyouli/WHC_ConfuseSoftware) |
-| 6 | [PaulSec/twittor](https://github.com/PaulSec/twittor) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 39 | [View Repository](https://github.com/PaulSec/twittor) |
-| 7 | [PaulSec/awesome-windows-domain-hardening](https://github.com/PaulSec/awesome-windows-domain-hardening) | [PaulSec (@PaulSec)](https://github.com/PaulSec) | 37 | [View Repository](https://github.com/PaulSec/awesome-windows-domain-hardening) |
-| 8 | [staudenmeir/laravel-cte](https://github.com/staudenmeir/laravel-cte) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 35 | [View Repository](https://github.com/staudenmeir/laravel-cte) |
-| 9 | [staudenmeir/belongs-to-through](https://github.com/staudenmeir/belongs-to-through) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 25 | [View Repository](https://github.com/staudenmeir/belongs-to-through) |
-| 10 | [staudenmeir/eloquent-json-relations](https://github.com/staudenmeir/eloquent-json-relations) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 20 | [View Repository](https://github.com/staudenmeir/eloquent-json-relations) |
+| 1 | [3b1b/manim](https://github.com/3b1b/manim) | [3b1b (@3b1b)](https://github.com/3b1b) | 16,266 | [View Repository](https://github.com/3b1b/manim) |
+| 2 | [3b1b/videos](https://github.com/3b1b/videos) | [3b1b (@3b1b)](https://github.com/3b1b) | 1,586 | [View Repository](https://github.com/3b1b/videos) |
+| 3 | [paulirish/chrome-capture](https://github.com/paulirish/chrome-capture) | [paulirish (@paulirish)](https://github.com/paulirish) | 597 | [View Repository](https://github.com/paulirish/chrome-capture) |
+| 4 | [elidianaandrade/git-github-learning-quest](https://github.com/elidianaandrade/git-github-learning-quest) | [elidianaandrade (@elidianaandrade)](https://github.com/elidianaandrade) | 424 | [View Repository](https://github.com/elidianaandrade/git-github-learning-quest) |
+| 5 | [tenderlove/zruby](https://github.com/tenderlove/zruby) | [tenderlove (@tenderlove)](https://github.com/tenderlove) | 393 | [View Repository](https://github.com/tenderlove/zruby) |
+| 6 | [jhaddix/tbhm](https://github.com/jhaddix/tbhm) | [jhaddix (@jhaddix)](https://github.com/jhaddix) | 296 | [View Repository](https://github.com/jhaddix/tbhm) |
+| 7 | [3b1b/3Blue1Brown.com](https://github.com/3b1b/3Blue1Brown.com) | [3b1b (@3b1b)](https://github.com/3b1b) | 171 | [View Repository](https://github.com/3b1b/3Blue1Brown.com) |
+| 8 | [Elfocrash/.NET-Backend-Developer-Roadmap](https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap) | [Elfocrash (@Elfocrash)](https://github.com/Elfocrash) | 162 | [View Repository](https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap) |
+| 9 | [Elfocrash/skills](https://github.com/Elfocrash/skills) | [Elfocrash (@Elfocrash)](https://github.com/Elfocrash) | 154 | [View Repository](https://github.com/Elfocrash/skills) |
+| 10 | [paulirish/lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) | [paulirish (@paulirish)](https://github.com/paulirish) | 151 | [View Repository](https://github.com/paulirish/lite-youtube-embed) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -98,13 +100,15 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
 | 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 3 | [Yotam Mann (@tambien)](https://github.com/tambien) | 727 | 341 days |
-| 4 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 57 | 2 days |
-| 5 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 37 | 2 days |
-| 6 | [Paul (@PaulSec)](https://github.com/PaulSec) | 27 | 3 days |
-| 7 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 21 | 2 days |
-| 8 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 11 | 2 days |
+| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 5,738 | 55 days |
+| 3 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 4,968 | 67 days |
+| 4 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 2,905 | 44 days |
+| 5 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 1,083 | 20 days |
+| 6 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 821 | 17 days |
+| 7 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 421 | 11 days |
+| 8 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 64 | 3 days |
+| 9 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 56 | 4 days |
+| 10 | [Eli (@elidianaandrade)](https://github.com/elidianaandrade) | 4 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -114,14 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 1,738 | Public profile |
-| 2 | [Paul (@PaulSec)](https://github.com/PaulSec) | 1,444 | Public profile |
-| 3 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 1,294 | Public profile |
-| 4 | [Yotam Mann (@tambien)](https://github.com/tambien) | 1,188 | Public profile |
-| 5 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 1,076 | Public profile |
-| 6 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 1,016 | Public profile |
-| 7 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
-| 8 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 1 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 42,686 | Public profile |
+| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 32,425 | Public profile |
+| 3 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 20,615 | Public profile |
+| 4 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20,591 | Public profile |
+| 5 | [Eli (@elidianaandrade)](https://github.com/elidianaandrade) | 12,799 | Public profile |
+| 6 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 12,028 | Public profile |
+| 7 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 12,011 | Public profile |
+| 8 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 11,155 | Public profile |
+| 9 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 9,933 | Public profile |
+| 10 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 9,888 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -131,14 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Paul (@PaulSec)](https://github.com/PaulSec) | 5 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 3 | [Bamidele Oguntuga (@delaroy)](https://github.com/delaroy) | 0 | Public profile |
-| 4 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
-| 5 | [吴海超(WHC) (@netyouli)](https://github.com/netyouli) | 0 | Public profile |
-| 6 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 0 | Public profile |
-| 7 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 0 | Public profile |
-| 8 | [Yotam Mann (@tambien)](https://github.com/tambien) | 0 | Public profile |
+| 1 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 41 | Public profile |
+| 2 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 15 | Public profile |
+| 3 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 11 | Public profile |
+| 4 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 4 | Public profile |
+| 5 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 2 | Public profile |
+| 6 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 2 | Public profile |
+| 7 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 1 | Public profile |
+| 8 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 0 | Public profile |
+| 9 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 0 | Public profile |
+| 10 | [Eli (@elidianaandrade)](https://github.com/elidianaandrade) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
