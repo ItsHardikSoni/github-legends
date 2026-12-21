@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 21, 2026 (UTC) |
-| Last successful update | 2026-12-21 16:53 UTC |
-| Indexed active public repositories | 0 |
-| Active developers | 2 |
-| Active developers with star-history data | 0 |
+| Last successful update | 2026-12-21 23:33 UTC |
+| Indexed active public repositories | 136 |
+| Active developers | 4 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,8 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 491 |
-| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
+| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 day | 1 |
+| 4 | [loying (@loyinglin)](https://github.com/loyinglin) | 1 day | 4 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -72,7 +74,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| — | No repository star-history data available | — | — | — |
+| 1 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
+| 2 | [loyinglin/LearnMetal](https://github.com/loyinglin/LearnMetal) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 12 | [View Repository](https://github.com/loyinglin/LearnMetal) |
+| 3 | [loyinglin/LearnOpenGLES](https://github.com/loyinglin/LearnOpenGLES) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 8 | [View Repository](https://github.com/loyinglin/LearnOpenGLES) |
+| 4 | [loyinglin/LearnVideoToolBox](https://github.com/loyinglin/LearnVideoToolBox) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 7 | [View Repository](https://github.com/loyinglin/LearnVideoToolBox) |
+| 5 | [kaloraat/react-node-next-multi-user-blogging-platform](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 3 | [View Repository](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) |
+| 6 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
+| 7 | [kaloraat/react-node-ecommerce](https://github.com/kaloraat/react-node-ecommerce) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 2 | [View Repository](https://github.com/kaloraat/react-node-ecommerce) |
+| 8 | [Qinbf/Deep-Learning-Tensorflow2](https://github.com/Qinbf/Deep-Learning-Tensorflow2) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 2 | [View Repository](https://github.com/Qinbf/Deep-Learning-Tensorflow2) |
+| 9 | [kaloraat/seoblog](https://github.com/kaloraat/seoblog) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblog) |
+| 10 | [kaloraat/seoblogapi](https://github.com/kaloraat/seoblogapi) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblogapi) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -82,8 +93,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 491 | 16 days |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
+| 3 | [loying (@loyinglin)](https://github.com/loyinglin) | 4 | 1 day |
+| 4 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -93,8 +106,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
+| 2 | [loying (@loyinglin)](https://github.com/loyinglin) | 976 | Public profile |
+| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 915 | Public profile |
+| 4 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -104,8 +119,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
+| 2 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | Public profile |
+| 3 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 4 | [loying (@loyinglin)](https://github.com/loyinglin) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
