@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 20, 2026 (UTC) |
-| Last successful update | 2026-12-20 21:32 UTC |
-| Indexed active public repositories | 1,522 |
-| Active developers | 11 |
-| Active developers with star-history data | 9 |
+| Data updated through | December 21, 2026 (UTC) |
+| Last successful update | 2026-12-21 01:14 UTC |
+| Indexed active public repositories | 19 |
+| Active developers | 3 |
+| Active developers with star-history data | 2 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,16 +61,9 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 67 days | 4,968 |
-| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 55 days | 5,738 |
-| 3 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 44 days | 2,905 |
-| 4 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20 days | 1,083 |
-| 5 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 17 days | 821 |
-| 6 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 11 days | 421 |
-| 7 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
-| 8 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 4 days | 56 |
-| 9 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 3 days | 64 |
-| 10 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 1 day | 3 |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,853 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 3 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -80,16 +73,13 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [3b1b/manim](https://github.com/3b1b/manim) | [3b1b (@3b1b)](https://github.com/3b1b) | 16,266 | [View Repository](https://github.com/3b1b/manim) |
-| 2 | [3b1b/videos](https://github.com/3b1b/videos) | [3b1b (@3b1b)](https://github.com/3b1b) | 1,586 | [View Repository](https://github.com/3b1b/videos) |
-| 3 | [paulirish/chrome-capture](https://github.com/paulirish/chrome-capture) | [paulirish (@paulirish)](https://github.com/paulirish) | 597 | [View Repository](https://github.com/paulirish/chrome-capture) |
-| 4 | [elidianaandrade/git-github-learning-quest](https://github.com/elidianaandrade/git-github-learning-quest) | [elidianaandrade (@elidianaandrade)](https://github.com/elidianaandrade) | 424 | [View Repository](https://github.com/elidianaandrade/git-github-learning-quest) |
-| 5 | [tenderlove/zruby](https://github.com/tenderlove/zruby) | [tenderlove (@tenderlove)](https://github.com/tenderlove) | 393 | [View Repository](https://github.com/tenderlove/zruby) |
-| 6 | [jhaddix/tbhm](https://github.com/jhaddix/tbhm) | [jhaddix (@jhaddix)](https://github.com/jhaddix) | 296 | [View Repository](https://github.com/jhaddix/tbhm) |
-| 7 | [3b1b/3Blue1Brown.com](https://github.com/3b1b/3Blue1Brown.com) | [3b1b (@3b1b)](https://github.com/3b1b) | 171 | [View Repository](https://github.com/3b1b/3Blue1Brown.com) |
-| 8 | [Elfocrash/.NET-Backend-Developer-Roadmap](https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap) | [Elfocrash (@Elfocrash)](https://github.com/Elfocrash) | 162 | [View Repository](https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap) |
-| 9 | [Elfocrash/skills](https://github.com/Elfocrash/skills) | [Elfocrash (@Elfocrash)](https://github.com/Elfocrash) | 154 | [View Repository](https://github.com/Elfocrash/skills) |
-| 10 | [paulirish/lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) | [paulirish (@paulirish)](https://github.com/paulirish) | 151 | [View Repository](https://github.com/paulirish/lite-youtube-embed) |
+| 1 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
+| 2 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
+| 3 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
+| 4 | [Qinbf/Deep-Learning-Tensorflow2](https://github.com/Qinbf/Deep-Learning-Tensorflow2) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 2 | [View Repository](https://github.com/Qinbf/Deep-Learning-Tensorflow2) |
+| 5 | [Qinbf/deeplearning_paper](https://github.com/Qinbf/deeplearning_paper) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/deeplearning_paper) |
+| 6 | [Qinbf/ml_project_material](https://github.com/Qinbf/ml_project_material) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/ml_project_material) |
+| 7 | [Qinbf/Pytorch_material](https://github.com/Qinbf/Pytorch_material) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/Pytorch_material) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -99,16 +89,9 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 5,738 | 55 days |
-| 3 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 4,968 | 67 days |
-| 4 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 2,905 | 44 days |
-| 5 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 1,083 | 20 days |
-| 6 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 821 | 17 days |
-| 7 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 421 | 11 days |
-| 8 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 64 | 3 days |
-| 9 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 56 | 4 days |
-| 10 | [Eli (@elidianaandrade)](https://github.com/elidianaandrade) | 4 | 1 day |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,853 | 49 days |
+| 3 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -118,16 +101,9 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 42,686 | Public profile |
-| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 32,425 | Public profile |
-| 3 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 20,615 | Public profile |
-| 4 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20,591 | Public profile |
-| 5 | [Eli (@elidianaandrade)](https://github.com/elidianaandrade) | 12,799 | Public profile |
-| 6 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 12,028 | Public profile |
-| 7 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 12,011 | Public profile |
-| 8 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 11,155 | Public profile |
-| 9 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 9,933 | Public profile |
-| 10 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 9,888 | Public profile |
+| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
+| 3 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -137,16 +113,9 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [abressiddique (@abressiddique)](https://github.com/abressiddique) | 41 | Public profile |
-| 2 | [Aaron Patterson (@tenderlove)](https://github.com/tenderlove) | 15 | Public profile |
-| 3 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 11 | Public profile |
-| 4 | [Nick Chapsas (@Elfocrash)](https://github.com/Elfocrash) | 4 | Public profile |
-| 5 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 2 | Public profile |
-| 6 | [Ryan Florence (@ryanflorence)](https://github.com/ryanflorence) | 2 | Public profile |
-| 7 | [Jason Haddix (@jhaddix)](https://github.com/jhaddix) | 1 | Public profile |
-| 8 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 0 | Public profile |
-| 9 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 0 | Public profile |
-| 10 | [Eli (@elidianaandrade)](https://github.com/elidianaandrade) | 0 | Public profile |
+| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
+| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
