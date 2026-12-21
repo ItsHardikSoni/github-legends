@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 21, 2026 (UTC) |
-| Last successful update | 2026-12-21 01:14 UTC |
-| Indexed active public repositories | 19 |
-| Active developers | 3 |
-| Active developers with star-history data | 2 |
+| Last successful update | 2026-12-21 16:53 UTC |
+| Indexed active public repositories | 0 |
+| Active developers | 2 |
+| Active developers with star-history data | 0 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,9 +61,8 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,853 |
-| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 3 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 491 |
+| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -73,13 +72,7 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
-| 2 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
-| 3 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
-| 4 | [Qinbf/Deep-Learning-Tensorflow2](https://github.com/Qinbf/Deep-Learning-Tensorflow2) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 2 | [View Repository](https://github.com/Qinbf/Deep-Learning-Tensorflow2) |
-| 5 | [Qinbf/deeplearning_paper](https://github.com/Qinbf/deeplearning_paper) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/deeplearning_paper) |
-| 6 | [Qinbf/ml_project_material](https://github.com/Qinbf/ml_project_material) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/ml_project_material) |
-| 7 | [Qinbf/Pytorch_material](https://github.com/Qinbf/Pytorch_material) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/Pytorch_material) |
+| — | No repository star-history data available | — | — | — |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -89,9 +82,8 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,853 | 49 days |
-| 3 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 491 | 16 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -101,9 +93,8 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 3 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -113,9 +104,8 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
