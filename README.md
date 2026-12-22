@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 22, 2026 (UTC) |
-| Last successful update | 2026-12-22 14:57 UTC |
-| Indexed active public repositories | 139 |
-| Active developers | 5 |
-| Active developers with star-history data | 3 |
+| Last successful update | 2026-12-22 20:49 UTC |
+| Indexed active public repositories | 441 |
+| Active developers | 7 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,869 |
-| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 498 |
-| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 day | 1 |
+| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
+| 3 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 2 days | 38 |
+| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 2 days | 68 |
+| 5 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 2 days | 64 |
+| 6 | [owenliang (@owenliang)](https://github.com/owenliang) | 2 days | 126 |
+| 7 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,15 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
-| 2 | [vsandrade/ProEventos](https://github.com/vsandrade/ProEventos) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 3 | [View Repository](https://github.com/vsandrade/ProEventos) |
-| 3 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
-| 4 | [vsandrade/AspNetCoreIdentityCourse](https://github.com/vsandrade/AspNetCoreIdentityCourse) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/AspNetCoreIdentityCourse) |
-| 5 | [vsandrade/curso-bootstrap4](https://github.com/vsandrade/curso-bootstrap4) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/curso-bootstrap4) |
-| 6 | [vsandrade/react-dotnetcore-efcore](https://github.com/vsandrade/react-dotnetcore-efcore) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/react-dotnetcore-efcore) |
-| 7 | [vsandrade/RxJS_Angular_Material](https://github.com/vsandrade/RxJS_Angular_Material) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/RxJS_Angular_Material) |
-| 8 | [vsandrade/SmartSchoolApp](https://github.com/vsandrade/SmartSchoolApp) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/SmartSchoolApp) |
-| 9 | [vsandrade/TypeScript-Fundamental](https://github.com/vsandrade/TypeScript-Fundamental) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/TypeScript-Fundamental) |
+| 1 | [owenliang/llm-wiki](https://github.com/owenliang/llm-wiki) | [owenliang (@owenliang)](https://github.com/owenliang) | 91 | [View Repository](https://github.com/owenliang/llm-wiki) |
+| 2 | [owenliang/openclaw](https://github.com/owenliang/openclaw) | [owenliang (@owenliang)](https://github.com/owenliang) | 71 | [View Repository](https://github.com/owenliang/openclaw) |
+| 3 | [N4si/DevSecOps-Project](https://github.com/N4si/DevSecOps-Project) | [N4si (@N4si)](https://github.com/N4si) | 63 | [View Repository](https://github.com/N4si/DevSecOps-Project) |
+| 4 | [owenliang/mnist-dits](https://github.com/owenliang/mnist-dits) | [owenliang (@owenliang)](https://github.com/owenliang) | 33 | [View Repository](https://github.com/owenliang/mnist-dits) |
+| 5 | [knightliao/disconf](https://github.com/knightliao/disconf) | [knightliao (@knightliao)](https://github.com/knightliao) | 29 | [View Repository](https://github.com/knightliao/disconf) |
+| 6 | [owenliang/mnist-clip](https://github.com/owenliang/mnist-clip) | [owenliang (@owenliang)](https://github.com/owenliang) | 29 | [View Repository](https://github.com/owenliang/mnist-clip) |
+| 7 | [owenliang/Isaac-GR00T](https://github.com/owenliang/Isaac-GR00T) | [owenliang (@owenliang)](https://github.com/owenliang) | 20 | [View Repository](https://github.com/owenliang/Isaac-GR00T) |
+| 8 | [owenliang/deepagent](https://github.com/owenliang/deepagent) | [owenliang (@owenliang)](https://github.com/owenliang) | 17 | [View Repository](https://github.com/owenliang/deepagent) |
+| 9 | [owenliang/hf-ppo](https://github.com/owenliang/hf-ppo) | [owenliang (@owenliang)](https://github.com/owenliang) | 17 | [View Repository](https://github.com/owenliang/hf-ppo) |
+| 10 | [owenliang/qwen-vllm](https://github.com/owenliang/qwen-vllm) | [owenliang (@owenliang)](https://github.com/owenliang) | 17 | [View Repository](https://github.com/owenliang/qwen-vllm) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -93,11 +96,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,869 | 49 days |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 498 | 16 days |
-| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 1 day |
+| 1 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
+| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 3 | [owenliang (@owenliang)](https://github.com/owenliang) | 126 | 2 days |
+| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 68 | 2 days |
+| 5 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 64 | 2 days |
+| 6 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 38 | 2 days |
+| 7 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -107,11 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
-| 2 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
-| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
-| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [owenliang (@owenliang)](https://github.com/owenliang) | 1,829 | Public profile |
+| 2 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 1,520 | Public profile |
+| 3 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 1,370 | Public profile |
+| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 1,319 | Public profile |
+| 5 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 1,024 | Public profile |
+| 6 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
+| 7 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -121,11 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
-| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
-| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
+| 1 | [owenliang (@owenliang)](https://github.com/owenliang) | 24 | Public profile |
+| 2 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 8 | Public profile |
+| 3 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 8 | Public profile |
+| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 3 | Public profile |
+| 5 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 2 | Public profile |
+| 6 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 7 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
