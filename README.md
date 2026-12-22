@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 22, 2026 (UTC) |
-| Last successful update | 2026-12-22 06:39 UTC |
-| Indexed active public repositories | 313 |
-| Active developers | 7 |
-| Active developers with star-history data | 4 |
+| Last successful update | 2026-12-22 14:57 UTC |
+| Indexed active public repositories | 139 |
+| Active developers | 5 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,13 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 2 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 19 days | 840 |
-| 3 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 4 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 day | 1 |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
-| 6 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 1 day | 10 |
-| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 49 days | 2,869 |
+| 2 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 498 |
+| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +75,15 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [JonPSmith/EfCoreinAction-SecondEdition](https://github.com/JonPSmith/EfCoreinAction-SecondEdition) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 22 | [View Repository](https://github.com/JonPSmith/EfCoreinAction-SecondEdition) |
-| 2 | [AshishJangra27/campus](https://github.com/AshishJangra27/campus) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 18 | [View Repository](https://github.com/AshishJangra27/campus) |
-| 3 | [AshishJangra27/interview-questions](https://github.com/AshishJangra27/interview-questions) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 17 | [View Repository](https://github.com/AshishJangra27/interview-questions) |
-| 4 | [AshishJangra27/SQL-for-Data-Analysis](https://github.com/AshishJangra27/SQL-for-Data-Analysis) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 17 | [View Repository](https://github.com/AshishJangra27/SQL-for-Data-Analysis) |
-| 5 | [JonPSmith/AuthPermissions.AspNetCore](https://github.com/JonPSmith/AuthPermissions.AspNetCore) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 16 | [View Repository](https://github.com/JonPSmith/AuthPermissions.AspNetCore) |
-| 6 | [YouXianMing/Animations](https://github.com/YouXianMing/Animations) | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 14 | [View Repository](https://github.com/YouXianMing/Animations) |
-| 7 | [AshishJangra27/Data-Analysis-with-Python-GFG](https://github.com/AshishJangra27/Data-Analysis-with-Python-GFG) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 11 | [View Repository](https://github.com/AshishJangra27/Data-Analysis-with-Python-GFG) |
-| 8 | [AshishJangra27/generative-ai-gfg](https://github.com/AshishJangra27/generative-ai-gfg) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 10 | [View Repository](https://github.com/AshishJangra27/generative-ai-gfg) |
-| 9 | [JonPSmith/EfCore.TestSupport](https://github.com/JonPSmith/EfCore.TestSupport) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 8 | [View Repository](https://github.com/JonPSmith/EfCore.TestSupport) |
-| 10 | [AshishJangra27/generative-ai-project](https://github.com/AshishJangra27/generative-ai-project) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 7 | [View Repository](https://github.com/AshishJangra27/generative-ai-project) |
+| 1 | [chenssy89/jutils](https://github.com/chenssy89/jutils) | [chenssy89 (@chenssy89)](https://github.com/chenssy89) | 8 | [View Repository](https://github.com/chenssy89/jutils) |
+| 2 | [vsandrade/ProEventos](https://github.com/vsandrade/ProEventos) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 3 | [View Repository](https://github.com/vsandrade/ProEventos) |
+| 3 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
+| 4 | [vsandrade/AspNetCoreIdentityCourse](https://github.com/vsandrade/AspNetCoreIdentityCourse) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/AspNetCoreIdentityCourse) |
+| 5 | [vsandrade/curso-bootstrap4](https://github.com/vsandrade/curso-bootstrap4) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/curso-bootstrap4) |
+| 6 | [vsandrade/react-dotnetcore-efcore](https://github.com/vsandrade/react-dotnetcore-efcore) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/react-dotnetcore-efcore) |
+| 7 | [vsandrade/RxJS_Angular_Material](https://github.com/vsandrade/RxJS_Angular_Material) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/RxJS_Angular_Material) |
+| 8 | [vsandrade/SmartSchoolApp](https://github.com/vsandrade/SmartSchoolApp) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/SmartSchoolApp) |
+| 9 | [vsandrade/TypeScript-Fundamental](https://github.com/vsandrade/TypeScript-Fundamental) | [vsandrade (@vsandrade)](https://github.com/vsandrade) | 1 | [View Repository](https://github.com/vsandrade/TypeScript-Fundamental) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +93,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 3 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 840 | 19 days |
-| 4 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 10 | 1 day |
-| 5 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 | 1 day |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
-| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 2 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 2,869 | 49 days |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 498 | 16 days |
+| 4 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +107,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
-| 2 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1,557 | Public profile |
-| 3 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 1,294 | Public profile |
-| 4 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 1,257 | Public profile |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
-| 7 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 840 | Public profile |
+| 2 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 824 | Public profile |
+| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
+| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 5 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +121,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 3 | Public profile |
-| 2 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 3 | Public profile |
-| 3 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 0 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 6 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
-| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
+| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
+| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 3 | [chenssy (@chenssy89)](https://github.com/chenssy89) | 0 | Public profile |
+| 4 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 5 | [Vinícius de Andrade (@vsandrade)](https://github.com/vsandrade) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
