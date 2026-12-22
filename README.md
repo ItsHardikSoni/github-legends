@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 21, 2026 (UTC) |
-| Last successful update | 2026-12-21 23:33 UTC |
-| Indexed active public repositories | 136 |
-| Active developers | 4 |
-| Active developers with star-history data | 3 |
+| Data updated through | December 22, 2026 (UTC) |
+| Last successful update | 2026-12-22 06:39 UTC |
+| Indexed active public repositories | 313 |
+| Active developers | 7 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,10 +61,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
-| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 day | 1 |
-| 4 | [loying (@loyinglin)](https://github.com/loyinglin) | 1 day | 4 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 2 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 19 days | 840 |
+| 3 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 4 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 day | 1 |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
+| 6 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 1 day | 10 |
+| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -74,16 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
-| 2 | [loyinglin/LearnMetal](https://github.com/loyinglin/LearnMetal) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 12 | [View Repository](https://github.com/loyinglin/LearnMetal) |
-| 3 | [loyinglin/LearnOpenGLES](https://github.com/loyinglin/LearnOpenGLES) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 8 | [View Repository](https://github.com/loyinglin/LearnOpenGLES) |
-| 4 | [loyinglin/LearnVideoToolBox](https://github.com/loyinglin/LearnVideoToolBox) | [loyinglin (@loyinglin)](https://github.com/loyinglin) | 7 | [View Repository](https://github.com/loyinglin/LearnVideoToolBox) |
-| 5 | [kaloraat/react-node-next-multi-user-blogging-platform](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 3 | [View Repository](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) |
-| 6 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
-| 7 | [kaloraat/react-node-ecommerce](https://github.com/kaloraat/react-node-ecommerce) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 2 | [View Repository](https://github.com/kaloraat/react-node-ecommerce) |
-| 8 | [Qinbf/Deep-Learning-Tensorflow2](https://github.com/Qinbf/Deep-Learning-Tensorflow2) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 2 | [View Repository](https://github.com/Qinbf/Deep-Learning-Tensorflow2) |
-| 9 | [kaloraat/seoblog](https://github.com/kaloraat/seoblog) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblog) |
-| 10 | [kaloraat/seoblogapi](https://github.com/kaloraat/seoblogapi) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblogapi) |
+| 1 | [JonPSmith/EfCoreinAction-SecondEdition](https://github.com/JonPSmith/EfCoreinAction-SecondEdition) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 22 | [View Repository](https://github.com/JonPSmith/EfCoreinAction-SecondEdition) |
+| 2 | [AshishJangra27/campus](https://github.com/AshishJangra27/campus) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 18 | [View Repository](https://github.com/AshishJangra27/campus) |
+| 3 | [AshishJangra27/interview-questions](https://github.com/AshishJangra27/interview-questions) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 17 | [View Repository](https://github.com/AshishJangra27/interview-questions) |
+| 4 | [AshishJangra27/SQL-for-Data-Analysis](https://github.com/AshishJangra27/SQL-for-Data-Analysis) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 17 | [View Repository](https://github.com/AshishJangra27/SQL-for-Data-Analysis) |
+| 5 | [JonPSmith/AuthPermissions.AspNetCore](https://github.com/JonPSmith/AuthPermissions.AspNetCore) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 16 | [View Repository](https://github.com/JonPSmith/AuthPermissions.AspNetCore) |
+| 6 | [YouXianMing/Animations](https://github.com/YouXianMing/Animations) | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 14 | [View Repository](https://github.com/YouXianMing/Animations) |
+| 7 | [AshishJangra27/Data-Analysis-with-Python-GFG](https://github.com/AshishJangra27/Data-Analysis-with-Python-GFG) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 11 | [View Repository](https://github.com/AshishJangra27/Data-Analysis-with-Python-GFG) |
+| 8 | [AshishJangra27/generative-ai-gfg](https://github.com/AshishJangra27/generative-ai-gfg) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 10 | [View Repository](https://github.com/AshishJangra27/generative-ai-gfg) |
+| 9 | [JonPSmith/EfCore.TestSupport](https://github.com/JonPSmith/EfCore.TestSupport) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 8 | [View Repository](https://github.com/JonPSmith/EfCore.TestSupport) |
+| 10 | [AshishJangra27/generative-ai-project](https://github.com/AshishJangra27/generative-ai-project) | [AshishJangra27 (@AshishJangra27)](https://github.com/AshishJangra27) | 7 | [View Repository](https://github.com/AshishJangra27/generative-ai-project) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -93,10 +96,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
-| 3 | [loying (@loyinglin)](https://github.com/loyinglin) | 4 | 1 day |
-| 4 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | 1 day |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 3 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 840 | 19 days |
+| 4 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 10 | 1 day |
+| 5 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 | 1 day |
+| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
+| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -106,10 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
-| 2 | [loying (@loyinglin)](https://github.com/loyinglin) | 976 | Public profile |
-| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 915 | Public profile |
-| 4 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
+| 2 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1,557 | Public profile |
+| 3 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 1,294 | Public profile |
+| 4 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 1,257 | Public profile |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
+| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 7 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -119,10 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
-| 2 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | Public profile |
-| 3 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 4 | [loying (@loyinglin)](https://github.com/loyinglin) | 0 | Public profile |
+| 1 | [Ashish Jangra (@AshishJangra27)](https://github.com/AshishJangra27) | 3 | Public profile |
+| 2 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 3 | Public profile |
+| 3 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 0 | Public profile |
+| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 6 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
