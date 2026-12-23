@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 23, 2026 (UTC) |
-| Last successful update | 2026-12-23 08:44 UTC |
-| Indexed active public repositories | 701 |
+| Last successful update | 2026-12-23 16:34 UTC |
+| Indexed active public repositories | 564 |
 | Active developers | 8 |
-| Active developers with star-history data | 6 |
+| Active developers with star-history data | 8 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,14 +61,14 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Julian (@iilatt)](https://github.com/iilatt) | 52 days | 11,468 |
-| 2 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 19 days | 2,146 |
-| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 503 |
-| 4 | [Amar kumar (@amark720)](https://github.com/amark720) | 14 days | 412 |
-| 5 | [@m0rp43us](https://github.com/m0rp43us) | 13 days | 313 |
-| 6 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 7 days | 639 |
-| 7 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
-| 8 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 1 day | 11 |
+| 1 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 72 days | 7,175 |
+| 2 | [Faker (@shufflewzc)](https://github.com/shufflewzc) | 4 days | 25 |
+| 3 | [Denilson Bonatti (@denilsonbonatti)](https://github.com/denilsonbonatti) | 3 days | 120 |
+| 4 | [Richard.Hu (@dathlin)](https://github.com/dathlin) | 1 day | 16 |
+| 5 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 day | 1 |
+| 6 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 1 day | 10 |
+| 7 | [tumobi (@tumobi)](https://github.com/tumobi) | 1 day | 1 |
+| 8 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +78,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [daltonmenezes/aura-theme](https://github.com/daltonmenezes/aura-theme) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 211 | [View Repository](https://github.com/daltonmenezes/aura-theme) |
-| 2 | [daltonmenezes/electron-app](https://github.com/daltonmenezes/electron-app) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 57 | [View Repository](https://github.com/daltonmenezes/electron-app) |
-| 3 | [fernandoleonid/mini-projetos-js](https://github.com/fernandoleonid/mini-projetos-js) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 26 | [View Repository](https://github.com/fernandoleonid/mini-projetos-js) |
-| 4 | [daltonmenezes/opendocs](https://github.com/daltonmenezes/opendocs) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 18 | [View Repository](https://github.com/daltonmenezes/opendocs) |
-| 5 | [asouza/pilares-design-codigo](https://github.com/asouza/pilares-design-codigo) | [asouza (@asouza)](https://github.com/asouza) | 14 | [View Repository](https://github.com/asouza/pilares-design-codigo) |
-| 6 | [daltonmenezes/electron-router-dom](https://github.com/daltonmenezes/electron-router-dom) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 10 | [View Repository](https://github.com/daltonmenezes/electron-router-dom) |
-| 7 | [m0rp43us/openmeteopy](https://github.com/m0rp43us/openmeteopy) | [m0rp43us (@m0rp43us)](https://github.com/m0rp43us) | 10 | [View Repository](https://github.com/m0rp43us/openmeteopy) |
-| 8 | [fernandoleonid/DS3T-2026-2](https://github.com/fernandoleonid/DS3T-2026-2) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 9 | [View Repository](https://github.com/fernandoleonid/DS3T-2026-2) |
-| 9 | [fernandoleonid/atividade-integrada-ds1t-2026](https://github.com/fernandoleonid/atividade-integrada-ds1t-2026) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 7 | [View Repository](https://github.com/fernandoleonid/atividade-integrada-ds1t-2026) |
-| 10 | [fernandoleonid/ds2t-a-2026-1](https://github.com/fernandoleonid/ds2t-a-2026-1) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 7 | [View Repository](https://github.com/fernandoleonid/ds2t-a-2026-1) |
+| 1 | [dathlin/HslCommunication](https://github.com/dathlin/HslCommunication) | [dathlin (@dathlin)](https://github.com/dathlin) | 236 | [View Repository](https://github.com/dathlin/HslCommunication) |
+| 2 | [shufflewzc/faker2](https://github.com/shufflewzc/faker2) | [shufflewzc (@shufflewzc)](https://github.com/shufflewzc) | 205 | [View Repository](https://github.com/shufflewzc/faker2) |
+| 3 | [tumobi/nideshop-mini-program](https://github.com/tumobi/nideshop-mini-program) | [tumobi (@tumobi)](https://github.com/tumobi) | 155 | [View Repository](https://github.com/tumobi/nideshop-mini-program) |
+| 4 | [shufflewzc/faker3](https://github.com/shufflewzc/faker3) | [shufflewzc (@shufflewzc)](https://github.com/shufflewzc) | 125 | [View Repository](https://github.com/shufflewzc/faker3) |
+| 5 | [shufflewzc/faker4](https://github.com/shufflewzc/faker4) | [shufflewzc (@shufflewzc)](https://github.com/shufflewzc) | 68 | [View Repository](https://github.com/shufflewzc/faker4) |
+| 6 | [tumobi/nideshop](https://github.com/tumobi/nideshop) | [tumobi (@tumobi)](https://github.com/tumobi) | 60 | [View Repository](https://github.com/tumobi/nideshop) |
+| 7 | [dathlin/OpcUaHelper](https://github.com/dathlin/OpcUaHelper) | [dathlin (@dathlin)](https://github.com/dathlin) | 54 | [View Repository](https://github.com/dathlin/OpcUaHelper) |
+| 8 | [dathlin/ClientServerProject](https://github.com/dathlin/ClientServerProject) | [dathlin (@dathlin)](https://github.com/dathlin) | 49 | [View Repository](https://github.com/dathlin/ClientServerProject) |
+| 9 | [dathlin/HslControlsDemo](https://github.com/dathlin/HslControlsDemo) | [dathlin (@dathlin)](https://github.com/dathlin) | 33 | [View Repository](https://github.com/dathlin/HslControlsDemo) |
+| 10 | [JonPSmith/EfCoreinAction-SecondEdition](https://github.com/JonPSmith/EfCoreinAction-SecondEdition) | [JonPSmith (@JonPSmith)](https://github.com/JonPSmith) | 22 | [View Repository](https://github.com/JonPSmith/EfCoreinAction-SecondEdition) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -97,14 +97,14 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [Julian (@iilatt)](https://github.com/iilatt) | 11,468 | 52 days |
-| 3 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 2,146 | 19 days |
-| 4 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 639 | 7 days |
-| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 503 | 16 days |
-| 6 | [Amar kumar (@amark720)](https://github.com/amark720) | 412 | 14 days |
-| 7 | [@m0rp43us](https://github.com/m0rp43us) | 313 | 13 days |
-| 8 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 11 | 1 day |
+| 1 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 7,175 | 72 days |
+| 2 | [Denilson Bonatti (@denilsonbonatti)](https://github.com/denilsonbonatti) | 120 | 3 days |
+| 3 | [Faker (@shufflewzc)](https://github.com/shufflewzc) | 25 | 4 days |
+| 4 | [Richard.Hu (@dathlin)](https://github.com/dathlin) | 16 | 1 day |
+| 5 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 10 | 1 day |
+| 6 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1 | 1 day |
+| 7 | [tumobi (@tumobi)](https://github.com/tumobi) | 1 | 1 day |
+| 8 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -114,14 +114,14 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@m0rp43us](https://github.com/m0rp43us) | 2,123 | Public profile |
-| 2 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 1,793 | Public profile |
-| 3 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 1,772 | Public profile |
-| 4 | [Julian (@iilatt)](https://github.com/iilatt) | 1,657 | Public profile |
-| 5 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 1,622 | Public profile |
-| 6 | [Amar kumar (@amark720)](https://github.com/amark720) | 1,574 | Public profile |
-| 7 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 8 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 1 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
+| 2 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 1,557 | Public profile |
+| 3 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 1,257 | Public profile |
+| 4 | [Faker (@shufflewzc)](https://github.com/shufflewzc) | 1,153 | Public profile |
+| 5 | [Denilson Bonatti (@denilsonbonatti)](https://github.com/denilsonbonatti) | 1,129 | Public profile |
+| 6 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 1,109 | Public profile |
+| 7 | [Richard.Hu (@dathlin)](https://github.com/dathlin) | 982 | Public profile |
+| 8 | [tumobi (@tumobi)](https://github.com/tumobi) | 979 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -131,14 +131,14 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 73 | Public profile |
-| 2 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 3 | Public profile |
-| 3 | [@m0rp43us](https://github.com/m0rp43us) | 1 | Public profile |
-| 4 | [Amar kumar (@amark720)](https://github.com/amark720) | 0 | Public profile |
-| 5 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 0 | Public profile |
-| 6 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
-| 7 | [Julian (@iilatt)](https://github.com/iilatt) | 0 | Public profile |
-| 8 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 1 | [Denilson Bonatti (@denilsonbonatti)](https://github.com/denilsonbonatti) | 30 | Public profile |
+| 2 | [Faker (@shufflewzc)](https://github.com/shufflewzc) | 15 | Public profile |
+| 3 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 6 | Public profile |
+| 4 | [Raghav Pal (@Raghav-Pal)](https://github.com/Raghav-Pal) | 3 | Public profile |
+| 5 | [Richard.Hu (@dathlin)](https://github.com/dathlin) | 0 | Public profile |
+| 6 | [Jon P Smith (@JonPSmith)](https://github.com/JonPSmith) | 0 | Public profile |
+| 7 | [tumobi (@tumobi)](https://github.com/tumobi) | 0 | Public profile |
+| 8 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
