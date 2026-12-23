@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 22, 2026 (UTC) |
-| Last successful update | 2026-12-22 20:49 UTC |
-| Indexed active public repositories | 441 |
-| Active developers | 7 |
-| Active developers with star-history data | 5 |
+| Data updated through | December 23, 2026 (UTC) |
+| Last successful update | 2026-12-23 01:21 UTC |
+| Indexed active public repositories | 6 |
+| Active developers | 2 |
+| Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -62,12 +62,7 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
 | 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
-| 3 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 2 days | 38 |
-| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 2 days | 68 |
-| 5 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 2 days | 64 |
-| 6 | [owenliang (@owenliang)](https://github.com/owenliang) | 2 days | 126 |
-| 7 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 1 day | 2 |
+| 2 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +72,7 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [owenliang/llm-wiki](https://github.com/owenliang/llm-wiki) | [owenliang (@owenliang)](https://github.com/owenliang) | 91 | [View Repository](https://github.com/owenliang/llm-wiki) |
-| 2 | [owenliang/openclaw](https://github.com/owenliang/openclaw) | [owenliang (@owenliang)](https://github.com/owenliang) | 71 | [View Repository](https://github.com/owenliang/openclaw) |
-| 3 | [N4si/DevSecOps-Project](https://github.com/N4si/DevSecOps-Project) | [N4si (@N4si)](https://github.com/N4si) | 63 | [View Repository](https://github.com/N4si/DevSecOps-Project) |
-| 4 | [owenliang/mnist-dits](https://github.com/owenliang/mnist-dits) | [owenliang (@owenliang)](https://github.com/owenliang) | 33 | [View Repository](https://github.com/owenliang/mnist-dits) |
-| 5 | [knightliao/disconf](https://github.com/knightliao/disconf) | [knightliao (@knightliao)](https://github.com/knightliao) | 29 | [View Repository](https://github.com/knightliao/disconf) |
-| 6 | [owenliang/mnist-clip](https://github.com/owenliang/mnist-clip) | [owenliang (@owenliang)](https://github.com/owenliang) | 29 | [View Repository](https://github.com/owenliang/mnist-clip) |
-| 7 | [owenliang/Isaac-GR00T](https://github.com/owenliang/Isaac-GR00T) | [owenliang (@owenliang)](https://github.com/owenliang) | 20 | [View Repository](https://github.com/owenliang/Isaac-GR00T) |
-| 8 | [owenliang/deepagent](https://github.com/owenliang/deepagent) | [owenliang (@owenliang)](https://github.com/owenliang) | 17 | [View Repository](https://github.com/owenliang/deepagent) |
-| 9 | [owenliang/hf-ppo](https://github.com/owenliang/hf-ppo) | [owenliang (@owenliang)](https://github.com/owenliang) | 17 | [View Repository](https://github.com/owenliang/hf-ppo) |
-| 10 | [owenliang/qwen-vllm](https://github.com/owenliang/qwen-vllm) | [owenliang (@owenliang)](https://github.com/owenliang) | 17 | [View Repository](https://github.com/owenliang/qwen-vllm) |
+| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 27 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +82,8 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
-| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 3 | [owenliang (@owenliang)](https://github.com/owenliang) | 126 | 2 days |
-| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 68 | 2 days |
-| 5 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 64 | 2 days |
-| 6 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 38 | 2 days |
-| 7 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 2 | 1 day |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 2 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +93,8 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [owenliang (@owenliang)](https://github.com/owenliang) | 1,829 | Public profile |
-| 2 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 1,520 | Public profile |
-| 3 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 1,370 | Public profile |
-| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 1,319 | Public profile |
-| 5 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 1,024 | Public profile |
-| 6 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
-| 7 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
+| 2 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +104,8 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [owenliang (@owenliang)](https://github.com/owenliang) | 24 | Public profile |
-| 2 | [Denis Astahov (@adv4000)](https://github.com/adv4000) | 8 | Public profile |
-| 3 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 8 | Public profile |
-| 4 | [Qiqi Liao (@knightliao)](https://github.com/knightliao) | 3 | Public profile |
-| 5 | [YuanXin (@dongyuanxin)](https://github.com/dongyuanxin) | 2 | Public profile |
-| 6 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 7 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
+| 1 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 2 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
