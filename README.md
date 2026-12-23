@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 23, 2026 (UTC) |
-| Last successful update | 2026-12-23 01:21 UTC |
-| Indexed active public repositories | 6 |
-| Active developers | 2 |
-| Active developers with star-history data | 1 |
+| Last successful update | 2026-12-23 08:44 UTC |
+| Indexed active public repositories | 701 |
+| Active developers | 8 |
+| Active developers with star-history data | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,8 +61,14 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 2 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
+| 1 | [Julian (@iilatt)](https://github.com/iilatt) | 52 days | 11,468 |
+| 2 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 19 days | 2,146 |
+| 3 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 503 |
+| 4 | [Amar kumar (@amark720)](https://github.com/amark720) | 14 days | 412 |
+| 5 | [@m0rp43us](https://github.com/m0rp43us) | 13 days | 313 |
+| 6 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 7 days | 639 |
+| 7 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 8 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 1 day | 11 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -72,7 +78,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 27 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
+| 1 | [daltonmenezes/aura-theme](https://github.com/daltonmenezes/aura-theme) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 211 | [View Repository](https://github.com/daltonmenezes/aura-theme) |
+| 2 | [daltonmenezes/electron-app](https://github.com/daltonmenezes/electron-app) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 57 | [View Repository](https://github.com/daltonmenezes/electron-app) |
+| 3 | [fernandoleonid/mini-projetos-js](https://github.com/fernandoleonid/mini-projetos-js) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 26 | [View Repository](https://github.com/fernandoleonid/mini-projetos-js) |
+| 4 | [daltonmenezes/opendocs](https://github.com/daltonmenezes/opendocs) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 18 | [View Repository](https://github.com/daltonmenezes/opendocs) |
+| 5 | [asouza/pilares-design-codigo](https://github.com/asouza/pilares-design-codigo) | [asouza (@asouza)](https://github.com/asouza) | 14 | [View Repository](https://github.com/asouza/pilares-design-codigo) |
+| 6 | [daltonmenezes/electron-router-dom](https://github.com/daltonmenezes/electron-router-dom) | [daltonmenezes (@daltonmenezes)](https://github.com/daltonmenezes) | 10 | [View Repository](https://github.com/daltonmenezes/electron-router-dom) |
+| 7 | [m0rp43us/openmeteopy](https://github.com/m0rp43us/openmeteopy) | [m0rp43us (@m0rp43us)](https://github.com/m0rp43us) | 10 | [View Repository](https://github.com/m0rp43us/openmeteopy) |
+| 8 | [fernandoleonid/DS3T-2026-2](https://github.com/fernandoleonid/DS3T-2026-2) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 9 | [View Repository](https://github.com/fernandoleonid/DS3T-2026-2) |
+| 9 | [fernandoleonid/atividade-integrada-ds1t-2026](https://github.com/fernandoleonid/atividade-integrada-ds1t-2026) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 7 | [View Repository](https://github.com/fernandoleonid/atividade-integrada-ds1t-2026) |
+| 10 | [fernandoleonid/ds2t-a-2026-1](https://github.com/fernandoleonid/ds2t-a-2026-1) | [fernandoleonid (@fernandoleonid)](https://github.com/fernandoleonid) | 7 | [View Repository](https://github.com/fernandoleonid/ds2t-a-2026-1) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -82,8 +97,14 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 2 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [Julian (@iilatt)](https://github.com/iilatt) | 11,468 | 52 days |
+| 3 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 2,146 | 19 days |
+| 4 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 639 | 7 days |
+| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 503 | 16 days |
+| 6 | [Amar kumar (@amark720)](https://github.com/amark720) | 412 | 14 days |
+| 7 | [@m0rp43us](https://github.com/m0rp43us) | 313 | 13 days |
+| 8 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 11 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -93,8 +114,14 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [@m0rp43us](https://github.com/m0rp43us) | 2,123 | Public profile |
+| 2 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 1,793 | Public profile |
+| 3 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 1,772 | Public profile |
+| 4 | [Julian (@iilatt)](https://github.com/iilatt) | 1,657 | Public profile |
+| 5 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 1,622 | Public profile |
+| 6 | [Amar kumar (@amark720)](https://github.com/amark720) | 1,574 | Public profile |
+| 7 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 8 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -104,8 +131,14 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 2 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
+| 1 | [Fernando Leonid (@fernandoleonid)](https://github.com/fernandoleonid) | 73 | Public profile |
+| 2 | [Alberto Luiz Souza (@asouza)](https://github.com/asouza) | 3 | Public profile |
+| 3 | [@m0rp43us](https://github.com/m0rp43us) | 1 | Public profile |
+| 4 | [Amar kumar (@amark720)](https://github.com/amark720) | 0 | Public profile |
+| 5 | [Dalton Menezes (@daltonmenezes)](https://github.com/daltonmenezes) | 0 | Public profile |
+| 6 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 7 | [Julian (@iilatt)](https://github.com/iilatt) | 0 | Public profile |
+| 8 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
