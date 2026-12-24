@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 23, 2026 (UTC) |
-| Last successful update | 2026-12-23 21:55 UTC |
-| Indexed active public repositories | 96 |
-| Active developers | 6 |
-| Active developers with star-history data | 4 |
+| Data updated through | December 24, 2026 (UTC) |
+| Last successful update | 2026-12-24 02:35 UTC |
+| Indexed active public repositories | 78 |
+| Active developers | 1 |
+| Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,12 +61,7 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@avimf2005](https://github.com/avimf2005) | 33 days | 5,105 |
-| 2 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 4 days | 106 |
-| 3 | [@natarazworld](https://github.com/natarazworld) | 2 days | 34 |
-| 4 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 1 day | 1 |
-| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 1 day | 2 |
-| 6 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
+| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 34 days | 4,553 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +71,7 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 27 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
-| 2 | [wmyskxz/weekly](https://github.com/wmyskxz/weekly) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 16 | [View Repository](https://github.com/wmyskxz/weekly) |
-| 3 | [wmyskxz/MoreThanJava](https://github.com/wmyskxz/MoreThanJava) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 15 | [View Repository](https://github.com/wmyskxz/MoreThanJava) |
-| 4 | [wmyskxz/Tmall_SSM](https://github.com/wmyskxz/Tmall_SSM) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 7 | [View Repository](https://github.com/wmyskxz/Tmall_SSM) |
-| 5 | [MinCiencia/ConsejoCTCI](https://github.com/MinCiencia/ConsejoCTCI) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 2 | [View Repository](https://github.com/MinCiencia/ConsejoCTCI) |
-| 6 | [wmyskxz/wmyskxz.github.io](https://github.com/wmyskxz/wmyskxz.github.io) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 2 | [View Repository](https://github.com/wmyskxz/wmyskxz.github.io) |
-| 7 | [MinCiencia/ciencia_IA](https://github.com/MinCiencia/ciencia_IA) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 1 | [View Repository](https://github.com/MinCiencia/ciencia_IA) |
-| 8 | [MinCiencia/Datos-CambioClimatico](https://github.com/MinCiencia/Datos-CambioClimatico) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 1 | [View Repository](https://github.com/MinCiencia/Datos-CambioClimatico) |
-| 9 | [natarazworld/Junit-HttpUnit-Mockito](https://github.com/natarazworld/Junit-HttpUnit-Mockito) | [natarazworld (@natarazworld)](https://github.com/natarazworld) | 1 | [View Repository](https://github.com/natarazworld/Junit-HttpUnit-Mockito) |
-| 10 | [natarazworld/NTDP614Repo](https://github.com/natarazworld/NTDP614Repo) | [natarazworld (@natarazworld)](https://github.com/natarazworld) | 1 | [View Repository](https://github.com/natarazworld/NTDP614Repo) |
+| — | No repository star-history data available | — | — | — |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +81,7 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avimf2005](https://github.com/avimf2005) | 5,105 | 33 days |
-| 2 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 106 | 4 days |
-| 3 | [@natarazworld](https://github.com/natarazworld) | 34 | 2 days |
-| 4 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
-| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 2 | 1 day |
-| 6 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 1 | 1 day |
+| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 4,553 | 34 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +91,7 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@natarazworld](https://github.com/natarazworld) | 537 | Public profile |
-| 2 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 496 | Public profile |
-| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 442 | Public profile |
-| 4 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
-| 5 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 27 | Public profile |
-| 6 | [@avimf2005](https://github.com/avimf2005) | 1 | Public profile |
+| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 505 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +101,7 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@natarazworld](https://github.com/natarazworld) | 6 | Public profile |
-| 2 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 1 | Public profile |
-| 3 | [@avimf2005](https://github.com/avimf2005) | 0 | Public profile |
-| 4 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 0 | Public profile |
-| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 0 | Public profile |
-| 6 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
+| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
