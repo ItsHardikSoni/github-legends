@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 24, 2026 (UTC) |
-| Last successful update | 2026-12-24 02:35 UTC |
-| Indexed active public repositories | 78 |
-| Active developers | 1 |
-| Active developers with star-history data | 1 |
+| Last successful update | 2026-12-24 10:14 UTC |
+| Indexed active public repositories | 567 |
+| Active developers | 6 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,7 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 34 days | 4,553 |
+| 1 | [Ahmed Elsakaan (@ixahmedxi)](https://github.com/ixahmedxi) | 25 days | 3,463 |
+| 2 | [Paulo Salvatore (@paulosalvatore)](https://github.com/paulosalvatore) | 22 days | 15,347 |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 5 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 2 days | 11 |
+| 6 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 2 days | 57 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -71,7 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| — | No repository star-history data available | — | — | — |
+| 1 | [staudenmeir/laravel-adjacency-list](https://github.com/staudenmeir/laravel-adjacency-list) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 76 | [View Repository](https://github.com/staudenmeir/laravel-adjacency-list) |
+| 2 | [staudenmeir/eloquent-has-many-deep](https://github.com/staudenmeir/eloquent-has-many-deep) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 57 | [View Repository](https://github.com/staudenmeir/eloquent-has-many-deep) |
+| 3 | [staudenmeir/laravel-cte](https://github.com/staudenmeir/laravel-cte) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 35 | [View Repository](https://github.com/staudenmeir/laravel-cte) |
+| 4 | [staudenmeir/belongs-to-through](https://github.com/staudenmeir/belongs-to-through) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 25 | [View Repository](https://github.com/staudenmeir/belongs-to-through) |
+| 5 | [staudenmeir/eloquent-json-relations](https://github.com/staudenmeir/eloquent-json-relations) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 20 | [View Repository](https://github.com/staudenmeir/eloquent-json-relations) |
+| 6 | [ixahmedxi/orbitkit](https://github.com/ixahmedxi/orbitkit) | [ixahmedxi (@ixahmedxi)](https://github.com/ixahmedxi) | 17 | [View Repository](https://github.com/ixahmedxi/orbitkit) |
+| 7 | [staudenmeir/laravel-migration-views](https://github.com/staudenmeir/laravel-migration-views) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 15 | [View Repository](https://github.com/staudenmeir/laravel-migration-views) |
+| 8 | [ixahmedxi/typescript-monorepo-demo](https://github.com/ixahmedxi/typescript-monorepo-demo) | [ixahmedxi (@ixahmedxi)](https://github.com/ixahmedxi) | 7 | [View Repository](https://github.com/ixahmedxi/typescript-monorepo-demo) |
+| 9 | [paulosalvatore/claude-code-study](https://github.com/paulosalvatore/claude-code-study) | [paulosalvatore (@paulosalvatore)](https://github.com/paulosalvatore) | 7 | [View Repository](https://github.com/paulosalvatore/claude-code-study) |
+| 10 | [staudenmeir/eloquent-eager-limit](https://github.com/staudenmeir/eloquent-eager-limit) | [staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 6 | [View Repository](https://github.com/staudenmeir/eloquent-eager-limit) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -81,7 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 4,553 | 34 days |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [Paulo Salvatore (@paulosalvatore)](https://github.com/paulosalvatore) | 15,347 | 22 days |
+| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 4 | [Ahmed Elsakaan (@ixahmedxi)](https://github.com/ixahmedxi) | 3,463 | 25 days |
+| 5 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 57 | 2 days |
+| 6 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 11 | 2 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -91,7 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 505 | Public profile |
+| 1 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 1,738 | Public profile |
+| 2 | [Paulo Salvatore (@paulosalvatore)](https://github.com/paulosalvatore) | 1,548 | Public profile |
+| 3 | [Ahmed Elsakaan (@ixahmedxi)](https://github.com/ixahmedxi) | 1,079 | Public profile |
+| 4 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 1,076 | Public profile |
+| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 6 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -101,7 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Liam (@liamsloane)](https://github.com/liamsloane) | 1 | Public profile |
+| 1 | [Paulo Salvatore (@paulosalvatore)](https://github.com/paulosalvatore) | 5 | Public profile |
+| 2 | [Ahmed Elsakaan (@ixahmedxi)](https://github.com/ixahmedxi) | 1 | Public profile |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 5 | [Rob Davis (@pahimar)](https://github.com/pahimar) | 0 | Public profile |
+| 6 | [Jonas Staudenmeir (@staudenmeir)](https://github.com/staudenmeir) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
