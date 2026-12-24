@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 24, 2026 (UTC) |
-| Last successful update | 2026-12-24 17:16 UTC |
-| Indexed active public repositories | 269 |
-| Active developers | 5 |
-| Active developers with star-history data | 3 |
+| Last successful update | 2026-12-24 22:00 UTC |
+| Indexed active public repositories | 1,145 |
+| Active developers | 12 |
+| Active developers with star-history data | 9 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Carlos Ferreira (@carlosfgti)](https://github.com/carlosfgti) | 20 days | 4,334 |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 3 | [Shalvah (@shalvah)](https://github.com/shalvah) | 5 days | 427 |
-| 4 | [@cbeams](https://github.com/cbeams) | 1 day | 32 |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
+| 1 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 75 days | 1,419 |
+| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 55 days | 6,585 |
+| 3 | [George Hotz (@geohot)](https://github.com/geohot) | 44 days | 3,164 |
+| 4 | [Anthony Fu (@antfu)](https://github.com/antfu) | 27 days | 4,673 |
+| 5 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20 days | 1,099 |
+| 6 | [Andrej (@karpathy)](https://github.com/karpathy) | 13 days | 362 |
+| 7 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 11 days | 421 |
+| 8 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 7 days | 803 |
+| 9 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
+| 10 | [@ojbench](https://github.com/ojbench) | 3 days | 132 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [shalvah/DownloadThisVideo](https://github.com/shalvah/DownloadThisVideo) | [shalvah (@shalvah)](https://github.com/shalvah) | 4 | [View Repository](https://github.com/shalvah/DownloadThisVideo) |
-| 2 | [shalvah/Free-for-students](https://github.com/shalvah/Free-for-students) | [shalvah (@shalvah)](https://github.com/shalvah) | 4 | [View Repository](https://github.com/shalvah/Free-for-students) |
-| 3 | [shalvah/oldtweets.today](https://github.com/shalvah/oldtweets.today) | [shalvah (@shalvah)](https://github.com/shalvah) | 2 | [View Repository](https://github.com/shalvah/oldtweets.today) |
-| 4 | [carlosfgti/OWASP](https://github.com/carlosfgti/OWASP) | [carlosfgti (@carlosfgti)](https://github.com/carlosfgti) | 1 | [View Repository](https://github.com/carlosfgti/OWASP) |
-| 5 | [cbeams/lfs-test](https://github.com/cbeams/lfs-test) | [cbeams (@cbeams)](https://github.com/cbeams) | 1 | [View Repository](https://github.com/cbeams/lfs-test) |
-| 6 | [shalvah/advent-of-code-solutions](https://github.com/shalvah/advent-of-code-solutions) | [shalvah (@shalvah)](https://github.com/shalvah) | 1 | [View Repository](https://github.com/shalvah/advent-of-code-solutions) |
-| 7 | [shalvah/cors-escape](https://github.com/shalvah/cors-escape) | [shalvah (@shalvah)](https://github.com/shalvah) | 1 | [View Repository](https://github.com/shalvah/cors-escape) |
-| 8 | [shalvah/indie-tools](https://github.com/shalvah/indie-tools) | [shalvah (@shalvah)](https://github.com/shalvah) | 1 | [View Repository](https://github.com/shalvah/indie-tools) |
-| 9 | [shalvah/queue-rb](https://github.com/shalvah/queue-rb) | [shalvah (@shalvah)](https://github.com/shalvah) | 1 | [View Repository](https://github.com/shalvah/queue-rb) |
-| 10 | [shalvah/rearjackman](https://github.com/shalvah/rearjackman) | [shalvah (@shalvah)](https://github.com/shalvah) | 1 | [View Repository](https://github.com/shalvah/rearjackman) |
+| 1 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | [karpathy (@karpathy)](https://github.com/karpathy) | 102,881 | [View Repository](https://github.com/karpathy/autoresearch) |
+| 2 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | [donnemartin (@donnemartin)](https://github.com/donnemartin) | 54,991 | [View Repository](https://github.com/donnemartin/system-design-primer) |
+| 3 | [karpathy/nanochat](https://github.com/karpathy/nanochat) | [karpathy (@karpathy)](https://github.com/karpathy) | 22,922 | [View Repository](https://github.com/karpathy/nanochat) |
+| 4 | [3b1b/manim](https://github.com/3b1b/manim) | [3b1b (@3b1b)](https://github.com/3b1b) | 16,441 | [View Repository](https://github.com/3b1b/manim) |
+| 5 | [karpathy/llm-council](https://github.com/karpathy/llm-council) | [karpathy (@karpathy)](https://github.com/karpathy) | 15,799 | [View Repository](https://github.com/karpathy/llm-council) |
+| 6 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | [karpathy (@karpathy)](https://github.com/karpathy) | 15,113 | [View Repository](https://github.com/karpathy/nanoGPT) |
+| 7 | [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | [karpathy (@karpathy)](https://github.com/karpathy) | 7,589 | [View Repository](https://github.com/karpathy/nn-zero-to-hero) |
+| 8 | [antfu/skills](https://github.com/antfu/skills) | [antfu (@antfu)](https://github.com/antfu) | 6,176 | [View Repository](https://github.com/antfu/skills) |
+| 9 | [karpathy/micrograd](https://github.com/karpathy/micrograd) | [karpathy (@karpathy)](https://github.com/karpathy) | 5,510 | [View Repository](https://github.com/karpathy/micrograd) |
+| 10 | [mouredev/Hello-Python](https://github.com/mouredev/Hello-Python) | [mouredev (@mouredev)](https://github.com/mouredev) | 5,268 | [View Repository](https://github.com/mouredev/Hello-Python) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +99,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [Carlos Ferreira (@carlosfgti)](https://github.com/carlosfgti) | 4,334 | 20 days |
-| 3 | [Shalvah (@shalvah)](https://github.com/shalvah) | 427 | 5 days |
-| 4 | [@cbeams](https://github.com/cbeams) | 32 | 1 day |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
+| 1 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 6,585 | 55 days |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
+| 3 | [Anthony Fu (@antfu)](https://github.com/antfu) | 4,673 | 27 days |
+| 4 | [George Hotz (@geohot)](https://github.com/geohot) | 3,164 | 44 days |
+| 5 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 1,419 | 75 days |
+| 6 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 1,099 | 20 days |
+| 7 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 803 | 7 days |
+| 8 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 421 | 11 days |
+| 9 | [Andrej (@karpathy)](https://github.com/karpathy) | 362 | 13 days |
+| 10 | [@ojbench](https://github.com/ojbench) | 132 | 3 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@cbeams](https://github.com/cbeams) | 790 | Public profile |
-| 2 | [Shalvah (@shalvah)](https://github.com/shalvah) | 746 | Public profile |
-| 3 | [Carlos Ferreira (@carlosfgti)](https://github.com/carlosfgti) | 743 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [Andrej (@karpathy)](https://github.com/karpathy) | 239,810 | Public profile |
+| 2 | [George Hotz (@geohot)](https://github.com/geohot) | 48,288 | Public profile |
+| 3 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 42,711 | Public profile |
+| 4 | [Anthony Fu (@antfu)](https://github.com/antfu) | 41,387 | Public profile |
+| 5 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 38,356 | Public profile |
+| 6 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 35,334 | Public profile |
+| 7 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 32,701 | Public profile |
+| 8 | [Donne Martin (@donnemartin)](https://github.com/donnemartin) | 24,955 | Public profile |
+| 9 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 20,618 | Public profile |
+| 10 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20,588 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Shalvah (@shalvah)](https://github.com/shalvah) | 4 | Public profile |
-| 2 | [Carlos Ferreira (@carlosfgti)](https://github.com/carlosfgti) | 3 | Public profile |
-| 3 | [@cbeams](https://github.com/cbeams) | 0 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 1 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 33 | Public profile |
+| 2 | [Anthony Fu (@antfu)](https://github.com/antfu) | 29 | Public profile |
+| 3 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 13 | Public profile |
+| 4 | [George Hotz (@geohot)](https://github.com/geohot) | 4 | Public profile |
+| 5 | [Andrej (@karpathy)](https://github.com/karpathy) | 3 | Public profile |
+| 6 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 2 | Public profile |
+| 7 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 1 | Public profile |
+| 8 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 0 | Public profile |
+| 9 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 0 | Public profile |
+| 10 | [Donne Martin (@donnemartin)](https://github.com/donnemartin) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
