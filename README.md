@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 25, 2026 (UTC) |
-| Last successful update | 2026-12-25 10:23 UTC |
-| Indexed active public repositories | 131 |
-| Active developers | 9 |
-| Active developers with star-history data | 5 |
+| Last successful update | 2026-12-25 17:41 UTC |
+| Indexed active public repositories | 306 |
+| Active developers | 7 |
+| Active developers with star-history data | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,15 +61,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Lucas (@xianhu)](https://github.com/xianhu) | 20 days | 1,625 |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 3 | [张风捷特烈 (@toly1994328)](https://github.com/toly1994328) | 9 days | 537 |
-| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 6 | [BIGDONGDONG (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 3 days | 50 |
-| 7 | [Gregory McCubbin (@gwmccubbin)](https://github.com/gwmccubbin) | 3 days | 48 |
-| 8 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
-| 9 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 1 |
+| 1 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 36 days | 5,524 |
+| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 34 days | 5,104 |
+| 3 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 20 days | 1,018 |
+| 4 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 20 days | 9,433 |
+| 5 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 1 day | 22 |
+| 6 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 1 day | 6 |
+| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -79,16 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [xianhu/LearnPython](https://github.com/xianhu/LearnPython) | [xianhu (@xianhu)](https://github.com/xianhu) | 494 | [View Repository](https://github.com/xianhu/LearnPython) |
-| 2 | [toly1994328/FlutterUnit](https://github.com/toly1994328/FlutterUnit) | [toly1994328 (@toly1994328)](https://github.com/toly1994328) | 237 | [View Repository](https://github.com/toly1994328/FlutterUnit) |
-| 3 | [bigdongdongCLUB/StreamSwitch](https://github.com/bigdongdongCLUB/StreamSwitch) | [bigdongdongCLUB (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 34 | [View Repository](https://github.com/bigdongdongCLUB/StreamSwitch) |
-| 4 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
-| 5 | [xianhu/PSpider](https://github.com/xianhu/PSpider) | [xianhu (@xianhu)](https://github.com/xianhu) | 17 | [View Repository](https://github.com/xianhu/PSpider) |
-| 6 | [toly1994328/flash_im_by_ai](https://github.com/toly1994328/flash_im_by_ai) | [toly1994328 (@toly1994328)](https://github.com/toly1994328) | 13 | [View Repository](https://github.com/toly1994328/flash_im_by_ai) |
-| 7 | [toly1994328/toly_game](https://github.com/toly1994328/toly_game) | [toly1994328 (@toly1994328)](https://github.com/toly1994328) | 8 | [View Repository](https://github.com/toly1994328/toly_game) |
-| 8 | [bigdongdongCLUB/hello-world](https://github.com/bigdongdongCLUB/hello-world) | [bigdongdongCLUB (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 5 | [View Repository](https://github.com/bigdongdongCLUB/hello-world) |
-| 9 | [bigdongdongCLUB/EmbyPanel](https://github.com/bigdongdongCLUB/EmbyPanel) | [bigdongdongCLUB (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 3 | [View Repository](https://github.com/bigdongdongCLUB/EmbyPanel) |
-| 10 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
+| 1 | [Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 12,391 | [View Repository](https://github.com/Diolinux/PhotoGIMP) |
+| 2 | [IAmBlackHacker/Facebook-BruteForce](https://github.com/IAmBlackHacker/Facebook-BruteForce) | [IAmBlackHacker (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 216 | [View Repository](https://github.com/IAmBlackHacker/Facebook-BruteForce) |
+| 3 | [Hvass-Labs/Finance-Research](https://github.com/Hvass-Labs/Finance-Research) | [Hvass-Labs (@Hvass-Labs)](https://github.com/Hvass-Labs) | 70 | [View Repository](https://github.com/Hvass-Labs/Finance-Research) |
+| 4 | [Hvass-Labs/TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) | [Hvass-Labs (@Hvass-Labs)](https://github.com/Hvass-Labs) | 67 | [View Repository](https://github.com/Hvass-Labs/TensorFlow-Tutorials) |
+| 5 | [YouXianMing/Animations](https://github.com/YouXianMing/Animations) | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 14 | [View Repository](https://github.com/YouXianMing/Animations) |
+| 6 | [Berkantcen/codex-productivity-starter](https://github.com/Berkantcen/codex-productivity-starter) | [Berkantcen (@Berkantcen)](https://github.com/Berkantcen) | 10 | [View Repository](https://github.com/Berkantcen/codex-productivity-starter) |
+| 7 | [Diolinux/Linux-Mint-19.x-PosInstall](https://github.com/Diolinux/Linux-Mint-19.x-PosInstall) | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 9 | [View Repository](https://github.com/Diolinux/Linux-Mint-19.x-PosInstall) |
+| 8 | [Diolinux/PacketTracer-AppImage](https://github.com/Diolinux/PacketTracer-AppImage) | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 9 | [View Repository](https://github.com/Diolinux/PacketTracer-AppImage) |
+| 9 | [IAmBlackHacker/Facebook-phishing](https://github.com/IAmBlackHacker/Facebook-phishing) | [IAmBlackHacker (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 7 | [View Repository](https://github.com/IAmBlackHacker/Facebook-phishing) |
+| 10 | [YouXianMing/YoCelsius](https://github.com/YouXianMing/YoCelsius) | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 7 | [View Repository](https://github.com/YouXianMing/YoCelsius) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -98,15 +96,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 4 | [Lucas (@xianhu)](https://github.com/xianhu) | 1,625 | 20 days |
-| 5 | [张风捷特烈 (@toly1994328)](https://github.com/toly1994328) | 537 | 9 days |
-| 6 | [BIGDONGDONG (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 50 | 3 days |
-| 7 | [Gregory McCubbin (@gwmccubbin)](https://github.com/gwmccubbin) | 48 | 3 days |
-| 8 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
-| 9 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 | 1 day |
+| 1 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 9,433 | 20 days |
+| 2 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 5,524 | 36 days |
+| 3 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 5,104 | 34 days |
+| 4 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 1,018 | 20 days |
+| 5 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 22 | 1 day |
+| 6 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 6 | 1 day |
+| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -116,15 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Gregory McCubbin (@gwmccubbin)](https://github.com/gwmccubbin) | 1,668 | Public profile |
-| 2 | [BIGDONGDONG (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 1,180 | Public profile |
-| 3 | [Lucas (@xianhu)](https://github.com/xianhu) | 1,171 | Public profile |
-| 4 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
-| 5 | [张风捷特烈 (@toly1994328)](https://github.com/toly1994328) | 1,031 | Public profile |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 7 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
-| 9 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 2,078 | Public profile |
+| 2 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 1,779 | Public profile |
+| 3 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
+| 4 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 1,410 | Public profile |
+| 5 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 1,410 | Public profile |
+| 6 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 1,289 | Public profile |
+| 7 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -134,15 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [张风捷特烈 (@toly1994328)](https://github.com/toly1994328) | 4 | Public profile |
-| 2 | [BIGDONGDONG (@bigdongdongCLUB)](https://github.com/bigdongdongCLUB) | 3 | Public profile |
-| 3 | [Gregory McCubbin (@gwmccubbin)](https://github.com/gwmccubbin) | 3 | Public profile |
-| 4 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
-| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 7 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
-| 8 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
-| 9 | [Lucas (@xianhu)](https://github.com/xianhu) | 0 | Public profile |
+| 1 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 24 | Public profile |
+| 2 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 3 | Public profile |
+| 3 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 2 | Public profile |
+| 4 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 1 | Public profile |
+| 5 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 0 | Public profile |
+| 6 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 0 | Public profile |
+| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
