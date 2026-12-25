@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 25, 2026 (UTC) |
-| Last successful update | 2026-12-25 17:41 UTC |
-| Indexed active public repositories | 306 |
-| Active developers | 7 |
-| Active developers with star-history data | 6 |
+| Last successful update | 2026-12-25 22:49 UTC |
+| Indexed active public repositories | 1,362 |
+| Active developers | 11 |
+| Active developers with star-history data | 9 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,13 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 36 days | 5,524 |
-| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 34 days | 5,104 |
-| 3 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 20 days | 1,018 |
-| 4 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 20 days | 9,433 |
-| 5 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 1 day | 22 |
-| 6 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 1 day | 6 |
-| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 day | 1 |
+| 1 | [Hadley Wickham (@hadley)](https://github.com/hadley) | 359 days | 5,345 |
+| 2 | [Mitchell Hashimoto (@mitchellh)](https://github.com/mitchellh) | 359 days | 10,590 |
+| 3 | [Ben Awad (@benawad)](https://github.com/benawad) | 220 days | 21,426 |
+| 4 | [DIYgod (@DIYgod)](https://github.com/DIYgod) | 54 days | 10,827 |
+| 5 | [Hitesh Choudhary (@hiteshchoudhary)](https://github.com/hiteshchoudhary) | 32 days | 3,651 |
+| 6 | [Asabeneh (@Asabeneh)](https://github.com/Asabeneh) | 17 days | 703 |
+| 7 | [Mu Li (@mli)](https://github.com/mli) | 9 days | 336 |
+| 8 | [Gustavo Guanabara (@gustavoguanabara)](https://github.com/gustavoguanabara) | 6 days | 396 |
+| 9 | [骆昊 (@jackfrued)](https://github.com/jackfrued) | 2 days | 58 |
+| 10 | [dsfsdf dumbest  (@marklove5102)](https://github.com/marklove5102) | 2 days | 148 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 12,391 | [View Repository](https://github.com/Diolinux/PhotoGIMP) |
-| 2 | [IAmBlackHacker/Facebook-BruteForce](https://github.com/IAmBlackHacker/Facebook-BruteForce) | [IAmBlackHacker (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 216 | [View Repository](https://github.com/IAmBlackHacker/Facebook-BruteForce) |
-| 3 | [Hvass-Labs/Finance-Research](https://github.com/Hvass-Labs/Finance-Research) | [Hvass-Labs (@Hvass-Labs)](https://github.com/Hvass-Labs) | 70 | [View Repository](https://github.com/Hvass-Labs/Finance-Research) |
-| 4 | [Hvass-Labs/TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) | [Hvass-Labs (@Hvass-Labs)](https://github.com/Hvass-Labs) | 67 | [View Repository](https://github.com/Hvass-Labs/TensorFlow-Tutorials) |
-| 5 | [YouXianMing/Animations](https://github.com/YouXianMing/Animations) | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 14 | [View Repository](https://github.com/YouXianMing/Animations) |
-| 6 | [Berkantcen/codex-productivity-starter](https://github.com/Berkantcen/codex-productivity-starter) | [Berkantcen (@Berkantcen)](https://github.com/Berkantcen) | 10 | [View Repository](https://github.com/Berkantcen/codex-productivity-starter) |
-| 7 | [Diolinux/Linux-Mint-19.x-PosInstall](https://github.com/Diolinux/Linux-Mint-19.x-PosInstall) | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 9 | [View Repository](https://github.com/Diolinux/Linux-Mint-19.x-PosInstall) |
-| 8 | [Diolinux/PacketTracer-AppImage](https://github.com/Diolinux/PacketTracer-AppImage) | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 9 | [View Repository](https://github.com/Diolinux/PacketTracer-AppImage) |
-| 9 | [IAmBlackHacker/Facebook-phishing](https://github.com/IAmBlackHacker/Facebook-phishing) | [IAmBlackHacker (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 7 | [View Repository](https://github.com/IAmBlackHacker/Facebook-phishing) |
-| 10 | [YouXianMing/YoCelsius](https://github.com/YouXianMing/YoCelsius) | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 7 | [View Repository](https://github.com/YouXianMing/YoCelsius) |
+| 1 | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | [Asabeneh (@Asabeneh)](https://github.com/Asabeneh) | 28,112 | [View Repository](https://github.com/Asabeneh/30-Days-Of-Python) |
+| 2 | [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | [jackfrued (@jackfrued)](https://github.com/jackfrued) | 14,669 | [View Repository](https://github.com/jackfrued/Python-100-Days) |
+| 3 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | [DIYgod (@DIYgod)](https://github.com/DIYgod) | 7,870 | [View Repository](https://github.com/DIYgod/RSSHub) |
+| 4 | [mitchellh/vouch](https://github.com/mitchellh/vouch) | [mitchellh (@mitchellh)](https://github.com/mitchellh) | 5,257 | [View Repository](https://github.com/mitchellh/vouch) |
+| 5 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | [DIYgod (@DIYgod)](https://github.com/DIYgod) | 3,651 | [View Repository](https://github.com/DIYgod/pinky) |
+| 6 | [mli/paper-reading](https://github.com/mli/paper-reading) | [mli (@mli)](https://github.com/mli) | 2,486 | [View Repository](https://github.com/mli/paper-reading) |
+| 7 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | [Asabeneh (@Asabeneh)](https://github.com/Asabeneh) | 2,191 | [View Repository](https://github.com/Asabeneh/30-Days-Of-JavaScript) |
+| 8 | [hiteshchoudhary/chai-aur-react](https://github.com/hiteshchoudhary/chai-aur-react) | [hiteshchoudhary (@hiteshchoudhary)](https://github.com/hiteshchoudhary) | 1,489 | [View Repository](https://github.com/hiteshchoudhary/chai-aur-react) |
+| 9 | [hiteshchoudhary/apihub](https://github.com/hiteshchoudhary/apihub) | [hiteshchoudhary (@hiteshchoudhary)](https://github.com/hiteshchoudhary) | 1,459 | [View Repository](https://github.com/hiteshchoudhary/apihub) |
+| 10 | [gustavoguanabara/html-css](https://github.com/gustavoguanabara/html-css) | [gustavoguanabara (@gustavoguanabara)](https://github.com/gustavoguanabara) | 1,359 | [View Repository](https://github.com/gustavoguanabara/html-css) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +99,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 9,433 | 20 days |
-| 2 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 5,524 | 36 days |
-| 3 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 5,104 | 34 days |
-| 4 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 1,018 | 20 days |
-| 5 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 22 | 1 day |
-| 6 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 6 | 1 day |
-| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1 | 1 day |
+| 1 | [Ben Awad (@benawad)](https://github.com/benawad) | 21,426 | 220 days |
+| 2 | [DIYgod (@DIYgod)](https://github.com/DIYgod) | 10,827 | 54 days |
+| 3 | [Mitchell Hashimoto (@mitchellh)](https://github.com/mitchellh) | 10,590 | 359 days |
+| 4 | [Hadley Wickham (@hadley)](https://github.com/hadley) | 5,345 | 359 days |
+| 5 | [Hitesh Choudhary (@hiteshchoudhary)](https://github.com/hiteshchoudhary) | 3,651 | 32 days |
+| 6 | [Asabeneh (@Asabeneh)](https://github.com/Asabeneh) | 703 | 17 days |
+| 7 | [Gustavo Guanabara (@gustavoguanabara)](https://github.com/gustavoguanabara) | 396 | 6 days |
+| 8 | [Mu Li (@mli)](https://github.com/mli) | 336 | 9 days |
+| 9 | [dsfsdf dumbest  (@marklove5102)](https://github.com/marklove5102) | 148 | 2 days |
+| 10 | [骆昊 (@jackfrued)](https://github.com/jackfrued) | 58 | 2 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 2,078 | Public profile |
-| 2 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 1,779 | Public profile |
-| 3 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 1,691 | Public profile |
-| 4 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 1,410 | Public profile |
-| 5 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 1,410 | Public profile |
-| 6 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 1,289 | Public profile |
-| 7 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 1 | Public profile |
+| 1 | [Gustavo Guanabara (@gustavoguanabara)](https://github.com/gustavoguanabara) | 119,108 | Public profile |
+| 2 | [Hitesh Choudhary (@hiteshchoudhary)](https://github.com/hiteshchoudhary) | 62,073 | Public profile |
+| 3 | [Ben Awad (@benawad)](https://github.com/benawad) | 28,840 | Public profile |
+| 4 | [Hadley Wickham (@hadley)](https://github.com/hadley) | 26,850 | Public profile |
+| 5 | [Mitchell Hashimoto (@mitchellh)](https://github.com/mitchellh) | 26,263 | Public profile |
+| 6 | [Mu Li (@mli)](https://github.com/mli) | 23,964 | Public profile |
+| 7 | [Asabeneh (@Asabeneh)](https://github.com/Asabeneh) | 22,707 | Public profile |
+| 8 | [骆昊 (@jackfrued)](https://github.com/jackfrued) | 17,458 | Public profile |
+| 9 | [DIYgod (@DIYgod)](https://github.com/DIYgod) | 16,168 | Public profile |
+| 10 | [dsfsdf dumbest  (@marklove5102)](https://github.com/marklove5102) | 49 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Ehoneah Obed (@ehoneahobed)](https://github.com/ehoneahobed) | 24 | Public profile |
-| 2 | [Diolinux (@Diolinux)](https://github.com/Diolinux) | 3 | Public profile |
-| 3 | [Lokesh Bhoyar (@IAmBlackHacker)](https://github.com/IAmBlackHacker) | 2 | Public profile |
-| 4 | [Berkant CEN (@Berkantcen)](https://github.com/Berkantcen) | 1 | Public profile |
-| 5 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 0 | Public profile |
-| 6 | [@Hvass-Labs](https://github.com/Hvass-Labs) | 0 | Public profile |
-| 7 | [YouXianMing (@YouXianMing)](https://github.com/YouXianMing) | 0 | Public profile |
+| 1 | [Hadley Wickham (@hadley)](https://github.com/hadley) | 137 | Public profile |
+| 2 | [Asabeneh (@Asabeneh)](https://github.com/Asabeneh) | 25 | Public profile |
+| 3 | [DIYgod (@DIYgod)](https://github.com/DIYgod) | 18 | Public profile |
+| 4 | [骆昊 (@jackfrued)](https://github.com/jackfrued) | 18 | Public profile |
+| 5 | [Hitesh Choudhary (@hiteshchoudhary)](https://github.com/hiteshchoudhary) | 14 | Public profile |
+| 6 | [Gustavo Guanabara (@gustavoguanabara)](https://github.com/gustavoguanabara) | 8 | Public profile |
+| 7 | [Mitchell Hashimoto (@mitchellh)](https://github.com/mitchellh) | 6 | Public profile |
+| 8 | [Ben Awad (@benawad)](https://github.com/benawad) | 3 | Public profile |
+| 9 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 0 | Public profile |
+| 10 | [dsfsdf dumbest  (@marklove5102)](https://github.com/marklove5102) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
