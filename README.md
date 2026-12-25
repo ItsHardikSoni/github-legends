@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 24, 2026 (UTC) |
-| Last successful update | 2026-12-24 22:00 UTC |
-| Indexed active public repositories | 1,145 |
-| Active developers | 12 |
-| Active developers with star-history data | 9 |
+| Data updated through | December 25, 2026 (UTC) |
+| Last successful update | 2026-12-25 02:31 UTC |
+| Indexed active public repositories | 543 |
+| Active developers | 7 |
+| Active developers with star-history data | 5 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,16 +61,13 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 75 days | 1,419 |
-| 2 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 55 days | 6,585 |
-| 3 | [George Hotz (@geohot)](https://github.com/geohot) | 44 days | 3,164 |
-| 4 | [Anthony Fu (@antfu)](https://github.com/antfu) | 27 days | 4,673 |
-| 5 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20 days | 1,099 |
-| 6 | [Andrej (@karpathy)](https://github.com/karpathy) | 13 days | 362 |
-| 7 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 11 days | 421 |
-| 8 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 7 days | 803 |
-| 9 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
-| 10 | [@ojbench](https://github.com/ojbench) | 3 days | 132 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 2 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 12 days | 5,100 |
+| 3 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 6 days | 67 |
+| 4 | [@codingspecialist](https://github.com/codingspecialist) | 5 days | 107 |
+| 5 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 3 days | 41 |
+| 6 | [Nicholas Felton (@feltron)](https://github.com/feltron) | 2 days | 2 |
+| 7 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 1 day | 8 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -80,16 +77,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | [karpathy (@karpathy)](https://github.com/karpathy) | 102,881 | [View Repository](https://github.com/karpathy/autoresearch) |
-| 2 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | [donnemartin (@donnemartin)](https://github.com/donnemartin) | 54,991 | [View Repository](https://github.com/donnemartin/system-design-primer) |
-| 3 | [karpathy/nanochat](https://github.com/karpathy/nanochat) | [karpathy (@karpathy)](https://github.com/karpathy) | 22,922 | [View Repository](https://github.com/karpathy/nanochat) |
-| 4 | [3b1b/manim](https://github.com/3b1b/manim) | [3b1b (@3b1b)](https://github.com/3b1b) | 16,441 | [View Repository](https://github.com/3b1b/manim) |
-| 5 | [karpathy/llm-council](https://github.com/karpathy/llm-council) | [karpathy (@karpathy)](https://github.com/karpathy) | 15,799 | [View Repository](https://github.com/karpathy/llm-council) |
-| 6 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | [karpathy (@karpathy)](https://github.com/karpathy) | 15,113 | [View Repository](https://github.com/karpathy/nanoGPT) |
-| 7 | [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | [karpathy (@karpathy)](https://github.com/karpathy) | 7,589 | [View Repository](https://github.com/karpathy/nn-zero-to-hero) |
-| 8 | [antfu/skills](https://github.com/antfu/skills) | [antfu (@antfu)](https://github.com/antfu) | 6,176 | [View Repository](https://github.com/antfu/skills) |
-| 9 | [karpathy/micrograd](https://github.com/karpathy/micrograd) | [karpathy (@karpathy)](https://github.com/karpathy) | 5,510 | [View Repository](https://github.com/karpathy/micrograd) |
-| 10 | [mouredev/Hello-Python](https://github.com/mouredev/Hello-Python) | [mouredev (@mouredev)](https://github.com/mouredev) | 5,268 | [View Repository](https://github.com/mouredev/Hello-Python) |
+| 1 | [X1r0z/JNDIMap](https://github.com/X1r0z/JNDIMap) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 60 | [View Repository](https://github.com/X1r0z/JNDIMap) |
+| 2 | [D4stiny/spectre](https://github.com/D4stiny/spectre) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 25 | [View Repository](https://github.com/D4stiny/spectre) |
+| 3 | [AnoyiX/agent-stock](https://github.com/AnoyiX/agent-stock) | [AnoyiX (@AnoyiX)](https://github.com/AnoyiX) | 20 | [View Repository](https://github.com/AnoyiX/agent-stock) |
+| 4 | [X1r0z/pivot-rs](https://github.com/X1r0z/pivot-rs) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 10 | [View Repository](https://github.com/X1r0z/pivot-rs) |
+| 5 | [X1r0z/memshell-killer](https://github.com/X1r0z/memshell-killer) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 9 | [View Repository](https://github.com/X1r0z/memshell-killer) |
+| 6 | [D4stiny/ThreadJect](https://github.com/D4stiny/ThreadJect) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 8 | [View Repository](https://github.com/D4stiny/ThreadJect) |
+| 7 | [AnoyiX/grpc-spring-boot-starter](https://github.com/AnoyiX/grpc-spring-boot-starter) | [AnoyiX (@AnoyiX)](https://github.com/AnoyiX) | 3 | [View Repository](https://github.com/AnoyiX/grpc-spring-boot-starter) |
+| 8 | [codingspecialist/Sringboot-Security-Basic-V1](https://github.com/codingspecialist/Sringboot-Security-Basic-V1) | [codingspecialist (@codingspecialist)](https://github.com/codingspecialist) | 3 | [View Repository](https://github.com/codingspecialist/Sringboot-Security-Basic-V1) |
+| 9 | [D4stiny/ForkPlayground](https://github.com/D4stiny/ForkPlayground) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 3 | [View Repository](https://github.com/D4stiny/ForkPlayground) |
+| 10 | [D4stiny/PeaceMaker](https://github.com/D4stiny/PeaceMaker) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 3 | [View Repository](https://github.com/D4stiny/PeaceMaker) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -99,16 +96,13 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 6,585 | 55 days |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
-| 3 | [Anthony Fu (@antfu)](https://github.com/antfu) | 4,673 | 27 days |
-| 4 | [George Hotz (@geohot)](https://github.com/geohot) | 3,164 | 44 days |
-| 5 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 1,419 | 75 days |
-| 6 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 1,099 | 20 days |
-| 7 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 803 | 7 days |
-| 8 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 421 | 11 days |
-| 9 | [Andrej (@karpathy)](https://github.com/karpathy) | 362 | 13 days |
-| 10 | [@ojbench](https://github.com/ojbench) | 132 | 3 days |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 2 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 5,100 | 12 days |
+| 3 | [@codingspecialist](https://github.com/codingspecialist) | 107 | 5 days |
+| 4 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 67 | 6 days |
+| 5 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 41 | 3 days |
+| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 8 | 1 day |
+| 7 | [Nicholas Felton (@feltron)](https://github.com/feltron) | 2 | 2 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -118,16 +112,13 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Andrej (@karpathy)](https://github.com/karpathy) | 239,810 | Public profile |
-| 2 | [George Hotz (@geohot)](https://github.com/geohot) | 48,288 | Public profile |
-| 3 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 42,711 | Public profile |
-| 4 | [Anthony Fu (@antfu)](https://github.com/antfu) | 41,387 | Public profile |
-| 5 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 38,356 | Public profile |
-| 6 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 35,334 | Public profile |
-| 7 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 32,701 | Public profile |
-| 8 | [Donne Martin (@donnemartin)](https://github.com/donnemartin) | 24,955 | Public profile |
-| 9 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 20,618 | Public profile |
-| 10 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 20,588 | Public profile |
+| 1 | [@codingspecialist](https://github.com/codingspecialist) | 798 | Public profile |
+| 2 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 782 | Public profile |
+| 3 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 705 | Public profile |
+| 4 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 679 | Public profile |
+| 5 | [Nicholas Felton (@feltron)](https://github.com/feltron) | 658 | Public profile |
+| 6 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 7 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -137,16 +128,13 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Abhishek Veeramalla (@iam-veeramalla)](https://github.com/iam-veeramalla) | 33 | Public profile |
-| 2 | [Anthony Fu (@antfu)](https://github.com/antfu) | 29 | Public profile |
-| 3 | [Paul Irish (@paulirish)](https://github.com/paulirish) | 13 | Public profile |
-| 4 | [George Hotz (@geohot)](https://github.com/geohot) | 4 | Public profile |
-| 5 | [Andrej (@karpathy)](https://github.com/karpathy) | 3 | Public profile |
-| 6 | [Simo Edwin (@developedbyed)](https://github.com/developedbyed) | 2 | Public profile |
-| 7 | [Brais Moure (@mouredev)](https://github.com/mouredev) | 1 | Public profile |
-| 8 | [Grant Sanderson (@3b1b)](https://github.com/3b1b) | 0 | Public profile |
-| 9 | [Angela Yu (@angelabauer)](https://github.com/angelabauer) | 0 | Public profile |
-| 10 | [Donne Martin (@donnemartin)](https://github.com/donnemartin) | 0 | Public profile |
+| 1 | [@codingspecialist](https://github.com/codingspecialist) | 18 | Public profile |
+| 2 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 4 | Public profile |
+| 3 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 3 | Public profile |
+| 4 | [Nicholas Felton (@feltron)](https://github.com/feltron) | 1 | Public profile |
+| 5 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 0 | Public profile |
+| 6 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 7 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
