@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 26, 2026 (UTC) |
-| Last successful update | 2026-12-26 09:50 UTC |
-| Indexed active public repositories | 6 |
-| Active developers | 3 |
-| Active developers with star-history data | 1 |
+| Last successful update | 2026-12-26 16:19 UTC |
+| Indexed active public repositories | 121 |
+| Active developers | 4 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,9 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@avimf2005](https://github.com/avimf2005) | 33 days | 5,105 |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 510 |
-| 3 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
+| 1 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 34 days | 5,104 |
+| 2 | [闪闪 (@sunnyhuang42)](https://github.com/sunnyhuang42) | 22 days | 1,036 |
+| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 1 day | 6 |
+| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 1 day | 6 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -73,7 +74,8 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 27 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
+| 1 | [kj89/testnet_manuals](https://github.com/kj89/testnet_manuals) | [kj89 (@kj89)](https://github.com/kj89) | 1 | [View Repository](https://github.com/kj89/testnet_manuals) |
+| 2 | [sunnyhuang42/Road2StrategyPM](https://github.com/sunnyhuang42/Road2StrategyPM) | [sunnyhuang42 (@sunnyhuang42)](https://github.com/sunnyhuang42) | 1 | [View Repository](https://github.com/sunnyhuang42/Road2StrategyPM) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -83,9 +85,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avimf2005](https://github.com/avimf2005) | 5,105 | 33 days |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 510 | 16 days |
-| 3 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
+| 1 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 5,104 | 34 days |
+| 2 | [闪闪 (@sunnyhuang42)](https://github.com/sunnyhuang42) | 1,036 | 22 days |
+| 3 | [kjnodes (@kj89)](https://github.com/kj89) | 6 | 1 day |
+| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 6 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -95,9 +98,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 3 | [@avimf2005](https://github.com/avimf2005) | 1 | Public profile |
+| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 602 | Public profile |
+| 2 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 456 | Public profile |
+| 3 | [闪闪 (@sunnyhuang42)](https://github.com/sunnyhuang42) | 440 | Public profile |
+| 4 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -107,9 +111,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@avimf2005](https://github.com/avimf2005) | 0 | Public profile |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
-| 3 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
+| 1 | [kjnodes (@kj89)](https://github.com/kj89) | 1 | Public profile |
+| 2 | [@DaryoshKhiyam](https://github.com/DaryoshKhiyam) | 0 | Public profile |
+| 3 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 0 | Public profile |
+| 4 | [闪闪 (@sunnyhuang42)](https://github.com/sunnyhuang42) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
