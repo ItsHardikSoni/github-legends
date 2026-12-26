@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 26, 2026 (UTC) |
-| Last successful update | 2026-12-26 02:57 UTC |
-| Indexed active public repositories | 185 |
-| Active developers | 7 |
-| Active developers with star-history data | 4 |
+| Last successful update | 2026-12-26 09:50 UTC |
+| Indexed active public repositories | 6 |
+| Active developers | 3 |
+| Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,13 +61,9 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Filip Grebowski (@FilipGrebowski)](https://github.com/FilipGrebowski) | 12 days | 1,998 |
-| 2 | [Philippe Ombredanne (@pombredanne)](https://github.com/pombredanne) | 10 days | 795 |
-| 3 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,325 |
-| 4 | [村长 (@57code)](https://github.com/57code) | 4 days | 64 |
-| 5 | [@ojbench](https://github.com/ojbench) | 3 days | 132 |
-| 6 | [NoGreen (@INotGreen)](https://github.com/INotGreen) | 2 days | 6 |
-| 7 | [Necdet Yucel (@nyucel)](https://github.com/nyucel) | 1 day | 1 |
+| 1 | [@avimf2005](https://github.com/avimf2005) | 33 days | 5,105 |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 510 |
+| 3 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -77,16 +73,7 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [INotGreen/XiebroC2](https://github.com/INotGreen/XiebroC2) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 61 | [View Repository](https://github.com/INotGreen/XiebroC2) |
-| 2 | [57code/vue-interview](https://github.com/57code/vue-interview) | [57code (@57code)](https://github.com/57code) | 26 | [View Repository](https://github.com/57code/vue-interview) |
-| 3 | [INotGreen/SharpScan](https://github.com/INotGreen/SharpScan) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 24 | [View Repository](https://github.com/INotGreen/SharpScan) |
-| 4 | [INotGreen/SharpThief](https://github.com/INotGreen/SharpThief) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 16 | [View Repository](https://github.com/INotGreen/SharpThief) |
-| 5 | [FilipGrebowski/company-email-scraper](https://github.com/FilipGrebowski/company-email-scraper) | [FilipGrebowski (@FilipGrebowski)](https://github.com/FilipGrebowski) | 6 | [View Repository](https://github.com/FilipGrebowski/company-email-scraper) |
-| 6 | [INotGreen/GlllPowerloader](https://github.com/INotGreen/GlllPowerloader) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 4 | [View Repository](https://github.com/INotGreen/GlllPowerloader) |
-| 7 | [INotGreen/Webshell-loader](https://github.com/INotGreen/Webshell-loader) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 4 | [View Repository](https://github.com/INotGreen/Webshell-loader) |
-| 8 | [INotGreen/ShellCodeTemper](https://github.com/INotGreen/ShellCodeTemper) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 3 | [View Repository](https://github.com/INotGreen/ShellCodeTemper) |
-| 9 | [FilipGrebowski/Database-Oriented-Banking-System](https://github.com/FilipGrebowski/Database-Oriented-Banking-System) | [FilipGrebowski (@FilipGrebowski)](https://github.com/FilipGrebowski) | 2 | [View Repository](https://github.com/FilipGrebowski/Database-Oriented-Banking-System) |
-| 10 | [INotGreen/Bypass-AMSI](https://github.com/INotGreen/Bypass-AMSI) | [INotGreen (@INotGreen)](https://github.com/INotGreen) | 2 | [View Repository](https://github.com/INotGreen/Bypass-AMSI) |
+| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 27 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,13 +83,9 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,325 | 6 days |
-| 2 | [Filip Grebowski (@FilipGrebowski)](https://github.com/FilipGrebowski) | 1,998 | 12 days |
-| 3 | [Philippe Ombredanne (@pombredanne)](https://github.com/pombredanne) | 795 | 10 days |
-| 4 | [@ojbench](https://github.com/ojbench) | 132 | 3 days |
-| 5 | [村长 (@57code)](https://github.com/57code) | 64 | 4 days |
-| 6 | [NoGreen (@INotGreen)](https://github.com/INotGreen) | 6 | 2 days |
-| 7 | [Necdet Yucel (@nyucel)](https://github.com/nyucel) | 1 | 1 day |
+| 1 | [@avimf2005](https://github.com/avimf2005) | 5,105 | 33 days |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 510 | 16 days |
+| 3 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -112,13 +95,9 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [村长 (@57code)](https://github.com/57code) | 1,256 | Public profile |
-| 2 | [Filip Grebowski (@FilipGrebowski)](https://github.com/FilipGrebowski) | 872 | Public profile |
-| 3 | [NoGreen (@INotGreen)](https://github.com/INotGreen) | 777 | Public profile |
-| 4 | [Necdet Yucel (@nyucel)](https://github.com/nyucel) | 736 | Public profile |
-| 5 | [Philippe Ombredanne (@pombredanne)](https://github.com/pombredanne) | 585 | Public profile |
-| 6 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
-| 7 | [@ojbench](https://github.com/ojbench) | 1 | Public profile |
+| 1 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 3 | [@avimf2005](https://github.com/avimf2005) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -128,13 +107,9 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [NoGreen (@INotGreen)](https://github.com/INotGreen) | 2 | Public profile |
-| 2 | [村长 (@57code)](https://github.com/57code) | 0 | Public profile |
-| 3 | [Filip Grebowski (@FilipGrebowski)](https://github.com/FilipGrebowski) | 0 | Public profile |
-| 4 | [Necdet Yucel (@nyucel)](https://github.com/nyucel) | 0 | Public profile |
-| 5 | [@ojbench](https://github.com/ojbench) | 0 | Public profile |
-| 6 | [Philippe Ombredanne (@pombredanne)](https://github.com/pombredanne) | 0 | Public profile |
-| 7 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
+| 1 | [@avimf2005](https://github.com/avimf2005) | 0 | Public profile |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 3 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
