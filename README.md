@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 26, 2026 (UTC) |
-| Last successful update | 2026-12-26 20:50 UTC |
-| Indexed active public repositories | 20 |
-| Active developers | 4 |
-| Active developers with star-history data | 1 |
+| Data updated through | December 27, 2026 (UTC) |
+| Last successful update | 2026-12-27 00:41 UTC |
+| Indexed active public repositories | 561 |
+| Active developers | 9 |
+| Active developers with star-history data | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,10 +61,15 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 4 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 day | 1 |
+| 1 | [wh1t3P1g (@wh1t3p1g)](https://github.com/wh1t3p1g) | 218 days | 22,574 |
+| 2 | [Odi (@mathdroid)](https://github.com/mathdroid) | 79 days | 3,178 |
+| 3 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 4 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 12 days | 5,100 |
+| 5 | [Kendrick Dev (@heinhtetzan)](https://github.com/heinhtetzan) | 9 days | 189 |
+| 6 | [MHD Ali Zedan (@ali123321123)](https://github.com/ali123321123) | 5 days | 323 |
+| 7 | [Morten Rand-Hendriksen (@mor10)](https://github.com/mor10) | 4 days | 360 |
+| 8 | [@monun](https://github.com/monun) | 2 days | 20 |
+| 9 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -74,7 +79,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| — | No repository star-history data available | — | — | — |
+| 1 | [wh1t3p1g/ysomap](https://github.com/wh1t3p1g/ysomap) | [wh1t3p1g (@wh1t3p1g)](https://github.com/wh1t3p1g) | 31 | [View Repository](https://github.com/wh1t3p1g/ysomap) |
+| 2 | [heinhtetzan/learn-deployment](https://github.com/heinhtetzan/learn-deployment) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 25 | [View Repository](https://github.com/heinhtetzan/learn-deployment) |
+| 3 | [heinhtetzan/learn-docker](https://github.com/heinhtetzan/learn-docker) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 21 | [View Repository](https://github.com/heinhtetzan/learn-docker) |
+| 4 | [heinhtetzan/learn-databases](https://github.com/heinhtetzan/learn-databases) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 17 | [View Repository](https://github.com/heinhtetzan/learn-databases) |
+| 5 | [heinhtetzan/bdsn](https://github.com/heinhtetzan/bdsn) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 15 | [View Repository](https://github.com/heinhtetzan/bdsn) |
+| 6 | [heinhtetzan/laravel-react-starter-kit](https://github.com/heinhtetzan/laravel-react-starter-kit) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 14 | [View Repository](https://github.com/heinhtetzan/laravel-react-starter-kit) |
+| 7 | [heinhtetzan/k8s-in-production](https://github.com/heinhtetzan/k8s-in-production) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 13 | [View Repository](https://github.com/heinhtetzan/k8s-in-production) |
+| 8 | [heinhtetzan/learn-laravel](https://github.com/heinhtetzan/learn-laravel) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 13 | [View Repository](https://github.com/heinhtetzan/learn-laravel) |
+| 9 | [heinhtetzan/learn-python](https://github.com/heinhtetzan/learn-python) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 10 | [View Repository](https://github.com/heinhtetzan/learn-python) |
+| 10 | [heinhtetzan/next-shadcn](https://github.com/heinhtetzan/next-shadcn) | [heinhtetzan (@heinhtetzan)](https://github.com/heinhtetzan) | 10 | [View Repository](https://github.com/heinhtetzan/next-shadcn) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -84,10 +98,15 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 3 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 4 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 | 1 day |
+| 1 | [wh1t3P1g (@wh1t3p1g)](https://github.com/wh1t3p1g) | 22,574 | 218 days |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 3 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 5,100 | 12 days |
+| 4 | [Odi (@mathdroid)](https://github.com/mathdroid) | 3,178 | 79 days |
+| 5 | [Morten Rand-Hendriksen (@mor10)](https://github.com/mor10) | 360 | 4 days |
+| 6 | [MHD Ali Zedan (@ali123321123)](https://github.com/ali123321123) | 323 | 5 days |
+| 7 | [Kendrick Dev (@heinhtetzan)](https://github.com/heinhtetzan) | 189 | 9 days |
+| 8 | [@monun](https://github.com/monun) | 20 | 2 days |
+| 9 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -97,10 +116,15 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 626 | Public profile |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [Kendrick Dev (@heinhtetzan)](https://github.com/heinhtetzan) | 1,914 | Public profile |
+| 2 | [@monun](https://github.com/monun) | 1,898 | Public profile |
+| 3 | [Odi (@mathdroid)](https://github.com/mathdroid) | 1,889 | Public profile |
+| 4 | [Morten Rand-Hendriksen (@mor10)](https://github.com/mor10) | 1,815 | Public profile |
+| 5 | [MHD Ali Zedan (@ali123321123)](https://github.com/ali123321123) | 1,780 | Public profile |
+| 6 | [wh1t3P1g (@wh1t3p1g)](https://github.com/wh1t3p1g) | 1,412 | Public profile |
+| 7 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 27 | Public profile |
+| 8 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 9 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -110,10 +134,15 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 | Public profile |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 3 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 1 | [Kendrick Dev (@heinhtetzan)](https://github.com/heinhtetzan) | 11 | Public profile |
+| 2 | [Odi (@mathdroid)](https://github.com/mathdroid) | 8 | Public profile |
+| 3 | [Morten Rand-Hendriksen (@mor10)](https://github.com/mor10) | 8 | Public profile |
+| 4 | [@monun](https://github.com/monun) | 1 | Public profile |
+| 5 | [wh1t3P1g (@wh1t3p1g)](https://github.com/wh1t3p1g) | 1 | Public profile |
+| 6 | [MHD Ali Zedan (@ali123321123)](https://github.com/ali123321123) | 0 | Public profile |
+| 7 | [@dalalsunil1986](https://github.com/dalalsunil1986) | 0 | Public profile |
+| 8 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 9 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
