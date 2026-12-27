@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 27, 2026 (UTC) |
-| Last successful update | 2026-12-27 14:29 UTC |
-| Indexed active public repositories | 112 |
-| Active developers | 5 |
+| Last successful update | 2026-12-27 19:41 UTC |
+| Indexed active public repositories | 215 |
+| Active developers | 6 |
 | Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,11 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Lucas (@xianhu)](https://github.com/xianhu) | 20 days | 1,628 |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 3 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 3 days | 293 |
-| 4 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 2 |
+| 1 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 72 days | 7,280 |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 4 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 12 days | 5,100 |
+| 5 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 2 days | 54 |
+| 6 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,16 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [xianhu/LearnPython](https://github.com/xianhu/LearnPython) | [xianhu (@xianhu)](https://github.com/xianhu) | 494 | [View Repository](https://github.com/xianhu/LearnPython) |
-| 2 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
-| 3 | [xianhu/PSpider](https://github.com/xianhu/PSpider) | [xianhu (@xianhu)](https://github.com/xianhu) | 17 | [View Repository](https://github.com/xianhu/PSpider) |
-| 4 | [jyami-kim/claude-runner](https://github.com/jyami-kim/claude-runner) | [jyami-kim (@jyami-kim)](https://github.com/jyami-kim) | 14 | [View Repository](https://github.com/jyami-kim/claude-runner) |
-| 5 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
-| 6 | [Qinbf/Deep-Learning-Tensorflow2](https://github.com/Qinbf/Deep-Learning-Tensorflow2) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 2 | [View Repository](https://github.com/Qinbf/Deep-Learning-Tensorflow2) |
-| 7 | [jyami-kim/commitersEwha](https://github.com/jyami-kim/commitersEwha) | [jyami-kim (@jyami-kim)](https://github.com/jyami-kim) | 1 | [View Repository](https://github.com/jyami-kim/commitersEwha) |
-| 8 | [jyami-kim/Jyami-Java-Lab](https://github.com/jyami-kim/Jyami-Java-Lab) | [jyami-kim (@jyami-kim)](https://github.com/jyami-kim) | 1 | [View Repository](https://github.com/jyami-kim/Jyami-Java-Lab) |
-| 9 | [Qinbf/deeplearning_paper](https://github.com/Qinbf/deeplearning_paper) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/deeplearning_paper) |
-| 10 | [Qinbf/ml_project_material](https://github.com/Qinbf/ml_project_material) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/ml_project_material) |
+| 1 | [zellwk/dotfiles](https://github.com/zellwk/dotfiles) | [zellwk (@zellwk)](https://github.com/zellwk) | 5 | [View Repository](https://github.com/zellwk/dotfiles) |
+| 2 | [kaloraat/react-node-next-multi-user-blogging-platform](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 3 | [View Repository](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) |
+| 3 | [zellwk/stripe-astro-recipe](https://github.com/zellwk/stripe-astro-recipe) | [zellwk (@zellwk)](https://github.com/zellwk) | 3 | [View Repository](https://github.com/zellwk/stripe-astro-recipe) |
+| 4 | [zellwk/twilight-cosmos](https://github.com/zellwk/twilight-cosmos) | [zellwk (@zellwk)](https://github.com/zellwk) | 3 | [View Repository](https://github.com/zellwk/twilight-cosmos) |
+| 5 | [kaloraat/react-node-ecommerce](https://github.com/kaloraat/react-node-ecommerce) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 2 | [View Repository](https://github.com/kaloraat/react-node-ecommerce) |
+| 6 | [zellwk/zl-fetch](https://github.com/zellwk/zl-fetch) | [zellwk (@zellwk)](https://github.com/zellwk) | 2 | [View Repository](https://github.com/zellwk/zl-fetch) |
+| 7 | [kaloraat/seoblog](https://github.com/kaloraat/seoblog) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblog) |
+| 8 | [kaloraat/seoblogapi](https://github.com/kaloraat/seoblogapi) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblogapi) |
+| 9 | [TechByDami/blogging_app](https://github.com/TechByDami/blogging_app) | [TechByDami (@TechByDami)](https://github.com/TechByDami) | 1 | [View Repository](https://github.com/TechByDami/blogging_app) |
+| 10 | [TechByDami/botium-toys-security-audit](https://github.com/TechByDami/botium-toys-security-audit) | [TechByDami (@TechByDami)](https://github.com/TechByDami) | 1 | [View Repository](https://github.com/TechByDami/botium-toys-security-audit) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -94,11 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [Lucas (@xianhu)](https://github.com/xianhu) | 1,628 | 20 days |
-| 3 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 293 | 3 days |
-| 4 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
-| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 2 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 3 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 7,280 | 72 days |
+| 4 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 5,100 | 12 days |
+| 5 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 54 | 2 days |
+| 6 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -108,11 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Lucas (@xianhu)](https://github.com/xianhu) | 1,171 | Public profile |
-| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
-| 3 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 689 | Public profile |
-| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 1,109 | Public profile |
+| 2 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 915 | Public profile |
+| 3 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 702 | Public profile |
+| 4 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 6 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -122,11 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 3 | Public profile |
-| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
-| 3 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
-| 5 | [Lucas (@xianhu)](https://github.com/xianhu) | 0 | Public profile |
+| 1 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 6 | Public profile |
+| 2 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 6 | Public profile |
+| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | Public profile |
+| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 6 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
