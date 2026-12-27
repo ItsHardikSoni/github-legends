@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 27, 2026 (UTC) |
-| Last successful update | 2026-12-27 19:41 UTC |
-| Indexed active public repositories | 215 |
-| Active developers | 6 |
+| Last successful update | 2026-12-27 23:48 UTC |
+| Indexed active public repositories | 114 |
+| Active developers | 5 |
 | Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,12 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 72 days | 7,280 |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 4 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 12 days | 5,100 |
-| 5 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 2 days | 54 |
-| 6 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 day | 1 |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 3 | [@Abdify](https://github.com/Abdify) | 7 days | 275 |
+| 4 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
+| 5 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 1 day | 8 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +75,8 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [zellwk/dotfiles](https://github.com/zellwk/dotfiles) | [zellwk (@zellwk)](https://github.com/zellwk) | 5 | [View Repository](https://github.com/zellwk/dotfiles) |
-| 2 | [kaloraat/react-node-next-multi-user-blogging-platform](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 3 | [View Repository](https://github.com/kaloraat/react-node-next-multi-user-blogging-platform) |
-| 3 | [zellwk/stripe-astro-recipe](https://github.com/zellwk/stripe-astro-recipe) | [zellwk (@zellwk)](https://github.com/zellwk) | 3 | [View Repository](https://github.com/zellwk/stripe-astro-recipe) |
-| 4 | [zellwk/twilight-cosmos](https://github.com/zellwk/twilight-cosmos) | [zellwk (@zellwk)](https://github.com/zellwk) | 3 | [View Repository](https://github.com/zellwk/twilight-cosmos) |
-| 5 | [kaloraat/react-node-ecommerce](https://github.com/kaloraat/react-node-ecommerce) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 2 | [View Repository](https://github.com/kaloraat/react-node-ecommerce) |
-| 6 | [zellwk/zl-fetch](https://github.com/zellwk/zl-fetch) | [zellwk (@zellwk)](https://github.com/zellwk) | 2 | [View Repository](https://github.com/zellwk/zl-fetch) |
-| 7 | [kaloraat/seoblog](https://github.com/kaloraat/seoblog) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblog) |
-| 8 | [kaloraat/seoblogapi](https://github.com/kaloraat/seoblogapi) | [kaloraat (@kaloraat)](https://github.com/kaloraat) | 1 | [View Repository](https://github.com/kaloraat/seoblogapi) |
-| 9 | [TechByDami/blogging_app](https://github.com/TechByDami/blogging_app) | [TechByDami (@TechByDami)](https://github.com/TechByDami) | 1 | [View Repository](https://github.com/TechByDami/blogging_app) |
-| 10 | [TechByDami/botium-toys-security-audit](https://github.com/TechByDami/botium-toys-security-audit) | [TechByDami (@TechByDami)](https://github.com/TechByDami) | 1 | [View Repository](https://github.com/TechByDami/botium-toys-security-audit) |
+| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 28 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
+| 2 | [Abdify/twglow](https://github.com/Abdify/twglow) | [Abdify (@Abdify)](https://github.com/Abdify) | 1 | [View Repository](https://github.com/Abdify/twglow) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -96,11 +87,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 3 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 7,280 | 72 days |
-| 4 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 5,100 | 12 days |
-| 5 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 54 | 2 days |
-| 6 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | 1 day |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 3 | [@Abdify](https://github.com/Abdify) | 275 | 7 days |
+| 4 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
+| 5 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 8 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +100,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 1,109 | Public profile |
-| 2 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 915 | Public profile |
-| 3 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 702 | Public profile |
-| 4 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
-| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 6 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 1 | Public profile |
+| 1 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 492 | Public profile |
+| 2 | [@Abdify](https://github.com/Abdify) | 479 | Public profile |
+| 3 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
+| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +114,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [AGBOOLA OLAWALE DAMILOLA (@TechByDami)](https://github.com/TechByDami) | 6 | Public profile |
-| 2 | [Zell Liew (@zellwk)](https://github.com/zellwk) | 6 | Public profile |
-| 3 | [Ryan (Narayan) Dhungel (@kaloraat)](https://github.com/kaloraat) | 1 | Public profile |
-| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 6 | [@rose-gh-agent](https://github.com/rose-gh-agent) | 0 | Public profile |
+| 1 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 2 | Public profile |
+| 2 | [@Abdify](https://github.com/Abdify) | 1 | Public profile |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 5 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
