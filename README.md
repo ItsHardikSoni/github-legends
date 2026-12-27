@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 27, 2026 (UTC) |
-| Last successful update | 2026-12-27 07:08 UTC |
-| Indexed active public repositories | 33 |
-| Active developers | 3 |
-| Active developers with star-history data | 1 |
+| Last successful update | 2026-12-27 14:29 UTC |
+| Indexed active public repositories | 112 |
+| Active developers | 5 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,9 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 3 | [Isabela Haddad Stravolo (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 1 day | 14 |
+| 1 | [Lucas (@xianhu)](https://github.com/xianhu) | 20 days | 1,628 |
+| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 3 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 3 days | 293 |
+| 4 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 3 days | 47 |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -73,9 +75,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [IsabelaHaddad/primeiros_salete](https://github.com/IsabelaHaddad/primeiros_salete) | [IsabelaHaddad (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 6 | [View Repository](https://github.com/IsabelaHaddad/primeiros_salete) |
-| 2 | [IsabelaHaddad/IsabelaHaddad](https://github.com/IsabelaHaddad/IsabelaHaddad) | [IsabelaHaddad (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 5 | [View Repository](https://github.com/IsabelaHaddad/IsabelaHaddad) |
-| 3 | [IsabelaHaddad/Capsulatempo3B](https://github.com/IsabelaHaddad/Capsulatempo3B) | [IsabelaHaddad (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 1 | [View Repository](https://github.com/IsabelaHaddad/Capsulatempo3B) |
+| 1 | [xianhu/LearnPython](https://github.com/xianhu/LearnPython) | [xianhu (@xianhu)](https://github.com/xianhu) | 494 | [View Repository](https://github.com/xianhu/LearnPython) |
+| 2 | [Qinbf/groundmap](https://github.com/Qinbf/groundmap) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 26 | [View Repository](https://github.com/Qinbf/groundmap) |
+| 3 | [xianhu/PSpider](https://github.com/xianhu/PSpider) | [xianhu (@xianhu)](https://github.com/xianhu) | 17 | [View Repository](https://github.com/xianhu/PSpider) |
+| 4 | [jyami-kim/claude-runner](https://github.com/jyami-kim/claude-runner) | [jyami-kim (@jyami-kim)](https://github.com/jyami-kim) | 14 | [View Repository](https://github.com/jyami-kim/claude-runner) |
+| 5 | [Qinbf/ccscience](https://github.com/Qinbf/ccscience) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 3 | [View Repository](https://github.com/Qinbf/ccscience) |
+| 6 | [Qinbf/Deep-Learning-Tensorflow2](https://github.com/Qinbf/Deep-Learning-Tensorflow2) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 2 | [View Repository](https://github.com/Qinbf/Deep-Learning-Tensorflow2) |
+| 7 | [jyami-kim/commitersEwha](https://github.com/jyami-kim/commitersEwha) | [jyami-kim (@jyami-kim)](https://github.com/jyami-kim) | 1 | [View Repository](https://github.com/jyami-kim/commitersEwha) |
+| 8 | [jyami-kim/Jyami-Java-Lab](https://github.com/jyami-kim/Jyami-Java-Lab) | [jyami-kim (@jyami-kim)](https://github.com/jyami-kim) | 1 | [View Repository](https://github.com/jyami-kim/Jyami-Java-Lab) |
+| 9 | [Qinbf/deeplearning_paper](https://github.com/Qinbf/deeplearning_paper) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/deeplearning_paper) |
+| 10 | [Qinbf/ml_project_material](https://github.com/Qinbf/ml_project_material) | [Qinbf (@Qinbf)](https://github.com/Qinbf) | 1 | [View Repository](https://github.com/Qinbf/ml_project_material) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -85,9 +94,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 3 | [Isabela Haddad Stravolo (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 14 | 1 day |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [Lucas (@xianhu)](https://github.com/xianhu) | 1,628 | 20 days |
+| 3 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 293 | 3 days |
+| 4 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 47 | 3 days |
+| 5 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -97,9 +108,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Isabela Haddad Stravolo (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 512 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [Lucas (@xianhu)](https://github.com/xianhu) | 1,171 | Public profile |
+| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 1,034 | Public profile |
+| 3 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 689 | Public profile |
+| 4 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
+| 5 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -109,9 +122,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Isabela Haddad Stravolo (@IsabelaHaddad)](https://github.com/IsabelaHaddad) | 2 | Public profile |
-| 2 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 1 | [KimMinjeong (@jyami-kim)](https://github.com/jyami-kim) | 3 | Public profile |
+| 2 | [覃秉丰 (@Qinbf)](https://github.com/Qinbf) | 2 | Public profile |
+| 3 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
+| 4 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 5 | [Lucas (@xianhu)](https://github.com/xianhu) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
