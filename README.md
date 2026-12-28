@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 27, 2026 (UTC) |
-| Last successful update | 2026-12-27 23:48 UTC |
-| Indexed active public repositories | 114 |
-| Active developers | 5 |
-| Active developers with star-history data | 3 |
+| Data updated through | December 28, 2026 (UTC) |
+| Last successful update | 2026-12-28 06:16 UTC |
+| Indexed active public repositories | 532 |
+| Active developers | 6 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 3 | [@Abdify](https://github.com/Abdify) | 7 days | 275 |
-| 4 | [felix (@qunten)](https://github.com/qunten) | 1 day | 9 |
-| 5 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 1 day | 8 |
+| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 510 |
+| 3 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 6 days | 67 |
+| 4 | [@codingspecialist](https://github.com/codingspecialist) | 5 days | 107 |
+| 5 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 3 days | 68 |
+| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 1 day | 8 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,8 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [qunten/iOS-Core-Animation-Advanced-Techniques](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) | [qunten (@qunten)](https://github.com/qunten) | 28 | [View Repository](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques) |
-| 2 | [Abdify/twglow](https://github.com/Abdify/twglow) | [Abdify (@Abdify)](https://github.com/Abdify) | 1 | [View Repository](https://github.com/Abdify/twglow) |
+| 1 | [X1r0z/JNDIMap](https://github.com/X1r0z/JNDIMap) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 60 | [View Repository](https://github.com/X1r0z/JNDIMap) |
+| 2 | [D4stiny/spectre](https://github.com/D4stiny/spectre) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 26 | [View Repository](https://github.com/D4stiny/spectre) |
+| 3 | [AnoyiX/agent-stock](https://github.com/AnoyiX/agent-stock) | [AnoyiX (@AnoyiX)](https://github.com/AnoyiX) | 20 | [View Repository](https://github.com/AnoyiX/agent-stock) |
+| 4 | [X1r0z/pivot-rs](https://github.com/X1r0z/pivot-rs) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 10 | [View Repository](https://github.com/X1r0z/pivot-rs) |
+| 5 | [X1r0z/memshell-killer](https://github.com/X1r0z/memshell-killer) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 9 | [View Repository](https://github.com/X1r0z/memshell-killer) |
+| 6 | [D4stiny/ThreadJect](https://github.com/D4stiny/ThreadJect) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 8 | [View Repository](https://github.com/D4stiny/ThreadJect) |
+| 7 | [AnoyiX/grpc-spring-boot-starter](https://github.com/AnoyiX/grpc-spring-boot-starter) | [AnoyiX (@AnoyiX)](https://github.com/AnoyiX) | 3 | [View Repository](https://github.com/AnoyiX/grpc-spring-boot-starter) |
+| 8 | [codingspecialist/Sringboot-Security-Basic-V1](https://github.com/codingspecialist/Sringboot-Security-Basic-V1) | [codingspecialist (@codingspecialist)](https://github.com/codingspecialist) | 3 | [View Repository](https://github.com/codingspecialist/Sringboot-Security-Basic-V1) |
+| 9 | [D4stiny/ForkPlayground](https://github.com/D4stiny/ForkPlayground) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 3 | [View Repository](https://github.com/D4stiny/ForkPlayground) |
+| 10 | [D4stiny/PeaceMaker](https://github.com/D4stiny/PeaceMaker) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 3 | [View Repository](https://github.com/D4stiny/PeaceMaker) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -86,11 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 3 | [@Abdify](https://github.com/Abdify) | 275 | 7 days |
-| 4 | [felix (@qunten)](https://github.com/qunten) | 9 | 1 day |
-| 5 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 8 | 1 day |
+| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 510 | 16 days |
+| 3 | [@codingspecialist](https://github.com/codingspecialist) | 107 | 5 days |
+| 4 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 68 | 3 days |
+| 5 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 67 | 6 days |
+| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 8 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -100,11 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 492 | Public profile |
-| 2 | [@Abdify](https://github.com/Abdify) | 479 | Public profile |
-| 3 | [felix (@qunten)](https://github.com/qunten) | 388 | Public profile |
-| 4 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 5 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
+| 1 | [@codingspecialist](https://github.com/codingspecialist) | 798 | Public profile |
+| 2 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 782 | Public profile |
+| 3 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 705 | Public profile |
+| 4 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 679 | Public profile |
+| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 6 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -114,11 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 2 | Public profile |
-| 2 | [@Abdify](https://github.com/Abdify) | 1 | Public profile |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
-| 5 | [felix (@qunten)](https://github.com/qunten) | 0 | Public profile |
+| 1 | [@codingspecialist](https://github.com/codingspecialist) | 18 | Public profile |
+| 2 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 4 | Public profile |
+| 3 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 3 | Public profile |
+| 4 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
+| 5 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 0 | Public profile |
+| 6 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
