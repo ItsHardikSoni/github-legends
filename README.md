@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 28, 2026 (UTC) |
-| Last successful update | 2026-12-28 06:16 UTC |
-| Indexed active public repositories | 532 |
-| Active developers | 6 |
+| Last successful update | 2026-12-28 16:44 UTC |
+| Indexed active public repositories | 202 |
+| Active developers | 5 |
 | Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,12 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 33 days | 5,108 |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 510 |
-| 3 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 6 days | 67 |
-| 4 | [@codingspecialist](https://github.com/codingspecialist) | 5 days | 107 |
-| 5 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 3 days | 68 |
-| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 1 day | 8 |
+| 1 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 12 days | 2,348 |
+| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 3 | [promise (@xpromise)](https://github.com/xpromise) | 4 days | 66 |
+| 4 | [litaotao (@litaotao)](https://github.com/litaotao) | 1 day | 2 |
+| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +75,13 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [X1r0z/JNDIMap](https://github.com/X1r0z/JNDIMap) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 60 | [View Repository](https://github.com/X1r0z/JNDIMap) |
-| 2 | [D4stiny/spectre](https://github.com/D4stiny/spectre) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 26 | [View Repository](https://github.com/D4stiny/spectre) |
-| 3 | [AnoyiX/agent-stock](https://github.com/AnoyiX/agent-stock) | [AnoyiX (@AnoyiX)](https://github.com/AnoyiX) | 20 | [View Repository](https://github.com/AnoyiX/agent-stock) |
-| 4 | [X1r0z/pivot-rs](https://github.com/X1r0z/pivot-rs) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 10 | [View Repository](https://github.com/X1r0z/pivot-rs) |
-| 5 | [X1r0z/memshell-killer](https://github.com/X1r0z/memshell-killer) | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 9 | [View Repository](https://github.com/X1r0z/memshell-killer) |
-| 6 | [D4stiny/ThreadJect](https://github.com/D4stiny/ThreadJect) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 8 | [View Repository](https://github.com/D4stiny/ThreadJect) |
-| 7 | [AnoyiX/grpc-spring-boot-starter](https://github.com/AnoyiX/grpc-spring-boot-starter) | [AnoyiX (@AnoyiX)](https://github.com/AnoyiX) | 3 | [View Repository](https://github.com/AnoyiX/grpc-spring-boot-starter) |
-| 8 | [codingspecialist/Sringboot-Security-Basic-V1](https://github.com/codingspecialist/Sringboot-Security-Basic-V1) | [codingspecialist (@codingspecialist)](https://github.com/codingspecialist) | 3 | [View Repository](https://github.com/codingspecialist/Sringboot-Security-Basic-V1) |
-| 9 | [D4stiny/ForkPlayground](https://github.com/D4stiny/ForkPlayground) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 3 | [View Repository](https://github.com/D4stiny/ForkPlayground) |
-| 10 | [D4stiny/PeaceMaker](https://github.com/D4stiny/PeaceMaker) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 3 | [View Repository](https://github.com/D4stiny/PeaceMaker) |
+| 1 | [litaotao/IPython-Dashboard](https://github.com/litaotao/IPython-Dashboard) | [litaotao (@litaotao)](https://github.com/litaotao) | 3 | [View Repository](https://github.com/litaotao/IPython-Dashboard) |
+| 2 | [MinCiencia/ConsejoCTCI](https://github.com/MinCiencia/ConsejoCTCI) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 2 | [View Repository](https://github.com/MinCiencia/ConsejoCTCI) |
+| 3 | [litaotao/Awesome-FinTech](https://github.com/litaotao/Awesome-FinTech) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/Awesome-FinTech) |
+| 4 | [litaotao/machine-learning-crash-course](https://github.com/litaotao/machine-learning-crash-course) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/machine-learning-crash-course) |
+| 5 | [litaotao/Spark-in-Finance-Quantitative-Investing](https://github.com/litaotao/Spark-in-Finance-Quantitative-Investing) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/Spark-in-Finance-Quantitative-Investing) |
+| 6 | [MinCiencia/ciencia_IA](https://github.com/MinCiencia/ciencia_IA) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 1 | [View Repository](https://github.com/MinCiencia/ciencia_IA) |
+| 7 | [MinCiencia/Datos-CambioClimatico](https://github.com/MinCiencia/Datos-CambioClimatico) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 1 | [View Repository](https://github.com/MinCiencia/Datos-CambioClimatico) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +91,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@avi8427](https://github.com/avi8427) | 5,108 | 33 days |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 510 | 16 days |
-| 3 | [@codingspecialist](https://github.com/codingspecialist) | 107 | 5 days |
-| 4 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 68 | 3 days |
-| 5 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 67 | 6 days |
-| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 8 | 1 day |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 2,348 | 12 days |
+| 3 | [promise (@xpromise)](https://github.com/xpromise) | 66 | 4 days |
+| 4 | [litaotao (@litaotao)](https://github.com/litaotao) | 2 | 1 day |
+| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +105,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@codingspecialist](https://github.com/codingspecialist) | 798 | Public profile |
-| 2 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 782 | Public profile |
-| 3 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 705 | Public profile |
-| 4 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 679 | Public profile |
-| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
-| 6 | [@avi8427](https://github.com/avi8427) | 1 | Public profile |
+| 1 | [litaotao (@litaotao)](https://github.com/litaotao) | 526 | Public profile |
+| 2 | [promise (@xpromise)](https://github.com/xpromise) | 508 | Public profile |
+| 3 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 496 | Public profile |
+| 4 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 443 | Public profile |
+| 5 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +119,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@codingspecialist](https://github.com/codingspecialist) | 18 | Public profile |
-| 2 | [X1r0z (@X1r0z)](https://github.com/X1r0z) | 4 | Public profile |
-| 3 | [Anoyi (@AnoyiX)](https://github.com/AnoyiX) | 3 | Public profile |
-| 4 | [@avi8427](https://github.com/avi8427) | 0 | Public profile |
-| 5 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 0 | Public profile |
-| 6 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 1 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 1 | Public profile |
+| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 3 | [litaotao (@litaotao)](https://github.com/litaotao) | 0 | Public profile |
+| 4 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 0 | Public profile |
+| 5 | [promise (@xpromise)](https://github.com/xpromise) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
