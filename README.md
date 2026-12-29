@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 29, 2026 (UTC) |
-| Last successful update | 2026-12-29 17:12 UTC |
-| Indexed active public repositories | 149 |
-| Active developers | 4 |
-| Active developers with star-history data | 3 |
+| Last successful update | 2026-12-29 22:42 UTC |
+| Indexed active public repositories | 117 |
+| Active developers | 5 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,10 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
-| 2 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 2 days | 11 |
-| 3 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 1 day | 6 |
-| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 1 day | 6 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 2 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 4 days | 115 |
+| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 4 days | 106 |
+| 4 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 day | 1 |
+| 5 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 1 day | 8 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -74,13 +75,13 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [JeremyLiao/LiveEventBus](https://github.com/JeremyLiao/LiveEventBus) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 33 | [View Repository](https://github.com/JeremyLiao/LiveEventBus) |
-| 2 | [JeremyLiao/SmartEventBus](https://github.com/JeremyLiao/SmartEventBus) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 3 | [View Repository](https://github.com/JeremyLiao/SmartEventBus) |
-| 3 | [JeremyLiao/FastSharedPreferences](https://github.com/JeremyLiao/FastSharedPreferences) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 2 | [View Repository](https://github.com/JeremyLiao/FastSharedPreferences) |
-| 4 | [ICBNetwork/icb-network-blockchain-modules](https://github.com/ICBNetwork/icb-network-blockchain-modules) | [ICBNetwork (@ICBNetwork)](https://github.com/ICBNetwork) | 1 | [View Repository](https://github.com/ICBNetwork/icb-network-blockchain-modules) |
-| 5 | [ICBNetwork/Sample-Swap](https://github.com/ICBNetwork/Sample-Swap) | [ICBNetwork (@ICBNetwork)](https://github.com/ICBNetwork) | 1 | [View Repository](https://github.com/ICBNetwork/Sample-Swap) |
-| 6 | [JeremyLiao/android-gradle-study](https://github.com/JeremyLiao/android-gradle-study) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 1 | [View Repository](https://github.com/JeremyLiao/android-gradle-study) |
-| 7 | [JeremyLiao/retrofit-mock](https://github.com/JeremyLiao/retrofit-mock) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 1 | [View Repository](https://github.com/JeremyLiao/retrofit-mock) |
+| 1 | [wmyskxz/weekly](https://github.com/wmyskxz/weekly) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 16 | [View Repository](https://github.com/wmyskxz/weekly) |
+| 2 | [wmyskxz/MoreThanJava](https://github.com/wmyskxz/MoreThanJava) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 15 | [View Repository](https://github.com/wmyskxz/MoreThanJava) |
+| 3 | [wmyskxz/Tmall_SSM](https://github.com/wmyskxz/Tmall_SSM) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 7 | [View Repository](https://github.com/wmyskxz/Tmall_SSM) |
+| 4 | [Abhishekmamidi123/Computer-Vision](https://github.com/Abhishekmamidi123/Computer-Vision) | [Abhishekmamidi123 (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 2 | [View Repository](https://github.com/Abhishekmamidi123/Computer-Vision) |
+| 5 | [Abhishekmamidi123/Time-Series-Forecasting](https://github.com/Abhishekmamidi123/Time-Series-Forecasting) | [Abhishekmamidi123 (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 2 | [View Repository](https://github.com/Abhishekmamidi123/Time-Series-Forecasting) |
+| 6 | [wmyskxz/wmyskxz.github.io](https://github.com/wmyskxz/wmyskxz.github.io) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 2 | [View Repository](https://github.com/wmyskxz/wmyskxz.github.io) |
+| 7 | [wmyskxz/MyBlog](https://github.com/wmyskxz/MyBlog) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 1 | [View Repository](https://github.com/wmyskxz/MyBlog) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -90,10 +91,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 11 | 2 days |
-| 3 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 6 | 1 day |
-| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 6 | 1 day |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 2 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 115 | 4 days |
+| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 106 | 4 days |
+| 4 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 8 | 1 day |
+| 5 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -103,10 +105,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 583 | Public profile |
-| 2 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 476 | Public profile |
-| 3 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 456 | Public profile |
-| 4 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 1 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 626 | Public profile |
+| 2 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 492 | Public profile |
+| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 442 | Public profile |
+| 4 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 407 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -116,10 +119,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 11 | Public profile |
-| 2 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 1 | Public profile |
-| 3 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
-| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 0 | Public profile |
+| 1 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 2 | Public profile |
+| 2 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 | Public profile |
+| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 1 | Public profile |
+| 4 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 0 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
