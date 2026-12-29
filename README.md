@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 29, 2026 (UTC) |
-| Last successful update | 2026-12-29 08:18 UTC |
-| Indexed active public repositories | 1,222 |
-| Active developers | 8 |
-| Active developers with star-history data | 7 |
+| Last successful update | 2026-12-29 17:12 UTC |
+| Indexed active public repositories | 149 |
+| Active developers | 4 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,14 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 34 days | 4,165 |
-| 2 | [LibDriver (@libdriver)](https://github.com/libdriver) | 17 days | 964 |
-| 3 | [HyL (@hyper0x)](https://github.com/hyper0x) | 9 days | 1,381 |
-| 4 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 8 days | 215 |
-| 5 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 5 days | 38 |
-| 6 | [Mort Yao (@soimort)](https://github.com/soimort) | 3 days | 55 |
-| 7 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 2 days | 8 |
-| 8 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 1 day | 1 |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
+| 2 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 2 days | 11 |
+| 3 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 1 day | 6 |
+| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 1 day | 6 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +74,13 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) | [birobirobiro (@birobirobiro)](https://github.com/birobirobiro) | 2,891 | [View Repository](https://github.com/birobirobiro/awesome-shadcn-ui) |
-| 2 | [soimort/you-get](https://github.com/soimort/you-get) | [soimort (@soimort)](https://github.com/soimort) | 954 | [View Repository](https://github.com/soimort/you-get) |
-| 3 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | [soimort (@soimort)](https://github.com/soimort) | 302 | [View Repository](https://github.com/soimort/translate-shell) |
-| 4 | [libdriver/w25qxx](https://github.com/libdriver/w25qxx) | [libdriver (@libdriver)](https://github.com/libdriver) | 109 | [View Repository](https://github.com/libdriver/w25qxx) |
-| 5 | [libdriver/ntc](https://github.com/libdriver/ntc) | [libdriver (@libdriver)](https://github.com/libdriver) | 101 | [View Repository](https://github.com/libdriver/ntc) |
-| 6 | [libdriver/st7789](https://github.com/libdriver/st7789) | [libdriver (@libdriver)](https://github.com/libdriver) | 65 | [View Repository](https://github.com/libdriver/st7789) |
-| 7 | [libdriver/mpu6050](https://github.com/libdriver/mpu6050) | [libdriver (@libdriver)](https://github.com/libdriver) | 61 | [View Repository](https://github.com/libdriver/mpu6050) |
-| 8 | [libdriver/mpu9250](https://github.com/libdriver/mpu9250) | [libdriver (@libdriver)](https://github.com/libdriver) | 23 | [View Repository](https://github.com/libdriver/mpu9250) |
-| 9 | [libdriver/at24cxx](https://github.com/libdriver/at24cxx) | [libdriver (@libdriver)](https://github.com/libdriver) | 22 | [View Repository](https://github.com/libdriver/at24cxx) |
-| 10 | [libdriver/nrf24l01](https://github.com/libdriver/nrf24l01) | [libdriver (@libdriver)](https://github.com/libdriver) | 22 | [View Repository](https://github.com/libdriver/nrf24l01) |
+| 1 | [JeremyLiao/LiveEventBus](https://github.com/JeremyLiao/LiveEventBus) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 33 | [View Repository](https://github.com/JeremyLiao/LiveEventBus) |
+| 2 | [JeremyLiao/SmartEventBus](https://github.com/JeremyLiao/SmartEventBus) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 3 | [View Repository](https://github.com/JeremyLiao/SmartEventBus) |
+| 3 | [JeremyLiao/FastSharedPreferences](https://github.com/JeremyLiao/FastSharedPreferences) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 2 | [View Repository](https://github.com/JeremyLiao/FastSharedPreferences) |
+| 4 | [ICBNetwork/icb-network-blockchain-modules](https://github.com/ICBNetwork/icb-network-blockchain-modules) | [ICBNetwork (@ICBNetwork)](https://github.com/ICBNetwork) | 1 | [View Repository](https://github.com/ICBNetwork/icb-network-blockchain-modules) |
+| 5 | [ICBNetwork/Sample-Swap](https://github.com/ICBNetwork/Sample-Swap) | [ICBNetwork (@ICBNetwork)](https://github.com/ICBNetwork) | 1 | [View Repository](https://github.com/ICBNetwork/Sample-Swap) |
+| 6 | [JeremyLiao/android-gradle-study](https://github.com/JeremyLiao/android-gradle-study) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 1 | [View Repository](https://github.com/JeremyLiao/android-gradle-study) |
+| 7 | [JeremyLiao/retrofit-mock](https://github.com/JeremyLiao/retrofit-mock) | [JeremyLiao (@JeremyLiao)](https://github.com/JeremyLiao) | 1 | [View Repository](https://github.com/JeremyLiao/retrofit-mock) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -97,14 +90,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 4,165 | 34 days |
-| 2 | [HyL (@hyper0x)](https://github.com/hyper0x) | 1,381 | 9 days |
-| 3 | [LibDriver (@libdriver)](https://github.com/libdriver) | 964 | 17 days |
-| 4 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 215 | 8 days |
-| 5 | [Mort Yao (@soimort)](https://github.com/soimort) | 55 | 3 days |
-| 6 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 38 | 5 days |
-| 7 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 8 | 2 days |
-| 8 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 1 | 1 day |
+| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
+| 2 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 11 | 2 days |
+| 3 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 6 | 1 day |
+| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 6 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -114,14 +103,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Mort Yao (@soimort)](https://github.com/soimort) | 2,906 | Public profile |
-| 2 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 2,680 | Public profile |
-| 3 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 2,623 | Public profile |
-| 4 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 2,569 | Public profile |
-| 5 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 2,520 | Public profile |
-| 6 | [LibDriver (@libdriver)](https://github.com/libdriver) | 2,082 | Public profile |
-| 7 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 1,961 | Public profile |
-| 8 | [HyL (@hyper0x)](https://github.com/hyper0x) | 1,958 | Public profile |
+| 1 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 583 | Public profile |
+| 2 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 476 | Public profile |
+| 3 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 456 | Public profile |
+| 4 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -131,14 +116,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [LibDriver (@libdriver)](https://github.com/libdriver) | 28 | Public profile |
-| 2 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 8 | Public profile |
-| 3 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 5 | Public profile |
-| 4 | [HyL (@hyper0x)](https://github.com/hyper0x) | 5 | Public profile |
-| 5 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 1 | Public profile |
-| 6 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 1 | Public profile |
-| 7 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 0 | Public profile |
-| 8 | [Mort Yao (@soimort)](https://github.com/soimort) | 0 | Public profile |
+| 1 | [Jeremy Liao (@JeremyLiao)](https://github.com/JeremyLiao) | 11 | Public profile |
+| 2 | [ICB Network (@ICBNetwork)](https://github.com/ICBNetwork) | 1 | Public profile |
+| 3 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 4 | [Michelle Grlicky (@pythonchelle)](https://github.com/pythonchelle) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
