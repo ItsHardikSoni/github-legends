@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 28, 2026 (UTC) |
-| Last successful update | 2026-12-28 16:44 UTC |
-| Indexed active public repositories | 202 |
-| Active developers | 5 |
-| Active developers with star-history data | 4 |
+| Data updated through | December 29, 2026 (UTC) |
+| Last successful update | 2026-12-29 01:04 UTC |
+| Indexed active public repositories | 947 |
+| Active developers | 11 |
+| Active developers with star-history data | 8 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,16 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 12 days | 2,348 |
-| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 5 days | 12,104 |
-| 3 | [promise (@xpromise)](https://github.com/xpromise) | 4 days | 66 |
-| 4 | [litaotao (@litaotao)](https://github.com/litaotao) | 1 day | 2 |
-| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 1 day | 2 |
+| 1 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 27 days | 2,461 |
+| 2 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 16 days | 243 |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 4 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 12 days | 211 |
+| 5 | [dodola (@dodola)](https://github.com/dodola) | 12 days | 567 |
+| 6 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 11 days | 665 |
+| 7 | [codefollower (@codefollower)](https://github.com/codefollower) | 8 days | 306 |
+| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 9 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 4 days | 173 |
+| 10 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 4 days | 875 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,13 +80,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [litaotao/IPython-Dashboard](https://github.com/litaotao/IPython-Dashboard) | [litaotao (@litaotao)](https://github.com/litaotao) | 3 | [View Repository](https://github.com/litaotao/IPython-Dashboard) |
-| 2 | [MinCiencia/ConsejoCTCI](https://github.com/MinCiencia/ConsejoCTCI) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 2 | [View Repository](https://github.com/MinCiencia/ConsejoCTCI) |
-| 3 | [litaotao/Awesome-FinTech](https://github.com/litaotao/Awesome-FinTech) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/Awesome-FinTech) |
-| 4 | [litaotao/machine-learning-crash-course](https://github.com/litaotao/machine-learning-crash-course) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/machine-learning-crash-course) |
-| 5 | [litaotao/Spark-in-Finance-Quantitative-Investing](https://github.com/litaotao/Spark-in-Finance-Quantitative-Investing) | [litaotao (@litaotao)](https://github.com/litaotao) | 1 | [View Repository](https://github.com/litaotao/Spark-in-Finance-Quantitative-Investing) |
-| 6 | [MinCiencia/ciencia_IA](https://github.com/MinCiencia/ciencia_IA) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 1 | [View Repository](https://github.com/MinCiencia/ciencia_IA) |
-| 7 | [MinCiencia/Datos-CambioClimatico](https://github.com/MinCiencia/Datos-CambioClimatico) | [MinCiencia (@MinCiencia)](https://github.com/MinCiencia) | 1 | [View Repository](https://github.com/MinCiencia/Datos-CambioClimatico) |
+| 1 | [bailicangdu/vue2-elm](https://github.com/bailicangdu/vue2-elm) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 191 | [View Repository](https://github.com/bailicangdu/vue2-elm) |
+| 2 | [bailicangdu/vue2-manage](https://github.com/bailicangdu/vue2-manage) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 106 | [View Repository](https://github.com/bailicangdu/vue2-manage) |
+| 3 | [bailicangdu/vue2-happyfri](https://github.com/bailicangdu/vue2-happyfri) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 69 | [View Repository](https://github.com/bailicangdu/vue2-happyfri) |
+| 4 | [ali-bouali/book-social-network](https://github.com/ali-bouali/book-social-network) | [ali-bouali (@ali-bouali)](https://github.com/ali-bouali) | 63 | [View Repository](https://github.com/ali-bouali/book-social-network) |
+| 5 | [ali-bouali/spring-boot-3-jwt-security](https://github.com/ali-bouali/spring-boot-3-jwt-security) | [ali-bouali (@ali-bouali)](https://github.com/ali-bouali) | 59 | [View Repository](https://github.com/ali-bouali/spring-boot-3-jwt-security) |
+| 6 | [bailicangdu/node-elm](https://github.com/bailicangdu/node-elm) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 50 | [View Repository](https://github.com/bailicangdu/node-elm) |
+| 7 | [dodola/d2r-mobile](https://github.com/dodola/d2r-mobile) | [dodola (@dodola)](https://github.com/dodola) | 50 | [View Repository](https://github.com/dodola/d2r-mobile) |
+| 8 | [gabrielfroes/novo-cnpj](https://github.com/gabrielfroes/novo-cnpj) | [gabrielfroes (@gabrielfroes)](https://github.com/gabrielfroes) | 45 | [View Repository](https://github.com/gabrielfroes/novo-cnpj) |
+| 9 | [ming1016/SwiftPamphletApp](https://github.com/ming1016/SwiftPamphletApp) | [ming1016 (@ming1016)](https://github.com/ming1016) | 28 | [View Repository](https://github.com/ming1016/SwiftPamphletApp) |
+| 10 | [ali-bouali/microservices-full-code](https://github.com/ali-bouali/microservices-full-code) | [ali-bouali (@ali-bouali)](https://github.com/ali-bouali) | 25 | [View Repository](https://github.com/ali-bouali/microservices-full-code) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -91,11 +99,16 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 12,104 | 5 days |
-| 2 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 2,348 | 12 days |
-| 3 | [promise (@xpromise)](https://github.com/xpromise) | 66 | 4 days |
-| 4 | [litaotao (@litaotao)](https://github.com/litaotao) | 2 | 1 day |
-| 5 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 2 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 3 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 2,461 | 27 days |
+| 4 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 875 | 4 days |
+| 5 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 665 | 11 days |
+| 6 | [dodola (@dodola)](https://github.com/dodola) | 567 | 12 days |
+| 7 | [codefollower (@codefollower)](https://github.com/codefollower) | 306 | 8 days |
+| 8 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 243 | 16 days |
+| 9 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 211 | 12 days |
+| 10 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 173 | 4 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -105,11 +118,16 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [litaotao (@litaotao)](https://github.com/litaotao) | 526 | Public profile |
-| 2 | [promise (@xpromise)](https://github.com/xpromise) | 508 | Public profile |
-| 3 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 496 | Public profile |
-| 4 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 443 | Public profile |
-| 5 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
+| 1 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 13,730 | Public profile |
+| 2 | [戴铭 (@ming1016)](https://github.com/ming1016) | 4,934 | Public profile |
+| 3 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 4,483 | Public profile |
+| 4 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 4,391 | Public profile |
+| 5 | [dodola (@dodola)](https://github.com/dodola) | 3,928 | Public profile |
+| 6 | [codefollower (@codefollower)](https://github.com/codefollower) | 3,670 | Public profile |
+| 7 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 3,622 | Public profile |
+| 8 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 3,546 | Public profile |
+| 9 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 13 | Public profile |
+| 10 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -119,11 +137,16 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Carolzita Dev (@devcarolzita)](https://github.com/devcarolzita) | 1 | Public profile |
-| 2 | [@ibell-bettyw](https://github.com/ibell-bettyw) | 0 | Public profile |
-| 3 | [litaotao (@litaotao)](https://github.com/litaotao) | 0 | Public profile |
-| 4 | [Ministerio de Ciencia, Tecnología, Conocimiento, e Innovación. (@MinCiencia)](https://github.com/MinCiencia) | 0 | Public profile |
-| 5 | [promise (@xpromise)](https://github.com/xpromise) | 0 | Public profile |
+| 1 | [dodola (@dodola)](https://github.com/dodola) | 52 | Public profile |
+| 2 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 10 | Public profile |
+| 3 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 6 | Public profile |
+| 4 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 3 | Public profile |
+| 5 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 3 | Public profile |
+| 6 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 0 | Public profile |
+| 7 | [codefollower (@codefollower)](https://github.com/codefollower) | 0 | Public profile |
+| 8 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 9 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 0 | Public profile |
+| 10 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
