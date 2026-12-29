@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 29, 2026 (UTC) |
-| Last successful update | 2026-12-29 01:04 UTC |
-| Indexed active public repositories | 947 |
-| Active developers | 11 |
-| Active developers with star-history data | 8 |
+| Last successful update | 2026-12-29 08:18 UTC |
+| Indexed active public repositories | 1,222 |
+| Active developers | 8 |
+| Active developers with star-history data | 7 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,16 +61,14 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 27 days | 2,461 |
-| 2 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 16 days | 243 |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 4 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 12 days | 211 |
-| 5 | [dodola (@dodola)](https://github.com/dodola) | 12 days | 567 |
-| 6 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 11 days | 665 |
-| 7 | [codefollower (@codefollower)](https://github.com/codefollower) | 8 days | 306 |
-| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 9 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 4 days | 173 |
-| 10 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 4 days | 875 |
+| 1 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 34 days | 4,165 |
+| 2 | [LibDriver (@libdriver)](https://github.com/libdriver) | 17 days | 964 |
+| 3 | [HyL (@hyper0x)](https://github.com/hyper0x) | 9 days | 1,381 |
+| 4 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 8 days | 215 |
+| 5 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 5 days | 38 |
+| 6 | [Mort Yao (@soimort)](https://github.com/soimort) | 3 days | 55 |
+| 7 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 2 days | 8 |
+| 8 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -80,16 +78,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [bailicangdu/vue2-elm](https://github.com/bailicangdu/vue2-elm) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 191 | [View Repository](https://github.com/bailicangdu/vue2-elm) |
-| 2 | [bailicangdu/vue2-manage](https://github.com/bailicangdu/vue2-manage) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 106 | [View Repository](https://github.com/bailicangdu/vue2-manage) |
-| 3 | [bailicangdu/vue2-happyfri](https://github.com/bailicangdu/vue2-happyfri) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 69 | [View Repository](https://github.com/bailicangdu/vue2-happyfri) |
-| 4 | [ali-bouali/book-social-network](https://github.com/ali-bouali/book-social-network) | [ali-bouali (@ali-bouali)](https://github.com/ali-bouali) | 63 | [View Repository](https://github.com/ali-bouali/book-social-network) |
-| 5 | [ali-bouali/spring-boot-3-jwt-security](https://github.com/ali-bouali/spring-boot-3-jwt-security) | [ali-bouali (@ali-bouali)](https://github.com/ali-bouali) | 59 | [View Repository](https://github.com/ali-bouali/spring-boot-3-jwt-security) |
-| 6 | [bailicangdu/node-elm](https://github.com/bailicangdu/node-elm) | [bailicangdu (@bailicangdu)](https://github.com/bailicangdu) | 50 | [View Repository](https://github.com/bailicangdu/node-elm) |
-| 7 | [dodola/d2r-mobile](https://github.com/dodola/d2r-mobile) | [dodola (@dodola)](https://github.com/dodola) | 50 | [View Repository](https://github.com/dodola/d2r-mobile) |
-| 8 | [gabrielfroes/novo-cnpj](https://github.com/gabrielfroes/novo-cnpj) | [gabrielfroes (@gabrielfroes)](https://github.com/gabrielfroes) | 45 | [View Repository](https://github.com/gabrielfroes/novo-cnpj) |
-| 9 | [ming1016/SwiftPamphletApp](https://github.com/ming1016/SwiftPamphletApp) | [ming1016 (@ming1016)](https://github.com/ming1016) | 28 | [View Repository](https://github.com/ming1016/SwiftPamphletApp) |
-| 10 | [ali-bouali/microservices-full-code](https://github.com/ali-bouali/microservices-full-code) | [ali-bouali (@ali-bouali)](https://github.com/ali-bouali) | 25 | [View Repository](https://github.com/ali-bouali/microservices-full-code) |
+| 1 | [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) | [birobirobiro (@birobirobiro)](https://github.com/birobirobiro) | 2,891 | [View Repository](https://github.com/birobirobiro/awesome-shadcn-ui) |
+| 2 | [soimort/you-get](https://github.com/soimort/you-get) | [soimort (@soimort)](https://github.com/soimort) | 954 | [View Repository](https://github.com/soimort/you-get) |
+| 3 | [soimort/translate-shell](https://github.com/soimort/translate-shell) | [soimort (@soimort)](https://github.com/soimort) | 302 | [View Repository](https://github.com/soimort/translate-shell) |
+| 4 | [libdriver/w25qxx](https://github.com/libdriver/w25qxx) | [libdriver (@libdriver)](https://github.com/libdriver) | 109 | [View Repository](https://github.com/libdriver/w25qxx) |
+| 5 | [libdriver/ntc](https://github.com/libdriver/ntc) | [libdriver (@libdriver)](https://github.com/libdriver) | 101 | [View Repository](https://github.com/libdriver/ntc) |
+| 6 | [libdriver/st7789](https://github.com/libdriver/st7789) | [libdriver (@libdriver)](https://github.com/libdriver) | 65 | [View Repository](https://github.com/libdriver/st7789) |
+| 7 | [libdriver/mpu6050](https://github.com/libdriver/mpu6050) | [libdriver (@libdriver)](https://github.com/libdriver) | 61 | [View Repository](https://github.com/libdriver/mpu6050) |
+| 8 | [libdriver/mpu9250](https://github.com/libdriver/mpu9250) | [libdriver (@libdriver)](https://github.com/libdriver) | 23 | [View Repository](https://github.com/libdriver/mpu9250) |
+| 9 | [libdriver/at24cxx](https://github.com/libdriver/at24cxx) | [libdriver (@libdriver)](https://github.com/libdriver) | 22 | [View Repository](https://github.com/libdriver/at24cxx) |
+| 10 | [libdriver/nrf24l01](https://github.com/libdriver/nrf24l01) | [libdriver (@libdriver)](https://github.com/libdriver) | 22 | [View Repository](https://github.com/libdriver/nrf24l01) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -99,16 +97,14 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 3 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 2,461 | 27 days |
-| 4 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 875 | 4 days |
-| 5 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 665 | 11 days |
-| 6 | [dodola (@dodola)](https://github.com/dodola) | 567 | 12 days |
-| 7 | [codefollower (@codefollower)](https://github.com/codefollower) | 306 | 8 days |
-| 8 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 243 | 16 days |
-| 9 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 211 | 12 days |
-| 10 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 173 | 4 days |
+| 1 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 4,165 | 34 days |
+| 2 | [HyL (@hyper0x)](https://github.com/hyper0x) | 1,381 | 9 days |
+| 3 | [LibDriver (@libdriver)](https://github.com/libdriver) | 964 | 17 days |
+| 4 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 215 | 8 days |
+| 5 | [Mort Yao (@soimort)](https://github.com/soimort) | 55 | 3 days |
+| 6 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 38 | 5 days |
+| 7 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 8 | 2 days |
+| 8 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -118,16 +114,14 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 13,730 | Public profile |
-| 2 | [戴铭 (@ming1016)](https://github.com/ming1016) | 4,934 | Public profile |
-| 3 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 4,483 | Public profile |
-| 4 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 4,391 | Public profile |
-| 5 | [dodola (@dodola)](https://github.com/dodola) | 3,928 | Public profile |
-| 6 | [codefollower (@codefollower)](https://github.com/codefollower) | 3,670 | Public profile |
-| 7 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 3,622 | Public profile |
-| 8 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 3,546 | Public profile |
-| 9 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 13 | Public profile |
-| 10 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [Mort Yao (@soimort)](https://github.com/soimort) | 2,906 | Public profile |
+| 2 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 2,680 | Public profile |
+| 3 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 2,623 | Public profile |
+| 4 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 2,569 | Public profile |
+| 5 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 2,520 | Public profile |
+| 6 | [LibDriver (@libdriver)](https://github.com/libdriver) | 2,082 | Public profile |
+| 7 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 1,961 | Public profile |
+| 8 | [HyL (@hyper0x)](https://github.com/hyper0x) | 1,958 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -137,16 +131,14 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [dodola (@dodola)](https://github.com/dodola) | 52 | Public profile |
-| 2 | [Jen Looper (@jlooper)](https://github.com/jlooper) | 10 | Public profile |
-| 3 | [BOUALI Ali (@ali-bouali)](https://github.com/ali-bouali) | 6 | Public profile |
-| 4 | [Gabriel Froes (@gabrielfroes)](https://github.com/gabrielfroes) | 3 | Public profile |
-| 5 | [Marco Pivetta (@Ocramius)](https://github.com/Ocramius) | 3 | Public profile |
-| 6 | [cangdu (@bailicangdu)](https://github.com/bailicangdu) | 0 | Public profile |
-| 7 | [codefollower (@codefollower)](https://github.com/codefollower) | 0 | Public profile |
-| 8 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 9 | [Jap Astral (@joelobros23)](https://github.com/joelobros23) | 0 | Public profile |
-| 10 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 1 | [LibDriver (@libdriver)](https://github.com/libdriver) | 28 | Public profile |
+| 2 | [张晓飞 (@zxfjd3g)](https://github.com/zxfjd3g) | 8 | Public profile |
+| 3 | [João Inácio Neto (@birobirobiro)](https://github.com/birobirobiro) | 5 | Public profile |
+| 4 | [HyL (@hyper0x)](https://github.com/hyper0x) | 5 | Public profile |
+| 5 | [Majo Ledesma (@majoledesma)](https://github.com/majoledesma) | 1 | Public profile |
+| 6 | [Min (Spark) Zheng (@zhengmin1989)](https://github.com/zhengmin1989) | 1 | Public profile |
+| 7 | [Andre Cronje (@andrecronje)](https://github.com/andrecronje) | 0 | Public profile |
+| 8 | [Mort Yao (@soimort)](https://github.com/soimort) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
