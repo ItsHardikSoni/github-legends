@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 30, 2026 (UTC) |
-| Last successful update | 2026-12-30 11:50 UTC |
-| Indexed active public repositories | 690 |
-| Active developers | 6 |
+| Last successful update | 2026-12-30 19:28 UTC |
+| Indexed active public repositories | 314 |
+| Active developers | 5 |
 | Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -61,12 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 17 days | 8,939 |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 3 | [@scidatmath2020](https://github.com/scidatmath2020) | 9 days | 483 |
-| 4 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 2 days | 246 |
-| 5 | [@javahometech](https://github.com/javahometech) | 2 days | 13 |
-| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 1 day | 8 |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
+| 2 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 18 days | 1,868 |
+| 3 | [@Conduitry](https://github.com/Conduitry) | 8 days | 753 |
+| 4 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 2 days | 8 |
+| 5 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -76,16 +75,14 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [D4stiny/spectre](https://github.com/D4stiny/spectre) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 27 | [View Repository](https://github.com/D4stiny/spectre) |
-| 2 | [scidatmath2020/ST_PyR_26](https://github.com/scidatmath2020/ST_PyR_26) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 10 | [View Repository](https://github.com/scidatmath2020/ST_PyR_26) |
-| 3 | [D4stiny/ThreadJect](https://github.com/D4stiny/ThreadJect) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 8 | [View Repository](https://github.com/D4stiny/ThreadJect) |
-| 4 | [scidatmath2020/Fun_Py_25](https://github.com/scidatmath2020/Fun_Py_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 8 | [View Repository](https://github.com/scidatmath2020/Fun_Py_25) |
-| 5 | [scidatmath2020/ML_Py_25](https://github.com/scidatmath2020/ML_Py_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 8 | [View Repository](https://github.com/scidatmath2020/ML_Py_25) |
-| 6 | [scidatmath2020/DL_Py_25](https://github.com/scidatmath2020/DL_Py_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 7 | [View Repository](https://github.com/scidatmath2020/DL_Py_25) |
-| 7 | [scidatmath2020/Fun_PBi_25](https://github.com/scidatmath2020/Fun_PBi_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 7 | [View Repository](https://github.com/scidatmath2020/Fun_PBi_25) |
-| 8 | [scidatmath2020/AL_Py_26](https://github.com/scidatmath2020/AL_Py_26) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 6 | [View Repository](https://github.com/scidatmath2020/AL_Py_26) |
-| 9 | [scidatmath2020/An_rob_2025](https://github.com/scidatmath2020/An_rob_2025) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 4 | [View Repository](https://github.com/scidatmath2020/An_rob_2025) |
-| 10 | [scidatmath2020/CDD_Py_24](https://github.com/scidatmath2020/CDD_Py_24) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 4 | [View Repository](https://github.com/scidatmath2020/CDD_Py_24) |
+| 1 | [luischaparroc/holberton-system_engineering-devops](https://github.com/luischaparroc/holberton-system_engineering-devops) | [luischaparroc (@luischaparroc)](https://github.com/luischaparroc) | 7 | [View Repository](https://github.com/luischaparroc/holberton-system_engineering-devops) |
+| 2 | [odaridavid/Smoovie-KMP](https://github.com/odaridavid/Smoovie-KMP) | [odaridavid (@odaridavid)](https://github.com/odaridavid) | 6 | [View Repository](https://github.com/odaridavid/Smoovie-KMP) |
+| 3 | [odaridavid/WeatherApp](https://github.com/odaridavid/WeatherApp) | [odaridavid (@odaridavid)](https://github.com/odaridavid) | 5 | [View Repository](https://github.com/odaridavid/WeatherApp) |
+| 4 | [luischaparroc/holbertonschool-low_level_programming](https://github.com/luischaparroc/holbertonschool-low_level_programming) | [luischaparroc (@luischaparroc)](https://github.com/luischaparroc) | 2 | [View Repository](https://github.com/luischaparroc/holbertonschool-low_level_programming) |
+| 5 | [odaridavid/Design-Pattern-Samples-App](https://github.com/odaridavid/Design-Pattern-Samples-App) | [odaridavid (@odaridavid)](https://github.com/odaridavid) | 2 | [View Repository](https://github.com/odaridavid/Design-Pattern-Samples-App) |
+| 6 | [Conduitry/cheap-watch](https://github.com/Conduitry/cheap-watch) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/cheap-watch) |
+| 7 | [Conduitry/do-not-zip](https://github.com/Conduitry/do-not-zip) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/do-not-zip) |
+| 8 | [luischaparroc/monty](https://github.com/luischaparroc/monty) | [luischaparroc (@luischaparroc)](https://github.com/luischaparroc) | 1 | [View Repository](https://github.com/luischaparroc/monty) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -95,12 +92,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 8,939 | 17 days |
-| 3 | [@scidatmath2020](https://github.com/scidatmath2020) | 483 | 9 days |
-| 4 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 246 | 2 days |
-| 5 | [@javahometech](https://github.com/javahometech) | 13 | 2 days |
-| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 8 | 1 day |
+| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
+| 2 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 1,868 | 18 days |
+| 3 | [@Conduitry](https://github.com/Conduitry) | 753 | 8 days |
+| 4 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 8 | 2 days |
+| 5 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 2 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -110,12 +106,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@javahometech](https://github.com/javahometech) | 829 | Public profile |
-| 2 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 705 | Public profile |
-| 3 | [@scidatmath2020](https://github.com/scidatmath2020) | 649 | Public profile |
-| 4 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 632 | Public profile |
-| 5 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 22 | Public profile |
-| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 1 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 833 | Public profile |
+| 2 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 731 | Public profile |
+| 3 | [@Conduitry](https://github.com/Conduitry) | 710 | Public profile |
+| 4 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 701 | Public profile |
+| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -125,12 +120,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@scidatmath2020](https://github.com/scidatmath2020) | 9 | Public profile |
-| 2 | [@javahometech](https://github.com/javahometech) | 2 | Public profile |
-| 3 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 0 | Public profile |
-| 4 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 0 | Public profile |
-| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 6 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 0 | Public profile |
+| 1 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 1 | Public profile |
+| 2 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 1 | Public profile |
+| 3 | [@Conduitry](https://github.com/Conduitry) | 0 | Public profile |
+| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 5 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
