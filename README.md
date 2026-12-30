@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 29, 2026 (UTC) |
-| Last successful update | 2026-12-29 22:42 UTC |
-| Indexed active public repositories | 117 |
-| Active developers | 5 |
-| Active developers with star-history data | 4 |
+| Data updated through | December 30, 2026 (UTC) |
+| Last successful update | 2026-12-30 03:29 UTC |
+| Indexed active public repositories | 1,012 |
+| Active developers | 8 |
+| Active developers with star-history data | 6 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,14 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 2 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 4 days | 115 |
-| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 4 days | 106 |
-| 4 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 day | 1 |
-| 5 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 1 day | 8 |
+| 1 | [@Miziziziz](https://github.com/Miziziziz) | 19 days | 934 |
+| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
+| 3 | [baba_s (@baba-s)](https://github.com/baba-s) | 5 days | 493 |
+| 4 | [John WR (@jhnwr)](https://github.com/jhnwr) | 2 days | 12 |
+| 5 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 2 days | 64 |
+| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 2 |
+| 7 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 1 day | 1 |
+| 8 | [bitdev (@yanbober)](https://github.com/yanbober) | 1 day | 2 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,13 +78,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [wmyskxz/weekly](https://github.com/wmyskxz/weekly) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 16 | [View Repository](https://github.com/wmyskxz/weekly) |
-| 2 | [wmyskxz/MoreThanJava](https://github.com/wmyskxz/MoreThanJava) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 15 | [View Repository](https://github.com/wmyskxz/MoreThanJava) |
-| 3 | [wmyskxz/Tmall_SSM](https://github.com/wmyskxz/Tmall_SSM) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 7 | [View Repository](https://github.com/wmyskxz/Tmall_SSM) |
-| 4 | [Abhishekmamidi123/Computer-Vision](https://github.com/Abhishekmamidi123/Computer-Vision) | [Abhishekmamidi123 (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 2 | [View Repository](https://github.com/Abhishekmamidi123/Computer-Vision) |
-| 5 | [Abhishekmamidi123/Time-Series-Forecasting](https://github.com/Abhishekmamidi123/Time-Series-Forecasting) | [Abhishekmamidi123 (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 2 | [View Repository](https://github.com/Abhishekmamidi123/Time-Series-Forecasting) |
-| 6 | [wmyskxz/wmyskxz.github.io](https://github.com/wmyskxz/wmyskxz.github.io) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 2 | [View Repository](https://github.com/wmyskxz/wmyskxz.github.io) |
-| 7 | [wmyskxz/MyBlog](https://github.com/wmyskxz/MyBlog) | [wmyskxz (@wmyskxz)](https://github.com/wmyskxz) | 1 | [View Repository](https://github.com/wmyskxz/MyBlog) |
+| 1 | [Miziziziz/Retro3DGraphicsCollection](https://github.com/Miziziziz/Retro3DGraphicsCollection) | [Miziziziz (@Miziziziz)](https://github.com/Miziziziz) | 469 | [View Repository](https://github.com/Miziziziz/Retro3DGraphicsCollection) |
+| 2 | [baba-s/awesome-unity-open-source-on-github](https://github.com/baba-s/awesome-unity-open-source-on-github) | [baba-s (@baba-s)](https://github.com/baba-s) | 259 | [View Repository](https://github.com/baba-s/awesome-unity-open-source-on-github) |
+| 3 | [Miziziziz/MizGodotTools](https://github.com/Miziziziz/MizGodotTools) | [Miziziziz (@Miziziziz)](https://github.com/Miziziziz) | 147 | [View Repository](https://github.com/Miziziziz/MizGodotTools) |
+| 4 | [N4si/DevSecOps-Project](https://github.com/N4si/DevSecOps-Project) | [N4si (@N4si)](https://github.com/N4si) | 63 | [View Repository](https://github.com/N4si/DevSecOps-Project) |
+| 5 | [Miziziziz/Steam-And-Itch-Command-Line-Tools-Guide](https://github.com/Miziziziz/Steam-And-Itch-Command-Line-Tools-Guide) | [Miziziziz (@Miziziziz)](https://github.com/Miziziziz) | 31 | [View Repository](https://github.com/Miziziziz/Steam-And-Itch-Command-Line-Tools-Guide) |
+| 6 | [N4si/K8s-voting-app](https://github.com/N4si/K8s-voting-app) | [N4si (@N4si)](https://github.com/N4si) | 15 | [View Repository](https://github.com/N4si/K8s-voting-app) |
+| 7 | [N4si/microservices-python-app](https://github.com/N4si/microservices-python-app) | [N4si (@N4si)](https://github.com/N4si) | 13 | [View Repository](https://github.com/N4si/microservices-python-app) |
+| 8 | [N4si/cicd-demo](https://github.com/N4si/cicd-demo) | [N4si (@N4si)](https://github.com/N4si) | 9 | [View Repository](https://github.com/N4si/cicd-demo) |
+| 9 | [N4si/Learn_AWS_from_Scratch](https://github.com/N4si/Learn_AWS_from_Scratch) | [N4si (@N4si)](https://github.com/N4si) | 9 | [View Repository](https://github.com/N4si/Learn_AWS_from_Scratch) |
+| 10 | [baba-s/techbook-unity-2d-action-game](https://github.com/baba-s/techbook-unity-2d-action-game) | [baba-s (@baba-s)](https://github.com/baba-s) | 8 | [View Repository](https://github.com/baba-s/techbook-unity-2d-action-game) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -91,11 +97,14 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 2 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 115 | 4 days |
-| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 106 | 4 days |
-| 4 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 8 | 1 day |
-| 5 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 | 1 day |
+| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
+| 2 | [@Miziziziz](https://github.com/Miziziziz) | 934 | 19 days |
+| 3 | [baba_s (@baba-s)](https://github.com/baba-s) | 493 | 5 days |
+| 4 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 64 | 2 days |
+| 5 | [John WR (@jhnwr)](https://github.com/jhnwr) | 12 | 2 days |
+| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 2 | 1 day |
+| 7 | [bitdev (@yanbober)](https://github.com/yanbober) | 2 | 1 day |
+| 8 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -105,11 +114,14 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 626 | Public profile |
-| 2 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 492 | Public profile |
-| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 442 | Public profile |
-| 4 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 407 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 1,370 | Public profile |
+| 2 | [John WR (@jhnwr)](https://github.com/jhnwr) | 952 | Public profile |
+| 3 | [@Miziziziz](https://github.com/Miziziziz) | 848 | Public profile |
+| 4 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 755 | Public profile |
+| 5 | [bitdev (@yanbober)](https://github.com/yanbober) | 714 | Public profile |
+| 6 | [baba_s (@baba-s)](https://github.com/baba-s) | 611 | Public profile |
+| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
+| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -119,11 +131,14 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Choo Choo (@RainbowCoder)](https://github.com/RainbowCoder) | 2 | Public profile |
-| 2 | [鹏哥 (@bit-pengge)](https://github.com/bit-pengge) | 1 | Public profile |
-| 3 | [我没有三颗心脏 (@wmyskxz)](https://github.com/wmyskxz) | 1 | Public profile |
-| 4 | [Abhishekmamidi (@Abhishekmamidi123)](https://github.com/Abhishekmamidi123) | 0 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
+| 1 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 8 | Public profile |
+| 2 | [John WR (@jhnwr)](https://github.com/jhnwr) | 4 | Public profile |
+| 3 | [bitdev (@yanbober)](https://github.com/yanbober) | 2 | Public profile |
+| 4 | [@Miziziziz](https://github.com/Miziziziz) | 1 | Public profile |
+| 5 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 1 | Public profile |
+| 6 | [baba_s (@baba-s)](https://github.com/baba-s) | 0 | Public profile |
+| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
+| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
