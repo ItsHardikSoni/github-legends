@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 30, 2026 (UTC) |
-| Last successful update | 2026-12-30 03:29 UTC |
-| Indexed active public repositories | 1,012 |
-| Active developers | 8 |
-| Active developers with star-history data | 6 |
+| Last successful update | 2026-12-30 11:50 UTC |
+| Indexed active public repositories | 690 |
+| Active developers | 6 |
+| Active developers with star-history data | 4 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,14 +61,12 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@Miziziziz](https://github.com/Miziziziz) | 19 days | 934 |
-| 2 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 8 days | 14,417 |
-| 3 | [baba_s (@baba-s)](https://github.com/baba-s) | 5 days | 493 |
-| 4 | [John WR (@jhnwr)](https://github.com/jhnwr) | 2 days | 12 |
-| 5 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 2 days | 64 |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 1 day | 2 |
-| 7 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 1 day | 1 |
-| 8 | [bitdev (@yanbober)](https://github.com/yanbober) | 1 day | 2 |
+| 1 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 17 days | 8,939 |
+| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 3 | [@scidatmath2020](https://github.com/scidatmath2020) | 9 days | 483 |
+| 4 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 2 days | 246 |
+| 5 | [@javahometech](https://github.com/javahometech) | 2 days | 13 |
+| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 1 day | 8 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -78,16 +76,16 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [Miziziziz/Retro3DGraphicsCollection](https://github.com/Miziziziz/Retro3DGraphicsCollection) | [Miziziziz (@Miziziziz)](https://github.com/Miziziziz) | 469 | [View Repository](https://github.com/Miziziziz/Retro3DGraphicsCollection) |
-| 2 | [baba-s/awesome-unity-open-source-on-github](https://github.com/baba-s/awesome-unity-open-source-on-github) | [baba-s (@baba-s)](https://github.com/baba-s) | 259 | [View Repository](https://github.com/baba-s/awesome-unity-open-source-on-github) |
-| 3 | [Miziziziz/MizGodotTools](https://github.com/Miziziziz/MizGodotTools) | [Miziziziz (@Miziziziz)](https://github.com/Miziziziz) | 147 | [View Repository](https://github.com/Miziziziz/MizGodotTools) |
-| 4 | [N4si/DevSecOps-Project](https://github.com/N4si/DevSecOps-Project) | [N4si (@N4si)](https://github.com/N4si) | 63 | [View Repository](https://github.com/N4si/DevSecOps-Project) |
-| 5 | [Miziziziz/Steam-And-Itch-Command-Line-Tools-Guide](https://github.com/Miziziziz/Steam-And-Itch-Command-Line-Tools-Guide) | [Miziziziz (@Miziziziz)](https://github.com/Miziziziz) | 31 | [View Repository](https://github.com/Miziziziz/Steam-And-Itch-Command-Line-Tools-Guide) |
-| 6 | [N4si/K8s-voting-app](https://github.com/N4si/K8s-voting-app) | [N4si (@N4si)](https://github.com/N4si) | 15 | [View Repository](https://github.com/N4si/K8s-voting-app) |
-| 7 | [N4si/microservices-python-app](https://github.com/N4si/microservices-python-app) | [N4si (@N4si)](https://github.com/N4si) | 13 | [View Repository](https://github.com/N4si/microservices-python-app) |
-| 8 | [N4si/cicd-demo](https://github.com/N4si/cicd-demo) | [N4si (@N4si)](https://github.com/N4si) | 9 | [View Repository](https://github.com/N4si/cicd-demo) |
-| 9 | [N4si/Learn_AWS_from_Scratch](https://github.com/N4si/Learn_AWS_from_Scratch) | [N4si (@N4si)](https://github.com/N4si) | 9 | [View Repository](https://github.com/N4si/Learn_AWS_from_Scratch) |
-| 10 | [baba-s/techbook-unity-2d-action-game](https://github.com/baba-s/techbook-unity-2d-action-game) | [baba-s (@baba-s)](https://github.com/baba-s) | 8 | [View Repository](https://github.com/baba-s/techbook-unity-2d-action-game) |
+| 1 | [D4stiny/spectre](https://github.com/D4stiny/spectre) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 27 | [View Repository](https://github.com/D4stiny/spectre) |
+| 2 | [scidatmath2020/ST_PyR_26](https://github.com/scidatmath2020/ST_PyR_26) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 10 | [View Repository](https://github.com/scidatmath2020/ST_PyR_26) |
+| 3 | [D4stiny/ThreadJect](https://github.com/D4stiny/ThreadJect) | [D4stiny (@D4stiny)](https://github.com/D4stiny) | 8 | [View Repository](https://github.com/D4stiny/ThreadJect) |
+| 4 | [scidatmath2020/Fun_Py_25](https://github.com/scidatmath2020/Fun_Py_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 8 | [View Repository](https://github.com/scidatmath2020/Fun_Py_25) |
+| 5 | [scidatmath2020/ML_Py_25](https://github.com/scidatmath2020/ML_Py_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 8 | [View Repository](https://github.com/scidatmath2020/ML_Py_25) |
+| 6 | [scidatmath2020/DL_Py_25](https://github.com/scidatmath2020/DL_Py_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 7 | [View Repository](https://github.com/scidatmath2020/DL_Py_25) |
+| 7 | [scidatmath2020/Fun_PBi_25](https://github.com/scidatmath2020/Fun_PBi_25) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 7 | [View Repository](https://github.com/scidatmath2020/Fun_PBi_25) |
+| 8 | [scidatmath2020/AL_Py_26](https://github.com/scidatmath2020/AL_Py_26) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 6 | [View Repository](https://github.com/scidatmath2020/AL_Py_26) |
+| 9 | [scidatmath2020/An_rob_2025](https://github.com/scidatmath2020/An_rob_2025) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 4 | [View Repository](https://github.com/scidatmath2020/An_rob_2025) |
+| 10 | [scidatmath2020/CDD_Py_24](https://github.com/scidatmath2020/CDD_Py_24) | [scidatmath2020 (@scidatmath2020)](https://github.com/scidatmath2020) | 4 | [View Repository](https://github.com/scidatmath2020/CDD_Py_24) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -97,14 +95,12 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 14,417 | 8 days |
-| 2 | [@Miziziziz](https://github.com/Miziziziz) | 934 | 19 days |
-| 3 | [baba_s (@baba-s)](https://github.com/baba-s) | 493 | 5 days |
-| 4 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 64 | 2 days |
-| 5 | [John WR (@jhnwr)](https://github.com/jhnwr) | 12 | 2 days |
-| 6 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 2 | 1 day |
-| 7 | [bitdev (@yanbober)](https://github.com/yanbober) | 2 | 1 day |
-| 8 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 8,939 | 17 days |
+| 3 | [@scidatmath2020](https://github.com/scidatmath2020) | 483 | 9 days |
+| 4 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 246 | 2 days |
+| 5 | [@javahometech](https://github.com/javahometech) | 13 | 2 days |
+| 6 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 8 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -114,14 +110,12 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 1,370 | Public profile |
-| 2 | [John WR (@jhnwr)](https://github.com/jhnwr) | 952 | Public profile |
-| 3 | [@Miziziziz](https://github.com/Miziziziz) | 848 | Public profile |
-| 4 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 755 | Public profile |
-| 5 | [bitdev (@yanbober)](https://github.com/yanbober) | 714 | Public profile |
-| 6 | [baba_s (@baba-s)](https://github.com/baba-s) | 611 | Public profile |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 87 | Public profile |
-| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 1 | Public profile |
+| 1 | [@javahometech](https://github.com/javahometech) | 829 | Public profile |
+| 2 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 705 | Public profile |
+| 3 | [@scidatmath2020](https://github.com/scidatmath2020) | 649 | Public profile |
+| 4 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 632 | Public profile |
+| 5 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 22 | Public profile |
+| 6 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -131,14 +125,12 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Nasiullha Chaudhari (@N4si)](https://github.com/N4si) | 8 | Public profile |
-| 2 | [John WR (@jhnwr)](https://github.com/jhnwr) | 4 | Public profile |
-| 3 | [bitdev (@yanbober)](https://github.com/yanbober) | 2 | Public profile |
-| 4 | [@Miziziziz](https://github.com/Miziziziz) | 1 | Public profile |
-| 5 | [Rajat Verma (@rajatt95)](https://github.com/rajatt95) | 1 | Public profile |
-| 6 | [baba_s (@baba-s)](https://github.com/baba-s) | 0 | Public profile |
-| 7 | [jsDelivr Bot (@jsdelivrbot)](https://github.com/jsdelivrbot) | 0 | Public profile |
-| 8 | [khodorv (@khodorchukvs22-cmyk)](https://github.com/khodorchukvs22-cmyk) | 0 | Public profile |
+| 1 | [@scidatmath2020](https://github.com/scidatmath2020) | 9 | Public profile |
+| 2 | [@javahometech](https://github.com/javahometech) | 2 | Public profile |
+| 3 | [AppSeed Generated Projects (@appseed-projects)](https://github.com/appseed-projects) | 0 | Public profile |
+| 4 | [Bill Demirkapi (@D4stiny)](https://github.com/D4stiny) | 0 | Public profile |
+| 5 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 6 | [Marcos Henrique (@marcoshenrique-dev)](https://github.com/marcoshenrique-dev) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
