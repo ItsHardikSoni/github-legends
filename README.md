@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 30, 2026 (UTC) |
-| Last successful update | 2026-12-30 19:28 UTC |
-| Indexed active public repositories | 314 |
+| Data updated through | December 31, 2026 (UTC) |
+| Last successful update | 2026-12-31 07:55 UTC |
+| Indexed active public repositories | 153 |
 | Active developers | 5 |
-| Active developers with star-history data | 4 |
+| Active developers with star-history data | 3 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,11 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 40 days | 8,112 |
-| 2 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 18 days | 1,868 |
-| 3 | [@Conduitry](https://github.com/Conduitry) | 8 days | 753 |
-| 4 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 2 days | 8 |
-| 5 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 1 day | 2 |
+| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 548 |
+| 2 | [@Conduitry](https://github.com/Conduitry) | 8 days | 753 |
+| 3 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 2 days | 92 |
+| 4 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 day | 1 |
+| 5 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 day | 3 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,14 +75,13 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [luischaparroc/holberton-system_engineering-devops](https://github.com/luischaparroc/holberton-system_engineering-devops) | [luischaparroc (@luischaparroc)](https://github.com/luischaparroc) | 7 | [View Repository](https://github.com/luischaparroc/holberton-system_engineering-devops) |
-| 2 | [odaridavid/Smoovie-KMP](https://github.com/odaridavid/Smoovie-KMP) | [odaridavid (@odaridavid)](https://github.com/odaridavid) | 6 | [View Repository](https://github.com/odaridavid/Smoovie-KMP) |
-| 3 | [odaridavid/WeatherApp](https://github.com/odaridavid/WeatherApp) | [odaridavid (@odaridavid)](https://github.com/odaridavid) | 5 | [View Repository](https://github.com/odaridavid/WeatherApp) |
-| 4 | [luischaparroc/holbertonschool-low_level_programming](https://github.com/luischaparroc/holbertonschool-low_level_programming) | [luischaparroc (@luischaparroc)](https://github.com/luischaparroc) | 2 | [View Repository](https://github.com/luischaparroc/holbertonschool-low_level_programming) |
-| 5 | [odaridavid/Design-Pattern-Samples-App](https://github.com/odaridavid/Design-Pattern-Samples-App) | [odaridavid (@odaridavid)](https://github.com/odaridavid) | 2 | [View Repository](https://github.com/odaridavid/Design-Pattern-Samples-App) |
-| 6 | [Conduitry/cheap-watch](https://github.com/Conduitry/cheap-watch) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/cheap-watch) |
-| 7 | [Conduitry/do-not-zip](https://github.com/Conduitry/do-not-zip) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/do-not-zip) |
-| 8 | [luischaparroc/monty](https://github.com/luischaparroc/monty) | [luischaparroc (@luischaparroc)](https://github.com/luischaparroc) | 1 | [View Repository](https://github.com/luischaparroc/monty) |
+| 1 | [Conduitry/cheap-watch](https://github.com/Conduitry/cheap-watch) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/cheap-watch) |
+| 2 | [Conduitry/do-not-zip](https://github.com/Conduitry/do-not-zip) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/do-not-zip) |
+| 3 | [yusufsefasezer/java-jsp-diary](https://github.com/yusufsefasezer/java-jsp-diary) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/java-jsp-diary) |
+| 4 | [yusufsefasezer/java-servlet-contact](https://github.com/yusufsefasezer/java-servlet-contact) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/java-servlet-contact) |
+| 5 | [yusufsefasezer/javascript-camera-capture](https://github.com/yusufsefasezer/javascript-camera-capture) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/javascript-camera-capture) |
+| 6 | [yusufsefasezer/YSLinkChecker-net](https://github.com/yusufsefasezer/YSLinkChecker-net) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/YSLinkChecker-net) |
+| 7 | [yusufsefasezer/ysSocketChat](https://github.com/yusufsefasezer/ysSocketChat) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/ysSocketChat) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -92,11 +91,11 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@kavia-common](https://github.com/kavia-common) | 8,112 | 40 days |
-| 2 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 1,868 | 18 days |
-| 3 | [@Conduitry](https://github.com/Conduitry) | 753 | 8 days |
-| 4 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 8 | 2 days |
-| 5 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 2 | 1 day |
+| 1 | [@Conduitry](https://github.com/Conduitry) | 753 | 8 days |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 548 | 16 days |
+| 3 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 92 | 2 days |
+| 4 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 3 | 1 day |
+| 5 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -106,11 +105,11 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 833 | Public profile |
-| 2 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 731 | Public profile |
-| 3 | [@Conduitry](https://github.com/Conduitry) | 710 | Public profile |
-| 4 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 701 | Public profile |
-| 5 | [@kavia-common](https://github.com/kavia-common) | 7 | Public profile |
+| 1 | [@Conduitry](https://github.com/Conduitry) | 710 | Public profile |
+| 2 | [techsith (@techsithgit)](https://github.com/techsithgit) | 634 | Public profile |
+| 3 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 567 | Public profile |
+| 4 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 555 | Public profile |
+| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -120,11 +119,11 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Anuj Garg (@KeenWarrior)](https://github.com/KeenWarrior) | 1 | Public profile |
-| 2 | [David Odari (@odaridavid)](https://github.com/odaridavid) | 1 | Public profile |
-| 3 | [@Conduitry](https://github.com/Conduitry) | 0 | Public profile |
-| 4 | [@kavia-common](https://github.com/kavia-common) | 0 | Public profile |
-| 5 | [Luis Chaparro (@luischaparroc)](https://github.com/luischaparroc) | 0 | Public profile |
+| 1 | [@Conduitry](https://github.com/Conduitry) | 0 | Public profile |
+| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
+| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 0 | Public profile |
+| 4 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 0 | Public profile |
+| 5 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
