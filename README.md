@@ -35,10 +35,10 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 31, 2026 (UTC) |
-| Last successful update | 2026-12-31 07:55 UTC |
-| Indexed active public repositories | 153 |
-| Active developers | 5 |
-| Active developers with star-history data | 3 |
+| Last successful update | 2026-12-31 16:22 UTC |
+| Indexed active public repositories | 89 |
+| Active developers | 4 |
+| Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,11 +61,10 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 16 days | 548 |
-| 2 | [@Conduitry](https://github.com/Conduitry) | 8 days | 753 |
-| 3 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 2 days | 92 |
-| 4 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 day | 1 |
-| 5 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 day | 3 |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
+| 3 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,328 |
+| 4 | [John WR (@jhnwr)](https://github.com/jhnwr) | 2 days | 12 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -75,13 +74,12 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [Conduitry/cheap-watch](https://github.com/Conduitry/cheap-watch) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/cheap-watch) |
-| 2 | [Conduitry/do-not-zip](https://github.com/Conduitry/do-not-zip) | [Conduitry (@Conduitry)](https://github.com/Conduitry) | 1 | [View Repository](https://github.com/Conduitry/do-not-zip) |
-| 3 | [yusufsefasezer/java-jsp-diary](https://github.com/yusufsefasezer/java-jsp-diary) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/java-jsp-diary) |
-| 4 | [yusufsefasezer/java-servlet-contact](https://github.com/yusufsefasezer/java-servlet-contact) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/java-servlet-contact) |
-| 5 | [yusufsefasezer/javascript-camera-capture](https://github.com/yusufsefasezer/javascript-camera-capture) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/javascript-camera-capture) |
-| 6 | [yusufsefasezer/YSLinkChecker-net](https://github.com/yusufsefasezer/YSLinkChecker-net) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/YSLinkChecker-net) |
-| 7 | [yusufsefasezer/ysSocketChat](https://github.com/yusufsefasezer/ysSocketChat) | [yusufsefasezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 1 | [View Repository](https://github.com/yusufsefasezer/ysSocketChat) |
+| 1 | [jhnwr/browser-service](https://github.com/jhnwr/browser-service) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 4 | [View Repository](https://github.com/jhnwr/browser-service) |
+| 2 | [jhnwr/python-email](https://github.com/jhnwr/python-email) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/python-email) |
+| 3 | [jhnwr/scrapy-rnet](https://github.com/jhnwr/scrapy-rnet) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/scrapy-rnet) |
+| 4 | [jhnwr/whiskyspider](https://github.com/jhnwr/whiskyspider) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/whiskyspider) |
+| 5 | [jhnwr/woocommerce-scraper](https://github.com/jhnwr/woocommerce-scraper) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/woocommerce-scraper) |
+| 6 | [jhnwr/youtube](https://github.com/jhnwr/youtube) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/youtube) |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -91,11 +89,10 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [@Conduitry](https://github.com/Conduitry) | 753 | 8 days |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 548 | 16 days |
-| 3 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 92 | 2 days |
-| 4 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 3 | 1 day |
-| 5 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 | 1 day |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
+| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
+| 3 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,328 | 6 days |
+| 4 | [John WR (@jhnwr)](https://github.com/jhnwr) | 12 | 2 days |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -105,11 +102,10 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@Conduitry](https://github.com/Conduitry) | 710 | Public profile |
-| 2 | [techsith (@techsithgit)](https://github.com/techsithgit) | 634 | Public profile |
-| 3 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 567 | Public profile |
-| 4 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 555 | Public profile |
-| 5 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 7 | Public profile |
+| 1 | [John WR (@jhnwr)](https://github.com/jhnwr) | 952 | Public profile |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
+| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -119,11 +115,10 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [@Conduitry](https://github.com/Conduitry) | 0 | Public profile |
-| 2 | [@jenkins-x-bot-test](https://github.com/jenkins-x-bot-test) | 0 | Public profile |
-| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 0 | Public profile |
-| 4 | [威胁猎人 (@threathunterX-admin)](https://github.com/threathunterX-admin) | 0 | Public profile |
-| 5 | [Yusuf Sezer (@yusufsefasezer)](https://github.com/yusufsefasezer) | 0 | Public profile |
+| 1 | [John WR (@jhnwr)](https://github.com/jhnwr) | 4 | Public profile |
+| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
+| 4 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
