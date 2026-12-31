@@ -35,9 +35,9 @@
 | Calendar year | 2026 |
 | Calendar year range | January 1, 2026 – December 31, 2026 |
 | Data updated through | December 31, 2026 (UTC) |
-| Last successful update | 2026-12-31 16:22 UTC |
-| Indexed active public repositories | 89 |
-| Active developers | 4 |
+| Last successful update | 2026-12-31 22:39 UTC |
+| Indexed active public repositories | 62 |
+| Active developers | 3 |
 | Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
@@ -62,9 +62,8 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 8 days | 9,105 |
-| 3 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,328 |
-| 4 | [John WR (@jhnwr)](https://github.com/jhnwr) | 2 days | 12 |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,328 |
+| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 day | 1 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -74,12 +73,7 @@ Ranks public repositories by estimated stars gained during the current calendar 
 <!-- GITHUB-LEADERBOARD:stars:START -->
 | Rank | Repository | Owner | Estimated stars gained this year | Repository |
 | ---: | --- | --- | --- | --- |
-| 1 | [jhnwr/browser-service](https://github.com/jhnwr/browser-service) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 4 | [View Repository](https://github.com/jhnwr/browser-service) |
-| 2 | [jhnwr/python-email](https://github.com/jhnwr/python-email) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/python-email) |
-| 3 | [jhnwr/scrapy-rnet](https://github.com/jhnwr/scrapy-rnet) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/scrapy-rnet) |
-| 4 | [jhnwr/whiskyspider](https://github.com/jhnwr/whiskyspider) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/whiskyspider) |
-| 5 | [jhnwr/woocommerce-scraper](https://github.com/jhnwr/woocommerce-scraper) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/woocommerce-scraper) |
-| 6 | [jhnwr/youtube](https://github.com/jhnwr/youtube) | [jhnwr (@jhnwr)](https://github.com/jhnwr) | 1 | [View Repository](https://github.com/jhnwr/youtube) |
+| — | No repository star-history data available | — | — | — |
 <!-- GITHUB-LEADERBOARD:stars:END -->
 
 ## 📅 The most contributions
@@ -90,9 +84,8 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
 | 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 9,105 | 8 days |
-| 3 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,328 | 6 days |
-| 4 | [John WR (@jhnwr)](https://github.com/jhnwr) | 12 | 2 days |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,328 | 6 days |
+| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -102,10 +95,9 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [John WR (@jhnwr)](https://github.com/jhnwr) | 952 | Public profile |
+| 1 | [techsith (@techsithgit)](https://github.com/techsithgit) | 634 | Public profile |
 | 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
 | 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
-| 4 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 1 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -115,10 +107,9 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [John WR (@jhnwr)](https://github.com/jhnwr) | 4 | Public profile |
-| 2 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 3 | [@liuliuliu12445](https://github.com/liuliuliu12445) | 0 | Public profile |
-| 4 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
+| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
+| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
+| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
