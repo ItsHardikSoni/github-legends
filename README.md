@@ -32,13 +32,13 @@
 <!-- GITHUB-LEADERBOARD:STATUS:START -->
 | Status | Value |
 |---|---|
-| Calendar year | 2026 |
-| Calendar year range | January 1, 2026 – December 31, 2026 |
-| Data updated through | December 31, 2026 (UTC) |
-| Last successful update | 2026-12-31 22:39 UTC |
-| Indexed active public repositories | 62 |
-| Active developers | 3 |
-| Active developers with star-history data | 1 |
+| Calendar year | 2027 |
+| Calendar year range | January 1, 2027 – December 31, 2027 |
+| Data updated through | January 1, 2027 (UTC) |
+| Last successful update | 2027-01-01 03:46 UTC |
+| Indexed active public repositories | 0 |
+| Active developers | 0 |
+| Active developers with star-history data | 0 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,9 +61,7 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 15 days | 17,629 |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 6 days | 5,328 |
-| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 day | 1 |
+| — | No contribution calendars available | — | — |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -83,9 +81,7 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 17,629 | 15 days |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 5,328 | 6 days |
-| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 1 | 1 day |
+| — | No contribution calendars available | — | — |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -95,9 +91,7 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [techsith (@techsithgit)](https://github.com/techsithgit) | 634 | Public profile |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 2 | Public profile |
-| 3 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 1 | Public profile |
+| — | No public profiles available | — | — |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -107,9 +101,7 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Jerry Brito (@jerrybrito)](https://github.com/jerrybrito) | 0 | Public profile |
-| 2 | [Rahul Padhy (@rahul-traceable)](https://github.com/rahul-traceable) | 0 | Public profile |
-| 3 | [techsith (@techsithgit)](https://github.com/techsithgit) | 0 | Public profile |
+| — | No public profiles available | — | — |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
