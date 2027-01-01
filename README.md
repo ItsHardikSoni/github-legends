@@ -35,8 +35,8 @@
 | Calendar year | 2027 |
 | Calendar year range | January 1, 2027 – December 31, 2027 |
 | Data updated through | January 1, 2027 (UTC) |
-| Last successful update | 2027-01-01 12:44 UTC |
-| Indexed active public repositories | 45 |
+| Last successful update | 2027-01-01 20:51 UTC |
+| Indexed active public repositories | 130 |
 | Active developers | 1 |
 | Active developers with star-history data | 1 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
@@ -61,7 +61,7 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Shaif Arfan (@ShaifArfan)](https://github.com/ShaifArfan) | 1 day | 10 |
+| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 1 day | 15 |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -81,7 +81,7 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Shaif Arfan (@ShaifArfan)](https://github.com/ShaifArfan) | 10 | 1 day |
+| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 15 | 1 day |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -91,7 +91,7 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Shaif Arfan (@ShaifArfan)](https://github.com/ShaifArfan) | 945 | Public profile |
+| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 1,719 | Public profile |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -101,7 +101,7 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Shaif Arfan (@ShaifArfan)](https://github.com/ShaifArfan) | 0 | Public profile |
+| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 0 | Public profile |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
