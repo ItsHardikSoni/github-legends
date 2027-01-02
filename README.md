@@ -34,11 +34,11 @@
 |---|---|
 | Calendar year | 2027 |
 | Calendar year range | January 1, 2027 – December 31, 2027 |
-| Data updated through | January 1, 2027 (UTC) |
-| Last successful update | 2027-01-01 20:51 UTC |
-| Indexed active public repositories | 130 |
-| Active developers | 1 |
-| Active developers with star-history data | 1 |
+| Data updated through | January 2, 2027 (UTC) |
+| Last successful update | 2027-01-02 01:57 UTC |
+| Indexed active public repositories | 0 |
+| Active developers | 0 |
+| Active developers with star-history data | 0 |
 | Candidate discovery | Top 10 by followers + top 10 by public repositories |
 | Activity requirement | At least one contribution from January 1 through the latest data date of the current UTC calendar year |
 | Ranking timezone | UTC |
@@ -61,7 +61,7 @@ Ranks indexed developers by their longest consecutive-day contribution streak fr
 <!-- GITHUB-LEADERBOARD:contribution-streak:START -->
 | Rank | Who | Longest streak | Contributions |
 | ---: | --- | --- | --- |
-| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 1 day | 15 |
+| — | No contribution calendars available | — | — |
 <!-- GITHUB-LEADERBOARD:contribution-streak:END -->
 
 ## ⭐ Repository Stars Champion
@@ -81,7 +81,7 @@ Ranks indexed developers by total GitHub contributions from January 1 through th
 <!-- GITHUB-LEADERBOARD:annual-contributions:START -->
 | Rank | Who | Contributions | Longest streak |
 | ---: | --- | --- | --- |
-| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 15 | 1 day |
+| — | No contribution calendars available | — | — |
 <!-- GITHUB-LEADERBOARD:annual-contributions:END -->
 
 ## 👥 Community Influencer
@@ -91,7 +91,7 @@ Ranks developers by their public GitHub follower count at the last successful pr
 <!-- GITHUB-LEADERBOARD:followers:START -->
 | Rank | Developer | Followers | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 1,719 | Public profile |
+| — | No public profiles available | — | — |
 <!-- GITHUB-LEADERBOARD:followers:END -->
 
 ## 📦 Repository King
@@ -101,7 +101,7 @@ Ranks developers by the number of public repositories they created during the cu
 <!-- GITHUB-LEADERBOARD:public-repositories:START -->
 | Rank | Developer | Repositories created this year | Profile |
 | ---: | --- | --- | --- |
-| 1 | [Captain Pangyo (@joshua1988)](https://github.com/joshua1988) | 0 | Public profile |
+| — | No public profiles available | — | — |
 <!-- GITHUB-LEADERBOARD:public-repositories:END -->
 
 ---
